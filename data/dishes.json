@@ -1,0 +1,3914 @@
+{
+ "meta": {
+  "kind": "dataset-export",
+  "verified": false,
+  "production": true,
+  "profile": "educational",
+  "collection": "dishes",
+  "datasetVersion": "0.4.10",
+  "generated": "2026-12-11",
+  "release": {
+   "version": "0.4.10",
+   "tag": "v0.4.0",
+   "status": "approved",
+   "approvedUse": "Non-commercial educational website (CADT student project). CC BY-NC recipes are included, so the site must remain non-commercial in fact (no ads, sales, sponsorship or paid access).",
+   "scope": "publishable-records-only",
+   "licensePolicy": "fail-closed",
+   "contentVerification": "unreviewed",
+   "humanReviewedTranslations": 0,
+   "kitchenTestedRecipes": 0
+  },
+  "note": "Educational / non-commercial profile, approved for the project website. Includes CC BY-NC recipes. Publishable records only. Content is source-cited but not human-reviewed or kitchen-tested. verified=false describes CONTENT verification (no human translation review or kitchen test yet), not release approval; use release.status for the profile gate. Per-record status: record-status.json."
+ },
+ "items": [
+  {
+   "id": "dish-samlor-korko",
+   "slug": "samlor-korko",
+   "name": {
+    "km": "សម្លកកូរ",
+    "en": "Samlor korko (Cambodian stirring soup)"
+   },
+   "aliases": [
+    "samlar kako",
+    "samlor kako",
+    "Cambodian ratatouille",
+    "សម្លរកកូរ"
+   ],
+   "transliterations": [
+    "samlor korko"
+   ],
+   "description": {
+    "km": "សម្លខាប់ដែលមានជីរច្រើន ធ្វើពីគ្រឿងសម្លកកូរ ប្រហុក និងអង្ករលីងបុក ស្លជាមួយត្រីអណ្ដែង សាច់ជ្រូក ឬសាច់មាន់ និងបន្លែចម្រុះដូចជា ល្ហុងខ្ចី ខ្នុរខ្ចី ល្ពៅ ត្រប់ និងសណ្ដែកកួរ។ ឈ្មោះរបស់វាមកពីការកូរឥតឈប់ពេលស្ល។ គេចាត់ទុកវាជាម្ហូបជាតិមួយរបស់កម្ពុជា។",
+    "en": "A thick, herb-heavy soup built on green kroeung, prahok and roasted ground rice, cooked with catfish, pork or chicken and a mix of vegetables such as green papaya, green jackfruit, pumpkin, eggplant and long beans. Its name refers to the stirring needed while it cooks. It is widely regarded as one of Cambodia’s national dishes."
+   },
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-kroeung"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-samlor-korko-phnomenon"
+   ],
+   "mediaIds": [
+    "media-samlor-korko"
+   ],
+   "sourceIds": [
+    "src-wp-samlar-kako",
+    "src-kmwp-47958",
+    "src-phn-korko",
+    "src-kfr-sam-lor-kor-ko-trey",
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [
+    "cult-kroeung",
+    "cult-kitchen-and-utensils",
+    "cult-food-diplomacy"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-samlor-machu",
+   "slug": "samlor-machu",
+   "name": {
+    "km": "សម្លម្ជូរ",
+    "en": "Samlor machu (Khmer sour soups)"
+   },
+   "aliases": [
+    "sour soup",
+    "samla machu",
+    "សម្លរម្ជូរ"
+   ],
+   "transliterations": [
+    "samlor machu"
+   ],
+   "description": {
+    "km": "ឈ្មោះខ្មែរសម្រាប់ក្រុមសម្លជូរទាំងមូល។ រសជូរភាគច្រើនបានមកពីអម្ពិល ហើយអាចមានប៉េងប៉ោះ ម្នាស់ ឬត្រកួនតាមប្រភេទសម្ល។ សម្លនីមួយៗក្នុងក្រុមនេះត្រូវបានកត់ត្រាជាមុខម្ហូបដាច់ដោយឡែក។",
+    "en": "The Khmer name for a whole family of sour soups. The sourness usually comes from tamarind, with other tangy ingredients such as tomato, pineapple or water spinach depending on the version. Specific soups in the family are recorded as separate dishes."
+   },
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-machu"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-samlor-machu-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-samlor-machu"
+   ],
+   "sourceIds": [
+    "src-wp-samlor-machu",
+    "src-kmwp-47962",
+    "src-phn-machu"
+   ],
+   "cultureArticleIds": [
+    "cult-meals-and-etiquette"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-samlor-machu-yuon",
+   "slug": "samlor-machu-yuon",
+   "name": {
+    "km": "សម្លម្ជូរយួន",
+    "en": "Samlor machu yuon (tamarind sour soup with fish and pineapple)"
+   },
+   "aliases": [
+    "samla machou yuon",
+    "samla machu trei",
+    "សម្លរម្ជូរយួន",
+    "សម្លម្ជូរត្រី"
+   ],
+   "transliterations": [
+    "samlor machu yuon"
+   ],
+   "description": {
+    "km": "សម្លជូរថ្លា ធ្វើពីត្រី មានរសជូរពីអម្ពិល និងរសផ្អែមជូរពីម្នាស់ ច្រើនតែដាក់ប៉េងប៉ោះ និងព្រលិត ហើយបន្ថែមម្អម និងជីរបន្លា។ គេបរិភោគវាជាសម្លស្រស់ស្រាយនៅពេលថ្ងៃត្រង់ ជាមួយម្ហូបផ្សេងទៀត។ ពាក្យ «យួន» ក្នុងឈ្មោះ ជាពាក្យដែលមានការជជែកវែកញែក ហើយអ្នកខ្លះហៅថា សម្លម្ជូរត្រី។",
+    "en": "A light, clear sour soup of fish balanced with tamarind and pineapple, often with tomato and water lily stems, finished with rice paddy herb and sawtooth coriander. It is served as a refreshing lunchtime soup alongside other dishes. The word yuon in the name is debated as a term for Vietnamese people; some cooks call the soup samlor machu trei instead."
+   },
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-machu",
+    "cat-fish-seafood"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-samlor-machu-yuon-phnomenon"
+   ],
+   "mediaIds": [
+    "media-samlor-machu-yuon"
+   ],
+   "sourceIds": [
+    "src-phn-machu",
+    "src-kfr-2601aeafb7"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-samlor-machu-kroeung",
+   "slug": "samlor-machu-kroeung",
+   "name": {
+    "km": "សម្លម្ជូរគ្រឿង",
+    "en": "Samlor machu kroeung (sour soup with yellow kroeung)"
+   },
+   "aliases": [
+    "sour kroeung soup",
+    "សម្លរម្ជូរគ្រឿង"
+   ],
+   "transliterations": [
+    "samlor machu kroeung"
+   ],
+   "description": {
+    "km": "សម្លជូរប្រចាំថ្ងៃ ធ្វើពីគ្រឿងលឿង ដែលប្រែជាពណ៌បៃតងខ្ចីពេលស្ល។ ប្រភេទទូទៅប្រើសាច់ជ្រូកខ្លាញ់ដូចជាឆ្អឹងជំនី ត្រឡាច ត្រកួន និងអម្ពិល ឬរបស់ជូរផ្សេងៗ ហើយក៏មានប្រភេទធ្វើពីសាច់គោដែរ។",
+    "en": "An everyday sour stew made with yellow kroeung, which turns greenish as it cooks. Common versions use fatty pork such as ribs, winter melon, water spinach and tamarind or other sour ingredients; beef versions also exist."
+   },
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-machu",
+    "cat-samlor-kroeung"
+   ],
+   "provinceIds": [
+    "prov-battambang"
+   ],
+   "recipeIds": [
+    "rec-samlor-machu-kroeung-trey-sandai-kmwiki"
+   ],
+   "mediaIds": [
+    "media-samlor-machu-kroeung"
+   ],
+   "sourceIds": [
+    "src-wp-kroeung",
+    "src-cambodiancookbook-com",
+    "src-kfr-9b5f1a9b0f"
+   ],
+   "cultureArticleIds": [
+    "cult-kroeung"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-samlor-machu-ktis",
+   "slug": "samlor-machu-ktis",
+   "name": {
+    "km": "សម្លម្ជូរខ្ទិះ",
+    "en": "Samlor machu ktis (sour coconut-milk soup)"
+   },
+   "aliases": [
+    "sour coconut milk soup"
+   ],
+   "transliterations": [
+    "samlor machu ktis"
+   ],
+   "description": {
+    "km": "សម្លជូរធ្វើពីទឹកអម្ពិល និងខ្ទិះដូង ដាក់គ្រឿង ប្រហុក ឬទឹកត្រី ហើយស្លជាមួយម្នាស់ សាច់ បន្លែ និងជីរស្រស់។ ខ្ទិះដូងធ្វើឲ្យរសជូរស្រាលជាងមុន។",
+    "en": "A sour soup made with tamarind juice and coconut milk, seasoned with kroeung and prahok or fish sauce, and cooked with pineapple, meat, vegetables and fresh herbs. The coconut milk softens the sourness."
+   },
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-machu",
+    "cat-samlor-ktis"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-samlor-machu-ktis-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-samlor-machu-ktis"
+   ],
+   "sourceIds": [
+    "src-wp-samlor-machu-ktis"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-samlor-prahal",
+   "slug": "samlor-prahal",
+   "name": {
+    "km": "សម្លប្រហើរ",
+    "en": "Samlor prahal (fragrant village soup)"
+   },
+   "aliases": [
+    "samlor proher",
+    "samlor prahar",
+    "សម្លរប្រហើរ"
+   ],
+   "transliterations": [
+    "samlor proher"
+   ],
+   "description": {
+    "km": "សម្លប្រចាំភូមិ ធ្វើពីទឹកស៊ុបសាច់មាន់ ឬត្រី ជាមួយស្លឹកគ្រៃ ឬគ្រឿងខៀវ ត្រីទឹកសាប ផ្សិត និងបន្លែដូចជា ត្រាវ ត្រឡាច ល្ពៅ និងននោង ដាក់ស្ករត្នោត ទឹកត្រី និងម្សៅអង្ករ ហើយបន្ថែមជីរស្រស់។ តំបន់ក្បែរទន្លេធ្វើសម្លនេះថ្លាជាង និងដាក់ស្លឹកគ្រៃតិចជាង។",
+    "en": "A staple soup of Cambodian villages, based on chicken or fish stock with lemongrass or green kroeung, freshwater fish, mushrooms and vegetables such as taro, winter melon, pumpkin and luffa, seasoned with palm sugar, fish sauce and rice powder and finished with fresh herbs. Versions near rivers are clearer and use less lemongrass; a vegetarian version is called \"as the monks eat\"."
+   },
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-kroeung"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-samlor-prahal-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-samlor-prahal"
+   ],
+   "sourceIds": [
+    "src-wp-samlor-prahal",
+    "src-cambodiancookbook-com",
+    "src-kfr-samlor-samlork-banle-krob-muk"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-samlor-kari",
+   "slug": "samlor-kari",
+   "name": {
+    "km": "សម្លការី",
+    "en": "Samlor kari (Khmer curries)"
+   },
+   "aliases": [
+    "Khmer curry",
+    "Cambodian red curry",
+    "សម្លរការី",
+    "ការី"
+   ],
+   "transliterations": [
+    "samlor kari"
+   ],
+   "description": {
+    "km": "សម្លការីធ្វើពីខ្ទិះដូង និងគ្រឿងក្រហម បរិភោគជាមួយបាយ នំបញ្ចុក ឬនំបុ័ង។ គេជឿថាពាក្យ «ការី» មកពីភាសាតាមីល។ ការីខ្មែរពិសេសដោយមានដំឡូងជ្វា ហើយសំខាន់ក្នុងពិធីបុណ្យ។",
+    "en": "Coconut-milk curries made with red kroeung, eaten with rice, fresh rice noodles or baguette. The word kari is thought to be a loanword from Tamil. Cambodian curries are noted for including sweet potato and are important at ceremonial occasions."
+   },
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-kari"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-samlor-kari-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-samlor-kari"
+   ],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-kfr-samlor-kary-phlov-kou",
+    "src-cambodiancookbook-com"
+   ],
+   "cultureArticleIds": [
+    "cult-festival-food"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-kari-sach-moan",
+   "slug": "kari-sach-moan",
+   "name": {
+    "km": "ការីសាច់មាន់",
+    "en": "Kari sach moan (Khmer chicken curry)"
+   },
+   "aliases": [
+    "sach moan carii",
+    "Cambodian chicken curry",
+    "សម្លរការីសាច់មាន់",
+    "សម្លការីសាច់មាន់"
+   ],
+   "transliterations": [
+    "kari sach moan"
+   ],
+   "description": {
+    "km": "សាច់មាន់ស្លជាមួយខ្ទិះដូង គ្រឿងក្រហម និងដំឡូងជ្វា។ វាជាការីដែលពេញនិយមបំផុតមួយ ហើយត្រូវបានអ្នកបោះពុម្ពរូបមន្តម្នាក់ពិពណ៌នាថាជាការីសម្រាប់ពិធីការខ្មែរ។",
+    "en": "Chicken simmered in coconut milk with red kroeung and sweet potato. It is listed among the most popular Cambodian curries and is described by one recipe publisher as the Khmer wedding curry."
+   },
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-kari",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-kari-sach-moan-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-kari-sach-moan"
+   ],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-cambodiancookbook-com"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-saraman",
+   "slug": "saraman",
+   "name": {
+    "km": "ការីសារ៉ាម៉ាន់",
+    "en": "Saraman curry"
+   },
+   "aliases": [
+    "samlor saraman",
+    "សារ៉ាម៉ាន់"
+   ],
+   "transliterations": [
+    "kari saraman"
+   ],
+   "description": {
+    "km": "ការីសាច់គោខ្ទិះដូងដែលមានគ្រឿងទេសច្រើនមុខ ដូចជា ផ្កាចន្ទក្រស្នា ខ្លឹមចន្ទន៍ គ្រាប់ជី និងក្រវាញ ដាក់ដូងកោសលីង និងអម្ពិល ហើយរោយសណ្ដែកដី។ វាមានតួនាទីសំខាន់ក្នុងម្ហូបរាជវាំងខ្មែរ។",
+    "en": "A rich coconut beef curry with a complex spice blend that includes star anise, cumin, cloves, coriander, cinnamon and cardamom, balanced with roasted grated coconut and tamarind and garnished with peanuts. It holds an important place in Cambodian royal cuisine."
+   },
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-kari",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-saraman-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-saraman"
+   ],
+   "sourceIds": [
+    "src-wp-saraman-curry",
+    "src-wp-khmer-royal-cuisine"
+   ],
+   "cultureArticleIds": [
+    "cult-khmer-royal-cuisine"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-samlor-ktis",
+   "slug": "samlor-ktis",
+   "name": {
+    "km": "សម្លខ្ទិះ",
+    "en": "Samlor ktis (coconut-milk soup)"
+   },
+   "aliases": [
+    "សម្លរខ្ទិះ"
+   ],
+   "transliterations": [
+    "samlor ktis"
+   ],
+   "description": {
+    "km": "សម្លខ្ទិះដូង ដែលក្រសួងការបរទេសកម្ពុជាបានដាក់ក្នុងបញ្ជីម្ហូបខ្មែរសម្រាប់ផ្សព្វផ្សាយក្នុងយុទ្ធនាការការទូតម្ហូបអាហារ។ ព័ត៌មានលម្អិតនៃរូបមន្តមិនទាន់បានប្រមូលនៅឡើយ។",
+    "en": "A coconut-milk soup listed by the Cambodian Ministry of Foreign Affairs among the Khmer dishes promoted in its food diplomacy campaign. Recipe-level details have not yet been collected."
+   },
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-ktis"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-samlor-ktis-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-samlor-ktis"
+   ],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [
+    "cult-food-diplomacy"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-chanang",
+   "slug": "chanang",
+   "name": {
+    "km": "ចាណាង",
+    "en": "Chanang (Kreung highland soup)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "chanang"
+   ],
+   "description": {
+    "km": "សម្លរបស់ជនជាតិគ្រឹង និងជនជាតិផ្សេងទៀតនៅខេត្តរតនគិរី ធ្វើពីសាច់គោ ឬសាច់ជ្រូក មី ទំពាំង ពោតខ្ចី ស្លឹកត្រាវ និងសណ្ដែកមួយប្រភេទដែលធ្វើឲ្យសម្លមានពណ៌ខ្មៅ។",
+    "en": "A soup eaten by the Kreung and other ethnic groups of Ratanakiri, made with beef or pork, noodles, coffee senna, bamboo shoots, baby corn, taro leaves and ghost beans, which give it a dark colour."
+   },
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [
+    "prov-ratanakiri"
+   ],
+   "recipeIds": [
+    "rec-chanang-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-chanang"
+   ],
+   "sourceIds": [
+    "src-wp-chanang"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-sngor-chrouk",
+   "slug": "sngor-chrouk",
+   "name": {
+    "km": "ស្ងោរជ្រក់",
+    "en": "Sngor chrouk (clear soup soured with lime)"
+   },
+   "aliases": [
+    "ស្ងោជ្រក់"
+   ],
+   "transliterations": [
+    "sngor chrouk"
+   ],
+   "description": {
+    "km": "សម្លស្ងោរថ្លា ភាគច្រើនធ្វើពីសាច់មាន់ ឬត្រី ស្ងោរជាមួយគល់ស្លឹកគ្រៃដំ ស្លឹកក្រូចសើច និងអង្ករមួយស្លាបព្រា បន្ទាប់មកជ្រក់ដោយច្របាច់ក្រូចឆ្មារដាក់ក្នុងចាន ឬក្នុងឆ្នាំង ហើយដាក់ស្លឹកជីរ និងស្លឹកខ្ទឹម។ គេបរិភោគសាច់ជាមួយទឹកជ្រលក់ខ្ទឹមម្ទេស។",
+    "en": "A clear boiled soup, most often of chicken or fish, simmered with bruised lemongrass, kaffir lime leaf and a spoon of rice, then soured with lime juice squeezed into each bowl or into the pot, and finished with fresh herbs and spring onion. A chilli-garlic dipping sauce is served for the meat."
+   },
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-sngor"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-sngor-chrouk-sach-moan-kmwiki"
+   ],
+   "mediaIds": [
+    "media-sngor-chrouk"
+   ],
+   "sourceIds": [
+    "src-kmwp-9383",
+    "src-kfr-0df3fe1ca8",
+    "src-kfr-84a3c30ee3"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-yao-hon",
+   "slug": "yao-hon",
+   "name": {
+    "km": "យ៉ាហន",
+    "en": "Yao hon (Cambodian coconut hot pot)"
+   },
+   "aliases": [
+    "chhnang pleurng",
+    "Cambodian hot pot",
+    "ឆ្នាំងភ្លើង"
+   ],
+   "transliterations": [
+    "yao hon"
+   ],
+   "description": {
+    "km": "ឆ្នាំងភ្លើងសម្រាប់បរិភោគរួមគ្នាក្នុងពិធីបុណ្យ និងការជួបជុំគ្រួសារ។ វាស្រដៀងនឹងឆ្នាំងភ្លើងចិន ប៉ុន្តែប្រើខ្ទិះដូងធ្វើជាទឹកស៊ុប។",
+    "en": "A shared hot pot for celebrations and family gatherings. It resembles Chinese hot pot but uses coconut milk as the base of the broth."
+   },
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-yao-hon-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-yao-hon"
+   ],
+   "sourceIds": [
+    "src-wp-hot-pot",
+    "src-kfr-ya-horn"
+   ],
+   "cultureArticleIds": [
+    "cult-cambodian-chinese-cuisine"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-bobor",
+   "slug": "bobor",
+   "name": {
+    "km": "បបរ",
+    "en": "Bobor (Cambodian rice porridge)"
+   },
+   "aliases": [
+    "congee",
+    "borbor",
+    "rice porridge"
+   ],
+   "transliterations": [
+    "babor"
+   ],
+   "description": {
+    "km": "បបរដែលគេបរិភោគទូទាំងប្រទេសកម្ពុជា ជាពិសេសពេលព្រឹក ច្រើនតែជាមួយត្រីងៀត ឬត្រីប្រៃ។ មានចាប់ពីបបរស រហូតដល់បបរស្លជាមួយគ្រឿង សាច់ ឬបន្លែ។",
+    "en": "Rice porridge eaten throughout Cambodia, especially for breakfast, often with dried salted fish. Versions range from plain porridge to porridge cooked with kroeung, meat or vegetables."
+   },
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-rice-porridge"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-bobor-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-bobor"
+   ],
+   "sourceIds": [
+    "src-wp-congee",
+    "src-wp-cambodian-cuisine",
+    "src-kfr-bor-bor-kreang-theang-trav"
+   ],
+   "cultureArticleIds": [
+    "cult-rice-in-cambodia",
+    "cult-meals-and-etiquette"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-bai-sach-chrouk",
+   "slug": "bai-sach-chrouk",
+   "name": {
+    "km": "បាយសាច់ជ្រូក",
+    "en": "Bai sach chrouk (pork and rice)"
+   },
+   "aliases": [
+    "broken rice with grilled pork"
+   ],
+   "transliterations": [
+    "bay sach chrouk"
+   ],
+   "description": {
+    "km": "បាយជាមួយសាច់ជ្រូក ដែលគេនិយមបរិភោគជាអាហារពេលព្រឹកនៅកម្ពុជា។",
+    "en": "A pork-and-rice dish commonly served for breakfast in Cambodia."
+   },
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-breakfast-rice",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-bai-sach-chrouk-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-bai-sach-chrouk"
+   ],
+   "sourceIds": [
+    "src-wp-bay-sach-chruk"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-bai-pong-moan",
+   "slug": "bai-pong-moan",
+   "name": {
+    "km": "បាយពងមាន់",
+    "en": "Bai pong moan (rice with fried egg)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "bay pong moan"
+   ],
+   "description": {
+    "km": "បាយសជាមួយពងមាន់ចៀន ដាក់អំបិល ទឹកស៊ីអ៊ីវ ឬទឹកត្រី។ មានប្រភេទពងមាន់វាយលាយជីរ (បាយពងមាន់ក្រឡុក) និងពងមាន់ចៀនទាំងមូលឲ្យស្រួយ ទុកស្នូលខ្ចី (បាយពងមាន់មូល)។",
+    "en": "White rice with fried egg, seasoned with salt, soy sauce or fish sauce. Variations include beaten eggs with herbs (bai pong moan kralok) and whole eggs fried crisp with a runny yolk (bai pong moan mul)."
+   },
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-egg-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-bai-pong-moan-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-bai-pong-moan"
+   ],
+   "sourceIds": [
+    "src-wp-bai-pong-moan"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-bai-cha",
+   "slug": "bai-cha",
+   "name": {
+    "km": "បាយឆា",
+    "en": "Bai cha (Cambodian fried rice)"
+   },
+   "aliases": [
+    "fried rice"
+   ],
+   "transliterations": [
+    "bai cha"
+   ],
+   "description": {
+    "km": "បាយឆាតាមបែបខ្មែរ ច្រើនមានសាច់ជ្រូក សាច់ក្រក ពងមាន់ ខ្ទឹមស ទឹកស៊ីអ៊ីវ និងជីរ។ បច្ចេកទេសឆាបានទទួលពីម្ហូបចិន។ ប្រភេទពេញនិយមមួយគឺបាយឆាកាពិ ដែលប្រើបង្គា និងកាពិ។",
+    "en": "The Cambodian version of fried rice, usually with pork, sausage, egg, garlic, soy sauce and herbs. The stir-frying technique was adopted from Chinese cooking. A popular variation, bai cha kapi, uses shrimp and shrimp paste."
+   },
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-fried-rice"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-bai-cha-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-bai-cha"
+   ],
+   "sourceIds": [
+    "src-wp-fried-rice",
+    "src-wp-cambodian-cuisine",
+    "src-kfr-46a064de8d"
+   ],
+   "cultureArticleIds": [
+    "cult-cambodian-chinese-cuisine"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-kuyteav",
+   "slug": "kuyteav",
+   "name": {
+    "km": "គុយទាវ",
+    "en": "Kuyteav (Cambodian rice noodle soup)"
+   },
+   "aliases": [
+    "kathiew",
+    "katieu",
+    "Phnom Penh noodle soup"
+   ],
+   "transliterations": [
+    "kuy teav"
+   ],
+   "description": {
+    "km": "គុយទាវទឹកស៊ុបឆ្អឹងជ្រូកថ្លា ជាមួយគ្រឿងរោយផ្សេងៗ ដែលគេនិយមបរិភោគពេលព្រឹកទូទាំងប្រទេស។ ឈ្មោះមកពីពាក្យចិនតេជីវសម្រាប់មីធ្វើពីម្សៅអង្ករ។ គេបរិភោគជាមួយជីរ និងគ្រឿងផ្សំរសជាតិនៅផ្សារ តូបតាមផ្លូវ និងភោជនីយដ្ឋាន។",
+    "en": "A rice noodle soup with a clear pork stock and toppings, eaten as a popular breakfast across Cambodia. The name comes from the Teochew Chinese word for cut rice noodles; it is served with herbs, aromatics and condiments at markets, roadside stalls and restaurants."
+   },
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-noodle-soups"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-kuyteav-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-kuyteav"
+   ],
+   "sourceIds": [
+    "src-wp-kuyteav"
+   ],
+   "cultureArticleIds": [
+    "cult-cambodian-chinese-cuisine",
+    "cult-meals-and-etiquette"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-mee-kiev",
+   "slug": "mee-kiev",
+   "name": {
+    "km": "មីគាវ",
+    "en": "Mee kiev (wonton noodle soup)"
+   },
+   "aliases": [
+    "wonton noodles"
+   ],
+   "transliterations": [
+    "mee kiev"
+   ],
+   "description": {
+    "km": "មីគាវដែលបានចូលក្នុងម្ហូបខ្មែរ៖ ទឹកស៊ុបថ្លា ដាក់គូឆាយ និងគាវញាត់សាច់ជ្រូកចិញ្ច្រាំ និងបង្គា បរិភោគជាមួយមីសួ មីលាយ ឬគុយទាវ។",
+    "en": "Wonton noodle soup adopted into Cambodian cuisine: a clear broth with garlic chives and dumplings of seasoned minced pork and shrimp, served with wheat vermicelli, mixed rice-wheat noodles or flat rice noodles."
+   },
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-noodle-soups"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-mee-kiev-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-mee-kiev"
+   ],
+   "sourceIds": [
+    "src-wp-wonton-noodles"
+   ],
+   "cultureArticleIds": [
+    "cult-cambodian-chinese-cuisine"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-lort-cha",
+   "slug": "lort-cha",
+   "name": {
+    "km": "លតឆា",
+    "en": "Lort cha (stir-fried silver needle noodles)"
+   },
+   "aliases": [
+    "Khmer lo mein"
+   ],
+   "transliterations": [
+    "lort cha"
+   ],
+   "description": {
+    "km": "លតឆាជាមួយខ្ទឹមស សណ្ដែកបណ្ដុះ គូឆាយ ឬស្លឹកខ្ទឹម បន្លែ និងសាច់ ក្នុងស្ករត្នោត ទឹកត្រី និងទឹកស៊ីអ៊ីវខ្មៅ ហើយដាក់ពងមាន់ចៀនពីលើ។ វាជាអាហារតាមផ្លូវបែបខ្មែរកាត់ចិន។",
+    "en": "Short silver needle rice noodles stir-fried with garlic, bean sprouts, chives or spring onion, greens and meat in palm sugar, fish sauce and dark soy sauce, and topped with a fried egg. It is a Cambodian Chinese street food."
+   },
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-street-food-snacks",
+    "cat-stir-fried-noodles"
+   ],
+   "provinceIds": [
+    "prov-phnom-penh"
+   ],
+   "recipeIds": [
+    "rec-lort-cha-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-lort-cha"
+   ],
+   "sourceIds": [
+    "src-wp-lort-cha",
+    "src-cambodiancookbook-com",
+    "src-kfr-28759bf775"
+   ],
+   "cultureArticleIds": [
+    "cult-cambodian-chinese-cuisine"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-mi-cha",
+   "slug": "mi-cha",
+   "name": {
+    "km": "មីឆា",
+    "en": "Mi cha (Cambodian fried noodles)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "mii chaa"
+   ],
+   "description": {
+    "km": "មីឆាធ្វើពីមីស្រូវសាលី។ បច្ចេកទេសឆាបានទទួលពីម្ហូបចិន។",
+    "en": "Stir-fried wheat noodles. The cha stir-frying method was adopted from Chinese cooking."
+   },
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-stir-fried-noodles"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-mi-cha-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-mi-cha"
+   ],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-banhchok",
+   "slug": "num-banhchok",
+   "name": {
+    "km": "នំបញ្ចុក",
+    "en": "Num banhchok (Khmer rice noodles with curry or fish gravy)"
+   },
+   "aliases": [
+    "nom banh chok",
+    "Khmer noodles"
+   ],
+   "transliterations": [
+    "num banhchok"
+   ],
+   "description": {
+    "km": "នំបញ្ចុកជាមីអង្ករស្រស់ដែលផ្អាប់តិចៗ ហើយក៏ជាម្ហូបពេលព្រឹកដែលបរិភោគជាមួយសម្ល និងបន្លែជីរស្រស់។ គេត្រាំអង្ករ កិន សង្កត់ បុកជាម្សៅខាប់ ហើយច្របាច់ចូលទឹកពុះ។ មានប្រភេទច្រើនតាមតំបន់ និងតាមគ្រួសារ។",
+    "en": "Lightly fermented fresh rice noodles, and the breakfast dish of these noodles served with a gravy and raw vegetables and herbs. Rice is soaked, ground, pressed, pounded into a dough and extruded into boiling water. There are many regional and household variations, recorded as separate dishes."
+   },
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-rice-noodle-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-banhchok-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-num-banhchok"
+   ],
+   "sourceIds": [
+    "src-wp-num-banhchok",
+    "src-kmwp-26211",
+    "src-wp-cambodian-cuisine",
+    "src-chef-nak"
+   ],
+   "cultureArticleIds": [
+    "cult-rice-in-cambodia",
+    "cult-food-diplomacy"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-banhchok-samlor-proher",
+   "slug": "num-banhchok-samlor-proher",
+   "name": {
+    "km": "នំបញ្ចុកសម្លប្រហើរ",
+    "en": "Num banhchok samlor proher (green fish gravy)"
+   },
+   "aliases": [
+    "សម្លរប្រហើរនំបញ្ចុក"
+   ],
+   "transliterations": [
+    "num banhchok samlor proher"
+   ],
+   "description": {
+    "km": "នំបញ្ចុកជាមួយសម្លធ្វើពីគ្រឿងលឿង ឬលឿងបៃតង ត្រីទឹកសាប (ភាគច្រើនត្រីរ៉ស់) ប្រហុក និងខ្ទិះដូង។",
+    "en": "Num banhchok with a gravy of yellow or yellow-green kroeung, freshwater fish (usually snakehead), prahok and coconut milk or cream."
+   },
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-rice-noodle-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-banhchok-samlor-proher-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-num-banhchok-samlor-proher"
+   ],
+   "sourceIds": [
+    "src-wp-num-banhchok",
+    "src-kfr-9a6e037437"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-banhchok-siem-reap",
+   "slug": "num-banhchok-siem-reap",
+   "name": {
+    "km": "នំបញ្ចុកសៀមរាប",
+    "en": "Num banhchok Siem Reap"
+   },
+   "aliases": [],
+   "transliterations": [
+    "num banhchok Siem Reap"
+   ],
+   "description": {
+    "km": "នំបញ្ចុកតាមបែបសៀមរាប មានមូលដ្ឋានត្រី និងគ្រឿងដូចសម្លប្រហើរ ប៉ុន្តែរាវជាង ដោយមិនដាក់ខ្ទិះដូង។ អ្នកខ្លះប្រើទឹកត្រីជំនួសប្រហុក តែអ្នកខ្លះថាបើគ្មានប្រហុក មិនមែននំបញ្ចុកសៀមរាបទេ។",
+    "en": "A Siem Reap version of num banhchok with the same fish and kroeung base as samlor proher but thinner, made without coconut milk. Some cooks replace prahok with fish sauce; others say it is not num banhchok Siem Reap without prahok."
+   },
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-rice-noodle-dishes"
+   ],
+   "provinceIds": [
+    "prov-siem-reap"
+   ],
+   "recipeIds": [
+    "rec-num-banhchok-siem-reap-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-num-banhchok-siem-reap"
+   ],
+   "sourceIds": [
+    "src-wp-num-banhchok"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-banhchok-samlor-khmer",
+   "slug": "num-banhchok-samlor-khmer",
+   "name": {
+    "km": "នំបញ្ចុកសម្លខ្មែរ",
+    "en": "Num banhchok samlor Khmer"
+   },
+   "aliases": [],
+   "transliterations": [
+    "num banhchok samlor Khmer"
+   ],
+   "description": {
+    "km": "នំបញ្ចុកជាមួយសម្លគ្រឿងខៀវ និងសាច់ត្រីបុក ដាក់ ឬមិនដាក់ខ្ទិះដូង បរិភោគជាមួយទឹកសណ្ដែកដី។",
+    "en": "Num banhchok with a green kroeung and pounded fish gravy, with or without coconut milk, served with a peanut relish."
+   },
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-rice-noodle-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-banhchok-samlor-khmer-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-num-banhchok-samlor-khmer"
+   ],
+   "sourceIds": [
+    "src-wp-num-banhchok"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-banhchok-samlor-kari",
+   "slug": "num-banhchok-samlor-kari",
+   "name": {
+    "km": "នំបញ្ចុកសម្លការី",
+    "en": "Num banhchok samlor kari (rice noodles with red curry)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "num banhchok samlor kari"
+   ],
+   "description": {
+    "km": "នំបញ្ចុកបរិភោគជាមួយសម្លការីក្រហមសាច់មាន់ ឬសាច់គោ និងបន្លែដូចជា ការ៉ុត ដំឡូង និងខ្ទឹមបារាំង។",
+    "en": "Num banhchok served with a red coconut curry of chicken or beef with vegetables such as carrot, potato and onion."
+   },
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-rice-noodle-dishes",
+    "cat-samlor-kari"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-banhchok-samlor-kari-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-num-banhchok-samlor-kari"
+   ],
+   "sourceIds": [
+    "src-wp-num-banhchok"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-banhchok-samlor-namya",
+   "slug": "num-banhchok-samlor-namya",
+   "name": {
+    "km": "នំបញ្ចុកសម្លណាំយ៉ា",
+    "en": "Num banhchok samlor namya (red fish curry)"
+   },
+   "aliases": [
+    "num banhchok ktis trei"
+   ],
+   "transliterations": [
+    "num banhchok samlor namya"
+   ],
+   "description": {
+    "km": "នំបញ្ចុកជាមួយសម្លការីក្រហម ធ្វើពីគ្រឿងក្រហម ខ្ទិះដូង និងត្រី ច្រើនដាក់កាពិ និងទឹកត្រី។",
+    "en": "Num banhchok with a red curry of red kroeung, coconut milk and fish, often with shrimp paste and fish sauce."
+   },
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-rice-noodle-dishes",
+    "cat-samlor-kari"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-banhchok-samlor-namya-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-num-banhchok-samlor-namya"
+   ],
+   "sourceIds": [
+    "src-wp-num-banhchok",
+    "src-kfr-ka-ri-nam-ya"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-banhchok-kampot",
+   "slug": "num-banhchok-kampot",
+   "name": {
+    "km": "នំបញ្ចុកកំពត",
+    "en": "Num banhchok Kampot (cold Kampot noodles)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "num banhchok Kampot"
+   ],
+   "description": {
+    "km": "មុខម្ហូបពិសេសរបស់ខេត្តកំពត ដែលគេបរិភោគត្រជាក់ ធ្វើជាមួយសណ្ដែកដី បង្គាក្រៀម ទឹកត្រីកំពត និងពេលខ្លះប្រហិតត្រីហាន់ជាចំណិត។",
+    "en": "A Kampot specialty eaten cold rather than at room temperature, prepared with peanuts, dried shrimp, Kampot fish sauce and sometimes sliced fish cake."
+   },
+   "categoryIds": [
+    "cat-salads",
+    "cat-rice-noodle-dishes"
+   ],
+   "provinceIds": [
+    "prov-kampot"
+   ],
+   "recipeIds": [
+    "rec-num-banhchok-kampot-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-num-banhchok-kampot"
+   ],
+   "sourceIds": [
+    "src-wp-num-banhchok"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-muk-mee",
+   "slug": "muk-mee",
+   "name": {
+    "km": "ម៉ុកមី",
+    "en": "Muk mee (crispy rice vermicelli salad)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "muk mee"
+   ],
+   "description": {
+    "km": "ញាំមីសួចៀនស្រួយតាមបែបខ្មែរ ដាក់គ្រឿងរោយច្រើនមុខ ដែលមានប្រភពពីម្ហូបរាជវាំង។",
+    "en": "A Khmer-style salad of fried rice vermicelli with a wide array of toppings, listed among dishes of palace origin."
+   },
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-salads"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-muk-mee-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-muk-mee"
+   ],
+   "sourceIds": [
+    "src-wp-khmer-royal-cuisine"
+   ],
+   "cultureArticleIds": [
+    "cult-khmer-royal-cuisine"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-amok-trei",
+   "slug": "amok-trei",
+   "name": {
+    "km": "អាម៉ុកត្រី",
+    "en": "Amok trei (steamed fish amok)"
+   },
+   "aliases": [
+    "fish amok",
+    "amok trey"
+   ],
+   "transliterations": [
+    "amok trei"
+   ],
+   "description": {
+    "km": "ត្រីចំហុយជាមួយខ្ទិះដូង និងគ្រឿង រហូតដល់កកទន់ដូចនំសង់ខ្យា ច្រើនតែក្នុងចានស្លឹកចេក។ គេហៅវាថាជាម្ហូបជាតិកម្ពុជា។ គ្រឿងសំខាន់មួយគឺខ្ជាយ ហើយអ្នកធ្វើម្ហូបជាច្រើនដាក់ស្លឹកញរ។ នៅផ្ទះ គេក៏ធ្វើអាម៉ុករាវជាងនេះដែរ។",
+    "en": "Fish steamed with coconut milk and kroeung until it sets to a soft, mousse-like custard, often in banana-leaf cups. It is widely called Cambodia’s national dish. A key aromatic in the paste is fingerroot (krachai), and many cooks add noni leaf; a looser, soupier version is also cooked at home."
+   },
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-steamed",
+    "cat-fish-seafood"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-amok-trei-kmwiki"
+   ],
+   "mediaIds": [
+    "media-amok-trei"
+   ],
+   "sourceIds": [
+    "src-wp-fish-amok",
+    "src-wp-khmer-royal-cuisine",
+    "src-cambodiancookbook-com",
+    "src-chef-nak",
+    "src-phn-amok",
+    "src-kfr-ar-mok-trey"
+   ],
+   "cultureArticleIds": [
+    "cult-history-of-cambodian-cuisine",
+    "cult-kroeung",
+    "cult-khmer-royal-cuisine",
+    "cult-food-diplomacy"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-nataing",
+   "slug": "nataing",
+   "name": {
+    "km": "ណាតាំង",
+    "en": "Nataing (pork and coconut dip with rice crackers)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "nataing"
+   ],
+   "description": {
+    "km": "ទឹកជ្រលក់ខាប់ធ្វើពីសាច់ជ្រូកចិញ្ច្រាំស្លជាមួយខ្ទិះដូង និងសណ្ដែកដី បរិភោគជាមួយបាយក្ដាំងស្រួយ។ ប្រភេទរាជវាំងប្រើសាច់មាន់ចិញ្ច្រាំម៉ដ្ឋ ហើយប្រភេទមួយទៀតប្រើបង្កងសមុទ្រ។",
+    "en": "A creamy dip of minced pork cooked in coconut milk with peanuts, eaten with crisp rice cakes. A royal version uses finely strained chicken, and another uses lobster."
+   },
+   "categoryIds": [
+    "cat-dips-sauces",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-nataing-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-nataing"
+   ],
+   "sourceIds": [
+    "src-wp-nataing",
+    "src-wp-khmer-royal-cuisine"
+   ],
+   "cultureArticleIds": [
+    "cult-khmer-royal-cuisine"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-cha-kroeung",
+   "slug": "cha-kroeung",
+   "name": {
+    "km": "ឆាគ្រឿង",
+    "en": "Cha kroeung (stir-fry with yellow kroeung)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "cha kroeung"
+   ],
+   "description": {
+    "km": "សាច់គោ សាច់ជ្រូក ឬសាច់មាន់ប្រឡាក់គ្រឿងលឿង ហើយឆាជាមួយបន្លែដូចជា ខ្ទឹមស ខ្ទឹមបារាំង និងម្ទេសប្លោក បរិភោគជាមួយបាយ។ វាជាម្ហូបតាមផ្លូវដ៏ពេញនិយម។",
+    "en": "Beef, pork or chicken marinated in yellow kroeung and stir-fried with vegetables such as garlic, onion and bell pepper, served with steamed rice. It is a popular street food dish."
+   },
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-stir-fried",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-cha-kroeung-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-cha-kroeung"
+   ],
+   "sourceIds": [
+    "src-wp-cha-kroeung",
+    "src-kfr-82f926a3ca"
+   ],
+   "cultureArticleIds": [
+    "cult-kroeung"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-chha-khnhei",
+   "slug": "chha-khnhei",
+   "name": {
+    "km": "ឆាខ្ញី",
+    "en": "Chha khnhei (ginger stir-fry)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "chha kh’nhei"
+   ],
+   "description": {
+    "km": "សាច់ (ភាគច្រើនសាច់មាន់ អន្ទង់ ឬកង្កែប ហើយក៏មានសាច់ជ្រូកដែរ) ឆាជាមួយខ្ញីហាន់ស្ដើងៗ ម្រេច ខ្ទឹមស ទឹកស៊ីអ៊ីវ និងស្ករត្នោត ហើយដាក់ម្រះព្រៅ។ ខ្ញីឆាតែបន្តិចដើម្បីរក្សារសហឹរ។",
+    "en": "Meat (usually chicken, eel or frog; pork versions also exist) stir-fried with matchsticks of ginger, black pepper, garlic, soy sauce and palm sugar, finished with holy basil. The ginger is cooked only briefly to keep its bite."
+   },
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-stir-fried"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-chha-khnhei-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-chha-khnhei"
+   ],
+   "sourceIds": [
+    "src-wp-chha-kh-nhei",
+    "src-kfr-chhor-eung-chum-ny-chrouk-khchey-chha-khnhey"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-chha-trob",
+   "slug": "chha-trob",
+   "name": {
+    "km": "ឆាត្រប់",
+    "en": "Chha trob (charred eggplant with pork)"
+   },
+   "aliases": [
+    "dot trob",
+    "ដុតត្រប់"
+   ],
+   "transliterations": [
+    "chha trob"
+   ],
+   "description": {
+    "km": "ត្រប់ដុតជាមួយសាច់ជ្រូកចិញ្ច្រាំ និងសៀង ឆាក្នុងទឹកប្រេងខ្យង ហើយរោយស្លឹកខ្ទឹម។ វាជាម្ហូបធម្មតារបស់ខ្មែរក្រោមនៅដីសណ្ដទន្លេមេគង្គ។",
+    "en": "Chargrilled eggplant with minced pork and fermented soybeans, stir-fried in oyster sauce and garnished with spring onion. It is a typical Khmer Krom dish of the Mekong Delta."
+   },
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-vegetable-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-chha-trob-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-chha-trob"
+   ],
+   "sourceIds": [
+    "src-wp-chha-trob"
+   ],
+   "cultureArticleIds": [
+    "cult-khmer-krom-cuisine"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-lok-lak",
+   "slug": "lok-lak",
+   "name": {
+    "km": "ឡុកឡាក់",
+    "en": "Lok lak (stir-fried beef with lime-pepper dip)"
+   },
+   "aliases": [
+    "beef lok lak",
+    "loc lac",
+    "shaking beef",
+    "ឡុកឡាក់សាច់គោ"
+   ],
+   "transliterations": [
+    "lok lak"
+   ],
+   "description": {
+    "km": "សាច់គោកាត់ជាដុំការ៉េប្រឡាក់គ្រឿង ឆាក្នុងខ្ទះក្ដៅខ្លាំង ហើយដាក់លើសាឡាដ ប៉េងប៉ោះ និងខ្ទឹមបារាំង បរិភោគជាមួយទឹកម្រេច (ទឹកក្រូចឆ្មារ អំបិល និងម្រេច) បាយ ហើយពេលខ្លះមានពងមាន់ចៀន ឬដំឡូងបំពង។",
+    "en": "Cubes of marinated beef seared in a hot wok and served on lettuce, tomato and onion with a dipping sauce of lime juice, salt and black pepper (tuk meric), usually with rice and sometimes a fried egg or fries."
+   },
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-stir-fried",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-lok-lak-phnomenon"
+   ],
+   "mediaIds": [
+    "media-lok-lak"
+   ],
+   "sourceIds": [
+    "src-wp-shaking-beef",
+    "src-wp-cambodian-cuisine",
+    "src-phn-loclac",
+    "src-chef-nak",
+    "src-kfr-cha-lok-lak"
+   ],
+   "cultureArticleIds": [
+    "cult-history-of-cambodian-cuisine",
+    "cult-kampot-pepper"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-kampot-pepper-crab",
+   "slug": "kampot-pepper-crab",
+   "name": {
+    "km": "ក្ដាមឆាម្រេចកំពត",
+    "en": "Kampot pepper crab"
+   },
+   "aliases": [
+    "Kep crab with green pepper",
+    "ឆាក្តាមម្រេច",
+    "ក្ដាមឆាម្រេចខ្ចី"
+   ],
+   "transliterations": [
+    "kdam chha mrech Kampot"
+   ],
+   "description": {
+    "km": "ក្ដាមឆាជាមួយខ្ទឹមស ស្ករត្នោត ស្លឹកខ្ទឹម ទឹកត្រី និងម្រេចខ្ចីកំពត ជាមុខម្ហូបពិសេសរបស់ខេត្តកំពត និងកែប។",
+    "en": "Crab stir-fried with garlic, palm sugar, spring onion, fish sauce and fresh green Kampot peppercorns, a regional specialty of Kampot and Kep."
+   },
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-stir-fried",
+    "cat-fish-seafood"
+   ],
+   "provinceIds": [
+    "prov-kampot",
+    "prov-kep"
+   ],
+   "recipeIds": [
+    "rec-kampot-pepper-crab-phnomenon"
+   ],
+   "mediaIds": [
+    "media-kampot-pepper-crab"
+   ],
+   "sourceIds": [
+    "src-wp-kampot-pepper-crab",
+    "src-kfr-38cefd64c3"
+   ],
+   "cultureArticleIds": [
+    "cult-kampot-pepper"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-trey-kho",
+   "slug": "trey-kho",
+   "name": {
+    "km": "ត្រីខ",
+    "en": "Trey kho (caramelised braised fish)"
+   },
+   "aliases": [
+    "caramelised fish",
+    "braised fish"
+   ],
+   "transliterations": [
+    "trei kho"
+   ],
+   "description": {
+    "km": "ត្រីទឹកសាបខយឺតៗជាមួយស្ករត្នោតដាំឡើងពណ៌ ខ្ទឹមស ទឹកត្រី និងម្រេច រហូតដល់ស្អិត និងខ្មៅ បរិភោគជាមួយបាយ។ ប្រភេទមួយរោយស្វាយខ្ចីចិតពីលើ ហើយមួយទៀតដាក់ប៉េងប៉ោះ។",
+    "en": "Freshwater fish slowly braised with caramelised palm sugar, garlic, fish sauce and pepper until sticky and dark, eaten with rice. One documented version tops it with shredded green mango; another adds tomato."
+   },
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-braised",
+    "cat-fish-seafood"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-trey-kho-svay-fao"
+   ],
+   "mediaIds": [
+    "media-trey-kho"
+   ],
+   "sourceIds": [
+    "src-fao-ocop-food-book-2026",
+    "src-wp-cambodian-cuisine",
+    "src-kfr-0afb115590"
+   ],
+   "cultureArticleIds": [
+    "cult-fish-and-meat"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-kho-sach-chrouk",
+   "slug": "kho-sach-chrouk",
+   "name": {
+    "km": "ខសាច់ជ្រូក",
+    "en": "Kho sach chrouk (caramelised braised pork)"
+   },
+   "aliases": [
+    "braised pork and eggs",
+    "ខជើងជ្រូកពងទា"
+   ],
+   "transliterations": [
+    "kho sach chrouk"
+   ],
+   "description": {
+    "km": "សាច់ជ្រូកខជាមួយស្ករដាំឡើងពណ៌ និងទឹកត្រី ឬទឹកស៊ីអ៊ីវ ច្រើនដាក់ពងទាស្ងោរ។ បច្ចេកទេសខត្រូវបានភ្ជាប់ទៅនឹងម្ហូបវៀតណាម។",
+    "en": "Pork braised in caramelised sugar and fish sauce or soy sauce, often with boiled duck eggs. The braising technique is attributed to Vietnamese kho."
+   },
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-braised",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-kho-sach-chrouk-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-kho-sach-chrouk"
+   ],
+   "sourceIds": [
+    "src-kfr-khor-sach-chrouk",
+    "src-kfr-khor-cherng-chruk-pong-tea",
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-pong-moan-chien-sach-chrouk-trei-ngeat",
+   "slug": "pong-moan-chien-sach-chrouk-trei-ngeat",
+   "name": {
+    "km": "ពងមាន់ចៀនសាច់ជ្រូកត្រីងៀត",
+    "en": "Pork and dried fish omelette"
+   },
+   "aliases": [
+    "sach chrouk trey ngiet porng tea"
+   ],
+   "transliterations": [
+    "sach chrouk trei ngeat pong moan chien"
+   ],
+   "description": {
+    "km": "ពងមាន់ចៀនជាមួយសាច់ជ្រូកចិញ្ច្រាំ និងត្រីងៀតហាន់ល្អិត បរិភោគជាមួយត្រសក់ និងប៉េងប៉ោះខ្ចី។",
+    "en": "An everyday omelette of minced pork and finely chopped dried salted fish (trey ngiet), served with cucumber and green tomato."
+   },
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-egg-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-omelette-pork-trey-ngiet-phnomenon"
+   ],
+   "mediaIds": [
+    "media-pong-moan-chien-sach-chrouk-trei-ngeat"
+   ],
+   "sourceIds": [
+    "src-phn-omelette"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-prahok",
+   "slug": "prahok",
+   "name": {
+    "km": "ប្រហុក",
+    "en": "Prahok (fermented fish paste)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "prahok"
+   ],
+   "description": {
+    "km": "ត្រីប្រឡាក់អំបិលផ្អាប់ ដែលគេប្រើបង្កើនរសជាតិស្ទើរគ្រប់ម្ហូបខ្មែរ លាយជាមួយបាយ ឬធ្វើជាទឹកជ្រលក់។ វាចាប់ផ្ដើមជាវិធីរក្សាទុកត្រីសម្រាប់ខែដែលខ្វះត្រីស្រស់។ ប្រហុកឆ្អឹងធ្វើពីត្រីតូចៗទាំងមូល ដាក់អំបិលតិច រីឯប្រហុកសាច់ធ្វើពីត្រីធំៗដកឆ្អឹង ដាក់អំបិលច្រើន។",
+    "en": "Salted, fermented fish paste used to season almost every Khmer dish, mixed with rice or served as a dip. It began as a way to preserve fish for the months when fresh fish is scarce. Prahok chhoeung is made from small whole fish with less salt; prahok sach from larger deboned fish with more salt."
+   },
+   "categoryIds": [
+    "cat-preserved-fermented",
+    "cat-condiments",
+    "cat-fermented-fish"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-prahok-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-prahok"
+   ],
+   "sourceIds": [
+    "src-wp-prahok",
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [
+    "cult-prahok-and-fermented-fish",
+    "cult-food-diplomacy"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-prahok-ktis",
+   "slug": "prahok-ktis",
+   "name": {
+    "km": "ប្រហុកខ្ទិះ",
+    "en": "Prahok ktis (prahok and coconut pork dip)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "prahok ktis"
+   ],
+   "description": {
+    "km": "ទឹកជ្រលក់ខាប់ធ្វើពីប្រហុក សាច់ជ្រូកចិញ្ច្រាំ គ្រឿងលឿង និងក្បាលខ្ទិះ ដាក់អម្ពិល និងស្ករត្នោត ជាមួយត្រប់តូចៗ និងស្លឹកក្រូចសើច បរិភោគជាមួយបន្លែស្រស់។",
+    "en": "A rich dip of prahok, minced pork, yellow kroeung and coconut cream, balanced with tamarind and palm sugar, with pea eggplants and kaffir lime leaf, eaten with fresh vegetables."
+   },
+   "categoryIds": [
+    "cat-dips-sauces"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-prahok-ktis-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-prahok-ktis"
+   ],
+   "sourceIds": [
+    "src-wp-prahok-ktis",
+    "src-wp-cambodian-cuisine",
+    "src-kfr-d0f52883bc"
+   ],
+   "cultureArticleIds": [
+    "cult-prahok-and-fermented-fish",
+    "cult-food-diplomacy"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-prahok-ang",
+   "slug": "prahok-ang",
+   "name": {
+    "km": "ប្រហុកអាំង",
+    "en": "Prahok ang (grilled prahok in banana leaf)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "prahok ang"
+   ],
+   "description": {
+    "km": "ប្រហុកដែលគេយកមកអាំងធ្វើជាម្ហូបមួយមុខ។ ព័ត៌មានរូបមន្តត្រូវការប្រភពបន្ថែម។",
+    "en": "Prahok prepared as a dish in its own right by grilling. Recipe details still need a source."
+   },
+   "categoryIds": [
+    "cat-dips-sauces",
+    "cat-grilled"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-prahok-ang-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-prahok-ang"
+   ],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-prahok-chien",
+   "slug": "prahok-chien",
+   "name": {
+    "km": "ប្រហុកចៀន",
+    "en": "Prahok chien (fried prahok)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "prahok chian"
+   ],
+   "description": {
+    "km": "ប្រហុកចៀនជាម្ហូបមួយមុខ។ ព័ត៌មានរូបមន្តត្រូវការប្រភពបន្ថែម។",
+    "en": "Prahok fried as a dish in its own right. Recipe details still need a source."
+   },
+   "categoryIds": [
+    "cat-dips-sauces",
+    "cat-deep-fried"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-prahok-chien-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-prahok-chien"
+   ],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-teuk-kroeung",
+   "slug": "teuk-kroeung",
+   "name": {
+    "km": "ទឹកគ្រឿង",
+    "en": "Teuk kroeung (prahok and kroeung dip)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "tuk kroeung"
+   ],
+   "description": {
+    "km": "ទឹកជ្រលក់ធ្វើពីគ្រឿងខៀវបុកជាមួយប្រហុក បរិភោគជាមួយបន្លែស្រស់ ឬស្រុះទឹកក្ដៅ និងបាយ ជាម្ហូបបន្ទាប់បន្សំ ឬជាអាហារមួយពេល។",
+    "en": "A dip of green kroeung pounded with prahok, eaten with fresh or lightly blanched vegetables and rice, either as a side dish or as a meal in itself."
+   },
+   "categoryIds": [
+    "cat-dips-sauces"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-teuk-kroeung-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-teuk-kroeung"
+   ],
+   "sourceIds": [
+    "src-wp-kroeung",
+    "src-wp-cambodian-cuisine",
+    "src-kfr-toek-kreang"
+   ],
+   "cultureArticleIds": [
+    "cult-kroeung",
+    "cult-prahok-and-fermented-fish"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-mam",
+   "slug": "mam",
+   "name": {
+    "km": "មាំ",
+    "en": "Mam (fermented fish with roasted rice)"
+   },
+   "aliases": [
+    "ម៉ាំ"
+   ],
+   "transliterations": [
+    "mam"
+   ],
+   "description": {
+    "km": "គ្រឿងសមុទ្រ ឬត្រីផ្អាប់ដោយបច្ចេកទេសពិសេស ដែលនៅសល់ជាដុំៗ។ គេលាយសាច់ត្រីរ៉ស់ជាមួយអំបិល អង្ករដំណើបក្រហមលីង និងស្ករត្នោត ហើយផ្អាប់ជាងមួយឆ្នាំ ធ្វើឲ្យមានរសផ្អែម និងពណ៌ក្រហម។",
+    "en": "Seafood fermented with a special technique so that solid pieces remain. Snakehead fillets are mixed with salt, roasted red sticky rice and palm sugar and fermented for more than a year, giving an earthier, sweeter, reddish product."
+   },
+   "categoryIds": [
+    "cat-preserved-fermented",
+    "cat-fermented-fish"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-mam-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-mam"
+   ],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [
+    "cult-prahok-and-fermented-fish"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-kapi",
+   "slug": "kapi",
+   "name": {
+    "km": "កាពិ",
+    "en": "Kapi (fermented shrimp paste)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "kapi"
+   ],
+   "description": {
+    "km": "កាពិធ្វើពីបង្គាលាងស្អាត ប្រឡាក់អំបិល ហាលថ្ងៃ ហើយបុក និងហាលម្ដងទៀតច្រើនដង។ ពេលលាយជាមួយស្ករ ខ្ទឹមស ក្រូចឆ្មារ ម្ទេស និងសណ្ដែកដី វាក្លាយជាទឹកជ្រលក់សម្រាប់បន្លែ ផ្លែឈើ សាច់ និងត្រី។",
+    "en": "A smooth paste of cleaned, salted and dried shrimp, pounded and sun-dried repeatedly. Mixed with sugar, garlic, lime, chilli and peanuts it becomes a dip for vegetables, fruit, meat and fish."
+   },
+   "categoryIds": [
+    "cat-preserved-fermented",
+    "cat-condiments",
+    "cat-fermented-fish"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-kapi-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-kapi"
+   ],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [
+    "cult-prahok-and-fermented-fish"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-trey-ngiet",
+   "slug": "trey-ngiet",
+   "name": {
+    "km": "ត្រីងៀត",
+    "en": "Trey ngiet (salted sun-dried fish)"
+   },
+   "aliases": [
+    "dried salted fish"
+   ],
+   "transliterations": [
+    "trei ngeat"
+   ],
+   "description": {
+    "km": "ត្រីប្រឡាក់អំបិល ហើយហាលថ្ងៃ ដែលមានគ្រប់ផ្សារនៅកម្ពុជា។ គេចៀន ឬអាំង ហើយបរិភោគជាមួយបាយ ឬបបរ ជាពិសេសពេលព្រឹក។",
+    "en": "Fish salted and dried in the sun, a constant presence in Cambodian markets. It is fried or grilled and eaten with rice or porridge, especially at breakfast."
+   },
+   "categoryIds": [
+    "cat-preserved-fermented",
+    "cat-dried-fish-seafood"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-trey-ngiet-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-trey-ngiet"
+   ],
+   "sourceIds": [
+    "src-phn-omelette",
+    "src-kfr-vity-tver-trey-ngeat-chha-anh",
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [
+    "cult-fish-and-meat",
+    "cult-meals-and-etiquette"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-trey-chha-eur",
+   "slug": "trey-chha-eur",
+   "name": {
+    "km": "ត្រីឆ្អើរ",
+    "en": "Trey chha-eur (smoke-dried fish)"
+   },
+   "aliases": [
+    "dried smoked fish"
+   ],
+   "transliterations": [
+    "trei chhaeur"
+   ],
+   "description": {
+    "km": "ត្រីឆ្អើរលើផ្សែង ដែលគេហែកដាក់ញាំស្វាយ បុកស្វាយ ឬស្លជាសម្ល។",
+    "en": "Fish dried over smoke, shredded into salads such as nhoam svay and bok svay or cooked in soups."
+   },
+   "categoryIds": [
+    "cat-preserved-fermented",
+    "cat-dried-fish-seafood"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-trey-chha-eur-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-trey-chha-eur"
+   ],
+   "sourceIds": [
+    "src-fao-ocop-food-book-2026",
+    "src-kfr-bok-svay-trey-cha-er",
+    "src-kfr-sam-lor-ma-chou-trey-cha-er"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-sach-krok",
+   "slug": "sach-krok",
+   "name": {
+    "km": "សាច់ក្រក",
+    "en": "Sach krok (Khmer pork sausage)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "sach krok"
+   ],
+   "description": {
+    "km": "សាច់ក្រកធ្វើពីសាច់ជ្រូកចិញ្ច្រាំ មានរសហឹរ ឬផ្អែមប្រៃ បរិភោគជាមួយបាយ បបរ ឬនំបុ័ង ហើយមានការកត់ត្រាថាគេធ្វើនៅសៀមរាប។",
+    "en": "Spicy or sweet-savoury sausages of ground pork, eaten with steamed rice, porridge or baguette; documented as made in Siem Reap."
+   },
+   "categoryIds": [
+    "cat-preserved-fermented",
+    "cat-sausages-cured-meat"
+   ],
+   "provinceIds": [
+    "prov-siem-reap"
+   ],
+   "recipeIds": [
+    "rec-sach-krok-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-sach-krok"
+   ],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-kwa-ko",
+   "slug": "kwa-ko",
+   "name": {
+    "km": "ខ្វាគោ",
+    "en": "Kwa ko (Khmer beef sausage)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "kwa ko"
+   ],
+   "description": {
+    "km": "ខ្វាគោធ្វើពីសាច់គោ បរិភោគជាមួយបាយ បបរ ឬនំបុ័ង ហើយមានការកត់ត្រាថាគេធ្វើនៅសៀមរាប។",
+    "en": "Beef sausage, eaten with rice, porridge or baguette; documented as made in Siem Reap."
+   },
+   "categoryIds": [
+    "cat-preserved-fermented",
+    "cat-sausages-cured-meat"
+   ],
+   "provinceIds": [
+    "prov-siem-reap"
+   ],
+   "recipeIds": [
+    "rec-kwa-ko-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-kwa-ko"
+   ],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-tung-lamaow",
+   "slug": "tung-lamaow",
+   "name": {
+    "en": "Tung lamaow (Cham beef sausage)"
+   },
+   "aliases": [
+    "tongmo",
+    "tung lo mo"
+   ],
+   "transliterations": [
+    "tongmo"
+   ],
+   "description": {
+    "km": "សាច់ក្រកគោហាលថ្ងៃរបស់សហគមន៍ចាមនៅកម្ពុជា និងវៀតណាម ដាក់ខ្ញី ម្ទេស ផ្កាចន្ទក្រស្នា និងខ្ទឹមស ពេលខ្លះលាយបាយដំណើប បន្ទាប់មកអាំង ហើយបរិភោគជាមួយល្ហុងជ្រក់ ឬទឹកស៊ីអ៊ីវ។",
+    "en": "A sun-dried beef sausage of the Cham community in Cambodia and Vietnam, flavoured with ginger, chilli, star anise and garlic, sometimes with sticky rice, then grilled and served with pickled papaya or soy sauce."
+   },
+   "categoryIds": [
+    "cat-preserved-fermented",
+    "cat-sausages-cured-meat"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-tung-lamaow-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-tung-lamaow"
+   ],
+   "sourceIds": [
+    "src-wp-tongmo"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-nhoam-svay",
+   "slug": "nhoam-svay",
+   "name": {
+    "km": "ញាំស្វាយ",
+    "en": "Nhoam svay (green mango salad with smoked fish)"
+   },
+   "aliases": [
+    "green mango salad"
+   ],
+   "transliterations": [
+    "nhoam svay"
+   ],
+   "description": {
+    "km": "ស្វាយខ្ចីចិតជាសរសៃ លាយជាមួយបន្លែ ត្រីឆ្អើរ បង្គាក្រៀម និងជីរស្រស់ ក្នុងទឹកញាំធ្វើពីទឹកត្រី ទឹកក្រូចឆ្មារ ខ្ទឹមស ម្ទេស និងស្ករត្នោត ហើយរោយសណ្ដែកដី។",
+    "en": "Shredded unripe mango with vegetables, dried smoked fish, dried shrimp and fresh herbs in a dressing of fish sauce, lime juice, garlic, chilli and palm sugar, usually topped with peanuts."
+   },
+   "categoryIds": [
+    "cat-salads"
+   ],
+   "provinceIds": [
+    "prov-siem-reap"
+   ],
+   "recipeIds": [
+    "rec-nhoam-svay-fao"
+   ],
+   "mediaIds": [
+    "media-nhoam-svay"
+   ],
+   "sourceIds": [
+    "src-wp-nhoam-svay",
+    "src-fao-ocop-food-book-2026",
+    "src-cambodiancookbook-com",
+    "src-kfr-nham-svay-bong-kea-kream"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-bok-lhong",
+   "slug": "bok-lhong",
+   "name": {
+    "km": "បុកល្ហុង",
+    "en": "Bok lhong (pounded green papaya salad)"
+   },
+   "aliases": [
+    "green papaya salad"
+   ],
+   "transliterations": [
+    "bok l’hong"
+   ],
+   "description": {
+    "km": "ល្ហុងខ្ចីចិតបុកក្នុងត្បាល់ជាមួយទឹកញាំហឹរ ជូរ និងប្រៃ។ វាជាអាហារតាមផ្លូវដ៏ពេញនិយមនៅកម្ពុជា។",
+    "en": "Shredded green papaya pounded in a mortar with a spicy, sour and salty dressing. It is a popular street food in Cambodia."
+   },
+   "categoryIds": [
+    "cat-salads"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-bok-lhong-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-bok-lhong"
+   ],
+   "sourceIds": [
+    "src-wp-green-papaya-salad",
+    "src-kmwp-49757",
+    "src-kfr-79d50e86f8"
+   ],
+   "cultureArticleIds": [
+    "cult-kitchen-and-utensils"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-pleah-sach-ko",
+   "slug": "pleah-sach-ko",
+   "name": {
+    "km": "ភ្លាសាច់គោ",
+    "en": "Pleah sach ko (lime-cured beef salad)"
+   },
+   "aliases": [
+    "Cambodian beef ceviche"
+   ],
+   "transliterations": [
+    "pleah sach ko"
+   ],
+   "description": {
+    "km": "សាច់គោស្រស់ហាន់ស្ដើងៗ ភ្លាជាមួយទឹកក្រូចឆ្មារ ស្ករត្នោត ស្លឹកគ្រៃ និងខ្ទឹមស លាយជាមួយខ្ទឹមក្រហម សណ្ដែកបណ្ដុះ ជីរអង្កាម និងជីរនាងវង ក្នុងទឹកញាំធ្វើពីប្រហុក ទឹកត្រី ក្រូចឆ្មារ ស្ករត្នោត ខ្ទឹមស និងម្ទេស។",
+    "en": "Thinly sliced raw beef cured in lime juice with palm sugar, lemongrass and garlic, mixed with shallot, bean sprouts, mint and basil in a dressing of prahok, fish sauce, lime, palm sugar, garlic and chilli."
+   },
+   "categoryIds": [
+    "cat-salads",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-pleah-sach-ko-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-pleah-sach-ko"
+   ],
+   "sourceIds": [
+    "src-wp-pleah-sach-ko",
+    "src-kfr-746429c3c6"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-nhoam-kroch-thlong",
+   "slug": "nhoam-kroch-thlong",
+   "name": {
+    "km": "ញាំក្រូចថ្លុង",
+    "en": "Nhoam kroch thlong (pomelo salad)"
+   },
+   "aliases": [
+    "pomelo salad",
+    "ញុំាក្រូចថ្លុង"
+   ],
+   "transliterations": [
+    "nhoam kroch thlong"
+   ],
+   "description": {
+    "km": "ញាំក្រូចថ្លុង ជាញាំដ៏ពេញនិយមមួយ ហើយស្ថិតក្នុងបញ្ជីម្ហូបផ្សព្វផ្សាយក្នុងយុទ្ធនាការការទូតម្ហូបអាហាររបស់កម្ពុជា។ ព័ត៌មានរូបមន្តត្រូវការប្រភពបន្ថែម។",
+    "en": "A pomelo salad listed among the most popular Cambodian salads and among the dishes promoted in Cambodia’s food diplomacy campaign. Recipe details still need a source."
+   },
+   "categoryIds": [
+    "cat-salads"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-nhoam-kroch-thlong-cadt-edu"
+   ],
+   "mediaIds": [],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [
+    "cult-food-diplomacy"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-larb",
+   "slug": "larb",
+   "name": {
+    "km": "ឡាប",
+    "en": "Larb (minced meat or fish salad)"
+   },
+   "aliases": [
+    "laap"
+   ],
+   "transliterations": [
+    "larb"
+   ],
+   "description": {
+    "km": "ញាំសាច់ចិញ្ច្រាំ (សាច់មាន់ សាច់ជ្រូក សាច់គោ ឬត្រី) ជាមួយជីរ និងទឹកញាំជូរ ដែលពេញនិយមនៅកម្ពុជា ហើយក៏មាននៅឡាវ និងថៃដែរ។",
+    "en": "A salad of minced chicken, pork, beef or fish with herbs and a sour dressing, listed among popular Cambodian salads and shared with Lao and Thai cooking."
+   },
+   "categoryIds": [
+    "cat-salads",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-larb-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-larb"
+   ],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-kfr-39309fe5a0",
+    "src-kfr-lab-trey-rors"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-aluek-trei-ngeat",
+   "slug": "aluek-trei-ngeat",
+   "name": {
+    "km": "ឪឡឹកត្រីងៀត",
+    "en": "Watermelon with dried fish"
+   },
+   "aliases": [],
+   "transliterations": [
+    "aluek trei ngeat"
+   ],
+   "description": {
+    "km": "ឪឡឹកផ្អែមបរិភោគជាមួយត្រីងៀតប្រៃ។ នៅកម្ពុជា គេនិយមបរិភោគផ្លែឈើដូចជាឪឡឹកជាមួយត្រីប្រៃ និងបាយ។",
+    "en": "A pairing of sweet watermelon with salty dried fish. Fruit such as watermelon is commonly eaten with heavily salted fish and rice in Cambodia."
+   },
+   "categoryIds": [
+    "cat-salads"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-aluek-trei-ngeat-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-aluek-trei-ngeat"
+   ],
+   "sourceIds": [
+    "src-wp-aluek-trei-ngeat",
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-mango-salad-soup-fao",
+   "slug": "mango-salad-soup-fao",
+   "name": {
+    "en": "Mango salad soup with dried fish"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "សម្លស្រាលដែលដាក់ត្រីងៀត ស្វាយខ្ចី ប៉េងប៉ោះ ត្រសក់ ពងមាន់ និងជីរ ចូលក្នុងទឹកក្ដៅដែលដាក់គ្រឿងរួច ហើយច្រើនបរិភោគត្រជាក់។ FAO បានបោះពុម្ពក្នុងសៀវភៅរូបមន្តអាហារូបត្ថម្ភ ហើយមិនមានឯកសារថាជាម្ហូបប្រពៃណីមានឈ្មោះទេ។",
+    "en": "A light soup in which dried fish, green mango, tomato, cucumber, egg and herbs are added to hot seasoned water; usually served cold. Published by FAO in a nutrition recipe collection; it is not documented as a traditional named dish."
+   },
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-salads"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-mango-salad-soup-fao"
+   ],
+   "mediaIds": [
+    "media-mango-salad-soup-fao"
+   ],
+   "sourceIds": [
+    "src-fao-ocop-food-book-2026"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-ansom",
+   "slug": "num-ansom",
+   "name": {
+    "km": "នំអន្សម",
+    "en": "Num ansom (cylindrical sticky rice cake)"
+   },
+   "aliases": [
+    "ansom",
+    "num ansorm",
+    "នំអន្សមខ្មែរ"
+   ],
+   "transliterations": [
+    "num ansom"
+   ],
+   "description": {
+    "km": "នំរាងស៊ីឡាំងធ្វើពីអង្ករដំណើប ខ្ចប់ស្លឹកចេក មានស្នូលចេក ខ្នុរ ឬសាច់ជ្រូក ហើយភាគច្រើនចំហុយ ឬស្ងោរ ប៉ុន្តែក៏អាចអាំង ឬចៀនបានដែរ។",
+    "en": "A cylinder-shaped cake of glutinous rice wrapped in banana leaves, filled with banana, jackfruit or pork and usually steamed; it can also be grilled or fried. Filled versions are recorded as variations."
+   },
+   "categoryIds": [
+    "cat-desserts",
+    "cat-rice-cakes",
+    "cat-sticky-rice-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-ansom-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-num-ansom"
+   ],
+   "sourceIds": [
+    "src-wp-num-ansom",
+    "src-kmwp-27328",
+    "src-kmwp-26056",
+    "src-wp-num-kom"
+   ],
+   "cultureArticleIds": [
+    "cult-rice-in-cambodia",
+    "cult-festival-food"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-ansom-chek",
+   "slug": "num-ansom-chek",
+   "name": {
+    "km": "នំអន្សមចេក",
+    "en": "Num ansom chek (sticky rice cake with banana)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "num ansom chek"
+   ],
+   "description": {
+    "km": "នំអន្សមមានស្នូលចេក ជាបង្អែមធ្វើពីអង្ករដ៏ពេញនិយមបំផុតមួយ។",
+    "en": "Num ansom filled with sugar banana, one of the most popular Cambodian rice-based desserts."
+   },
+   "categoryIds": [
+    "cat-desserts",
+    "cat-rice-cakes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-ansom-chek-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-num-ansom-chek"
+   ],
+   "sourceIds": [
+    "src-wp-num-ansom",
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-ansom-chrouk",
+   "slug": "num-ansom-chrouk",
+   "name": {
+    "km": "នំអន្សមជ្រូក",
+    "en": "Num ansom chrouk (sticky rice cake with pork)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "num ansom chrouk"
+   ],
+   "description": {
+    "km": "នំអន្សមរសប្រៃមានស្នូលសាច់ជ្រូក។",
+    "en": "A savoury num ansom filled with pork."
+   },
+   "categoryIds": [
+    "cat-desserts",
+    "cat-rice-cakes",
+    "cat-sticky-rice-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-ansom-chrouk-kmwiki"
+   ],
+   "mediaIds": [
+    "media-num-ansom-chrouk"
+   ],
+   "sourceIds": [
+    "src-wp-num-ansom"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-ansom-khnol",
+   "slug": "num-ansom-khnol",
+   "name": {
+    "km": "នំអន្សមខ្នុរ",
+    "en": "Num ansom khnol (sticky rice cake with jackfruit)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "num ansom khnao"
+   ],
+   "description": {
+    "km": "នំអន្សមមានស្នូលខ្នុរ។",
+    "en": "Num ansom filled with jackfruit."
+   },
+   "categoryIds": [
+    "cat-desserts",
+    "cat-rice-cakes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-ansom-khnol-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-num-ansom-khnol"
+   ],
+   "sourceIds": [
+    "src-wp-num-ansom"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-kom",
+   "slug": "num-kom",
+   "name": {
+    "km": "នំគម",
+    "en": "Num kom (pyramid sticky rice cake)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "num kom"
+   ],
+   "description": {
+    "km": "នំចំហុយធ្វើពីម្សៅដំណើប មានស្នូលដូងកោស ស្ករត្នោត និងល្ងលីង ខ្ចប់ស្លឹកចេកជារាងពីរ៉ាមីត។",
+    "en": "A steamed cake of glutinous rice flour filled with grated coconut, palm sugar and toasted sesame, wrapped in banana leaves in a distinctive pyramid shape."
+   },
+   "categoryIds": [
+    "cat-desserts",
+    "cat-rice-cakes",
+    "cat-coconut-desserts"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-kom-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-num-kom"
+   ],
+   "sourceIds": [
+    "src-wp-num-kom",
+    "src-wp-num-ansom"
+   ],
+   "cultureArticleIds": [
+    "cult-festival-food"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-akor",
+   "slug": "num-akor",
+   "name": {
+    "km": "នំអាកោរ",
+    "en": "Num akor (steamed fermented rice cakes)"
+   },
+   "aliases": [
+    "nom akor",
+    "num akor tnaot",
+    "នំអាកោ"
+   ],
+   "transliterations": [
+    "num ah kor"
+   ],
+   "description": {
+    "km": "នំចំហុយតូចៗធ្វើពីម្សៅអង្ករដែលផ្អាប់ ហើយក៏មានប្រភេទដាក់ផ្លែត្នោតដែរ។",
+    "en": "Small steamed cakes made from fermented rice flour; palm-fruit versions are also made."
+   },
+   "categoryIds": [
+    "cat-desserts",
+    "cat-rice-cakes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-akor-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-num-akor"
+   ],
+   "sourceIds": [
+    "src-wp-num-akor"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-plae-ai",
+   "slug": "num-plae-ai",
+   "name": {
+    "km": "នំផ្លែអាយ",
+    "en": "Num plae ai (palm sugar rice balls)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "num plae ai"
+   ],
+   "description": {
+    "km": "នំធ្វើពីម្សៅដំណើបមូលៗ មានស្នូលស្ករត្នោត ហើយរោយដូងកោស ជាបង្អែមពេញនិយមបំផុតមួយ។",
+    "en": "Glutinous rice flour balls filled with palm sugar and coated with grated coconut, one of the most popular rice-based desserts."
+   },
+   "categoryIds": [
+    "cat-desserts",
+    "cat-rice-cakes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-plae-ai-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-num-plae-ai"
+   ],
+   "sourceIds": [
+    "src-wp-num-plae-ai",
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-kreab",
+   "slug": "num-kreab",
+   "name": {
+    "km": "នំក្រៀប",
+    "en": "Num kreab (grilled rice crackers)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "num krieb"
+   ],
+   "description": {
+    "km": "នំស្ដើងរាងមូលសំប៉ែត ធ្វើពីបាយលាយស្ករត្នោត សង្កត់ឲ្យសំប៉ែត ហាលថ្ងៃ ហើយអាំង។ កសិករច្រើនធ្វើពីបាយសល់ដើម្បីរកចំណូលបន្ថែម។",
+    "en": "Thin, round, flat crackers of steamed rice mixed with palm sugar, pressed flat, sun-dried and grilled; often made from leftover rice by farmers for extra income."
+   },
+   "categoryIds": [
+    "cat-street-food-snacks",
+    "cat-rice-cakes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-kreab-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-num-kreab"
+   ],
+   "sourceIds": [
+    "src-wp-num-kreab",
+    "src-kmwp-50617"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-krouch",
+   "slug": "num-krouch",
+   "name": {
+    "km": "នំក្រូច",
+    "en": "Num krouch (sesame balls)"
+   },
+   "aliases": [
+    "jian dui",
+    "sesame balls"
+   ],
+   "transliterations": [
+    "num kroch"
+   ],
+   "description": {
+    "km": "នំម្សៅដំណើបមូលៗរោយល្ង ហើយចៀន ដាក់ឈ្មោះថា «នំក្រូច» ព្រោះរាងដូចផ្លែក្រូច។ ជនអន្តោប្រវេសន៍ចិនបាននាំនំនេះចូលមកកម្ពុជា។",
+    "en": "Fried glutinous rice balls coated in sesame, named \"orange cake\" in Khmer for their shape. They were introduced to Cambodia by Chinese migrants."
+   },
+   "categoryIds": [
+    "cat-desserts",
+    "cat-fried-sweets"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-krouch-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-num-krouch"
+   ],
+   "sourceIds": [
+    "src-wp-jian-dui",
+    "src-kmwp-50616"
+   ],
+   "cultureArticleIds": [
+    "cult-cambodian-chinese-cuisine"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-kapong",
+   "slug": "num-kapong",
+   "name": {
+    "km": "នំកំប៉ុង",
+    "en": "Num kapong (Khmer Krom fried dough)"
+   },
+   "aliases": [
+    "នំជើងជ្រូក"
+   ],
+   "transliterations": [
+    "nom kapong"
+   ],
+   "description": {
+    "km": "នំពិសេសរបស់ខ្មែរនៅតំបន់ឃ្លាំង (Sóc Trăng) នៃដីសណ្ដទន្លេមេគង្គ ដែលពេញនិយមនៅភាគខាងត្បូងវៀតណាម។ ប្លុកខ្មែរក៏ហៅថានំជើងជ្រូកដែរ។",
+    "en": "A Khmer specialty from the Sóc Trăng area of the Mekong Delta that has become popular across southern Vietnam; Khmer blogs also call it num cheung chrouk."
+   },
+   "categoryIds": [
+    "cat-street-food-snacks",
+    "cat-fried-sweets"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-kapong-cadt-edu"
+   ],
+   "mediaIds": [],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-kfr-num-cherng-chrouk-rir-num-kom-pung"
+   ],
+   "cultureArticleIds": [
+    "cult-khmer-krom-cuisine"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-barang",
+   "slug": "num-barang",
+   "name": {
+    "km": "នំបារាំង",
+    "en": "Num barang (Cambodian egg cakes)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "num barang"
+   ],
+   "description": {
+    "km": "នំពងមាន់ខ្មែរ ដែលគេជឿថាមានប្រភពពីព័រទុយហ្គាល់។",
+    "en": "Cambodian egg cakes believed to have Portuguese origins."
+   },
+   "categoryIds": [
+    "cat-desserts"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-barang-cadt-edu"
+   ],
+   "mediaIds": [],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-krop-khnol",
+   "slug": "krop-khnol",
+   "name": {
+    "km": "គ្រាប់ខ្នុរ",
+    "en": "Krop khnol (egg-yolk threads)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "krop khno"
+   ],
+   "description": {
+    "km": "បង្អែមខ្មែរប្រពៃណី ដែលកើតចេញពីបង្អែមព័រទុយហ្គាល់ fios de ovos (សរសៃស្នូលពងស្ងោរក្នុងទឹកស្ករ)។",
+    "en": "A traditional Khmer dessert that descends directly from Portuguese fios de ovos (egg-yolk threads cooked in syrup)."
+   },
+   "categoryIds": [
+    "cat-desserts"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-krop-khnol-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-krop-khnol"
+   ],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [
+    "cult-history-of-cambodian-cuisine"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-vawee",
+   "slug": "vawee",
+   "name": {
+    "km": "វ៉ោយ",
+    "en": "Vawee (royal egg-thread dessert)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "voy"
+   ],
+   "description": {
+    "km": "បង្អែមរាជវាំងដែលមានប្រភពពី fios de ovos របស់ព័រទុយហ្គាល់ រោយផ្លែឈើស្ងោរស្ករ ហើយទុកសម្រាប់ឱកាសពិសេស។ មានលក់តែនៅហាងពីរបីនៅភ្នំពេញ ដែលធ្វើដោយស្ត្រីធ្លាប់រស់នៅក្នុងព្រះបរមរាជវាំង។",
+    "en": "A palace dessert ultimately derived from Portuguese fios de ovos, garnished with candied fruit and reserved for special occasions. It is sold in only a few Phnom Penh shops by women who once lived in the Royal Palace."
+   },
+   "categoryIds": [
+    "cat-desserts"
+   ],
+   "provinceIds": [
+    "prov-phnom-penh"
+   ],
+   "recipeIds": [
+    "rec-vawee-cadt-edu"
+   ],
+   "mediaIds": [],
+   "sourceIds": [
+    "src-wp-khmer-royal-cuisine"
+   ],
+   "cultureArticleIds": [
+    "cult-khmer-royal-cuisine"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-kralan",
+   "slug": "kralan",
+   "name": {
+    "km": "ក្រឡាន",
+    "en": "Kralan (sticky rice roasted in bamboo)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "kralan"
+   ],
+   "description": {
+    "km": "បាយដំណើបលាយសណ្ដែក ខ្ទិះដូង ដូងកោស និងស្ករត្នោត ដុតក្នុងបំពង់ឫស្សីលើភ្លើងប្រហែល៩០នាទី។ គេនិយមបរិភោគក្នុងបុណ្យចូលឆ្នាំខ្មែរ និងចិន។",
+    "en": "Glutinous rice mixed with black-eyed peas or beans, coconut milk, grated coconut and palm sugar, roasted in bamboo tubes over a fire for about 90 minutes. It is often eaten at Khmer and Chinese New Year."
+   },
+   "categoryIds": [
+    "cat-desserts",
+    "cat-street-food-snacks",
+    "cat-sticky-rice-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-kralan-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-kralan"
+   ],
+   "sourceIds": [
+    "src-wp-sticky-rice-in-bamboo",
+    "src-wp-cambodian-new-year"
+   ],
+   "cultureArticleIds": [
+    "cult-rice-in-cambodia",
+    "cult-festival-food"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-ambok",
+   "slug": "ambok",
+   "name": {
+    "km": "អំបុក",
+    "en": "Ambok (pounded flattened rice)"
+   },
+   "aliases": [
+    "ak ambok",
+    "ok om bok",
+    "អកអំបុក"
+   ],
+   "transliterations": [
+    "ambok"
+   ],
+   "description": {
+    "km": "ស្រូវខ្ចីលីងទាំងអង្កាម ហើយបុកឲ្យសំប៉ែត បន្ទាប់មកលាយជាមួយចេក និងទឹកដូង។ ការអកអំបុកជាពិធីផ្លូវការមួយនៃបុណ្យអុំទូក។",
+    "en": "Young rice roasted in its husk and pounded flat, then mixed with banana and coconut juice. Eating ambok (ak ambok) is one of the official ceremonies of the Water Festival."
+   },
+   "categoryIds": [
+    "cat-desserts",
+    "cat-street-food-snacks"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-ambok-cadt-edu"
+   ],
+   "mediaIds": [],
+   "sourceIds": [
+    "src-wp-bon-om-touk"
+   ],
+   "cultureArticleIds": [
+    "cult-rice-in-cambodia",
+    "cult-festival-food"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-sankya-lapov",
+   "slug": "sankya-lapov",
+   "name": {
+    "km": "សង់ខ្យាល្ពៅ",
+    "en": "Sankya lapov (pumpkin coconut custard)"
+   },
+   "aliases": [
+    "pumpkin-coconut custard"
+   ],
+   "transliterations": [
+    "sangkhya lapov"
+   ],
+   "description": {
+    "km": "សង់ខ្យាធ្វើពីខ្ទិះដូង និងស្ករត្នោត ចំហុយក្នុងល្ពៅតូចមួយទាំងមូល ហើយកាត់ជាចំណិតៗ។ បង្អែមនេះក៏មាននៅថៃ និងឡាវដែរ។",
+    "en": "Coconut and palm sugar custard steamed inside a whole small pumpkin, then sliced into wedges. The same dessert is made in Thailand and Laos."
+   },
+   "categoryIds": [
+    "cat-desserts",
+    "cat-custards",
+    "cat-coconut-desserts"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-sankya-lapov-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-sankya-lapov"
+   ],
+   "sourceIds": [
+    "src-wp-pumpkin-coconut-custard",
+    "src-cambodiancookbook-com",
+    "src-kfr-sang-kha-ya-la-pov"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-chek-ktis",
+   "slug": "chek-ktis",
+   "name": {
+    "km": "ចេកខ្ទិះ",
+    "en": "Chek ktis (banana in coconut milk)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "chek ktis"
+   ],
+   "description": {
+    "km": "ចេក និងសាគូស្លក្នុងខ្ទិះដូងផ្អែម ជាប្រពៃណីដាក់ស្ករត្នោត និងល្ងស។",
+    "en": "Bananas and tapioca pearls simmered in sweetened coconut milk, traditionally with palm sugar and white sesame."
+   },
+   "categoryIds": [
+    "cat-desserts",
+    "cat-puddings-sweet-soups",
+    "cat-coconut-desserts"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-chek-ktis-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-chek-ktis"
+   ],
+   "sourceIds": [
+    "src-wp-chek-ktis"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-cha-houy-teuk",
+   "slug": "cha-houy-teuk",
+   "name": {
+    "km": "ចាហួយទឹក",
+    "en": "Cha houy teuk (jelly dessert drink)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "cha huoy teuk"
+   ],
+   "description": {
+    "km": "ចាហួយត្រជាក់ ច្រើនមានក្លិនស្លឹកតើយ ឬផ្កាម្លិះ បរិភោគជាមួយខ្ទិះដូង ទឹកស្ករត្នោត និងគ្រឿងរោយដូចជា សណ្ដែកខៀវ ត្រាវ សាគូ ល្ពៅ និងខ្នុរ ជាមួយទឹកកកកោស។",
+    "en": "Chilled agar jelly, often scented with pandan or jasmine, served with coconut milk, palm sugar syrup and toppings such as mung beans, taro, sago, tapioca drops, pumpkin and jackfruit over shaved ice."
+   },
+   "categoryIds": [
+    "cat-desserts",
+    "cat-puddings-sweet-soups"
+   ],
+   "provinceIds": [
+    "prov-phnom-penh"
+   ],
+   "recipeIds": [
+    "rec-cha-houy-teuk-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-cha-houy-teuk"
+   ],
+   "sourceIds": [
+    "src-wp-cha-huoy-teuk",
+    "src-cambodiancookbook-com"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-bor-bor-thnaut",
+   "slug": "bor-bor-thnaut",
+   "name": {
+    "km": "បបរត្នោត",
+    "en": "Bor bor thnaut (palm seed rice pudding)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "babor tnaot"
+   ],
+   "description": {
+    "km": "បបរផ្អែមធ្វើពីអង្ករដំណើប ជាមួយគ្រាប់ត្នោត ខ្ទិះដូង ឬទឹកផ្លែត្នោត និងស្ករ។",
+    "en": "A rice pudding of glutinous rice with toddy palm seeds, coconut milk or palm fruit juice, coconut cream and sugar."
+   },
+   "categoryIds": [
+    "cat-desserts",
+    "cat-puddings-sweet-soups"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-bor-bor-thnaut-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-bor-bor-thnaut"
+   ],
+   "sourceIds": [
+    "src-wp-bor-bor-thnaut"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-babor-skor-pot",
+   "slug": "babor-skor-pot",
+   "name": {
+    "km": "បបរស្ករពោត",
+    "en": "Sweet corn pudding"
+   },
+   "aliases": [],
+   "transliterations": [
+    "babor skor pot"
+   ],
+   "description": {
+    "km": "បបរផ្អែមខ្ទិះដូងជាមួយពោត ជាបបរផ្អែមទូទៅមួយក្នុងចំណោមពីរ។",
+    "en": "A coconut-milk pudding with sweet corn, one of two common Cambodian puddings."
+   },
+   "categoryIds": [
+    "cat-desserts",
+    "cat-puddings-sweet-soups"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-babor-skor-pot-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-babor-skor-pot"
+   ],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-babor-sandaek-khiev",
+   "slug": "babor-sandaek-khiev",
+   "name": {
+    "km": "បបរសណ្ដែកខៀវ",
+    "en": "Mung bean pudding"
+   },
+   "aliases": [],
+   "transliterations": [
+    "babor sandaek khiev"
+   ],
+   "description": {
+    "km": "បបរផ្អែមខ្ទិះដូងជាមួយសណ្ដែកខៀវ ជាបបរផ្អែមទូទៅមួយក្នុងចំណោមពីរ។",
+    "en": "A coconut-milk pudding with mung beans, one of two common Cambodian puddings."
+   },
+   "categoryIds": [
+    "cat-desserts",
+    "cat-puddings-sweet-soups"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-babor-sandaek-khiev-cadt-edu"
+   ],
+   "mediaIds": [],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-bangaem-lot",
+   "slug": "bangaem-lot",
+   "name": {
+    "km": "បង្អែមលត",
+    "en": "Bangaem lot (rice-flour jelly strands in coconut milk)"
+   },
+   "aliases": [
+    "cendol",
+    "num lort"
+   ],
+   "transliterations": [
+    "nom lot"
+   ],
+   "description": {
+    "km": "លតពណ៌បៃតងធ្វើពីម្សៅអង្ករ ឬម្សៅសណ្ដែក បរិភោគជាមួយខ្ទិះដូង និងទឹកស្ករត្នោត ជាបង្អែមដែលមានទូទាំងអាស៊ីអាគ្នេយ៍។",
+    "en": "Soft green jelly strands of rice flour or mung bean starch served with coconut milk and palm sugar syrup, a dessert shared across Southeast Asia."
+   },
+   "categoryIds": [
+    "cat-desserts",
+    "cat-puddings-sweet-soups"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-bangaem-lot-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-bangaem-lot"
+   ],
+   "sourceIds": [
+    "src-wp-cendol"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-chek-chien",
+   "slug": "num-chek-chien",
+   "name": {
+    "km": "នំចេកចៀន",
+    "en": "Banana fritters"
+   },
+   "aliases": [
+    "chek chien"
+   ],
+   "transliterations": [
+    "num chek chien"
+   ],
+   "description": {
+    "km": "ចេកសង្កត់ឲ្យសំប៉ែត ជ្រលក់ម្សៅខាប់ធ្វើពីម្សៅអង្ករ ល្ង ស្លាបពង និងខ្ទិះដូង ដាក់អំបិល និងស្ករ ហើយបំពងឲ្យស្រួយ។ នំចេកចៀនខ្មែរមានរសប្រៃជាងផ្អែម ហើយគេច្រើនបរិភោគជាមួយការ៉េមដូង។",
+    "en": "Flattened bananas dipped in a thick batter of rice flour, sesame seeds, egg white and coconut milk seasoned with salt and sugar, then deep-fried until crisp. The Cambodian version is more savoury than sweet and is often eaten with coconut ice cream."
+   },
+   "categoryIds": [
+    "cat-street-food-snacks",
+    "cat-fried-sweets"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-chek-chien-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-num-chek-chien"
+   ],
+   "sourceIds": [
+    "src-wp-banana-fritter"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-poum",
+   "slug": "num-poum",
+   "name": {
+    "km": "នំពុម្ព",
+    "en": "Num poum (Cambodian rice-flour waffles)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "num poum"
+   ],
+   "description": {
+    "km": "នំពុម្ពធ្វើពីម្សៅអង្ករ និងម្សៅស្រូវសាលី ខ្ទិះដូង ស្ករត្នោត និងពងមាន់ ដុតក្នុងពុម្ពដែកលើភ្លើង ហើយលក់នៅផ្សារ។",
+    "en": "Waffles of rice and wheat flour, coconut milk, palm sugar and egg, cooked in an iron mould over an open fire and sold by market vendors."
+   },
+   "categoryIds": [
+    "cat-street-food-snacks",
+    "cat-desserts"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-poum-phnomenon"
+   ],
+   "mediaIds": [
+    "media-num-poum"
+   ],
+   "sourceIds": [
+    "src-phn-numpoum"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-a-ping-bompong",
+   "slug": "a-ping-bompong",
+   "name": {
+    "km": "អាពីងបំពង",
+    "en": "A-ping (fried tarantula)"
+   },
+   "aliases": [
+    "fried spider",
+    "fried tarantula",
+    "រពីងបំពង"
+   ],
+   "transliterations": [
+    "a-ping bompong"
+   ],
+   "description": {
+    "km": "អាពីងប្រឡាក់អំបិល ស្ករ និងខ្ទឹមស ហើយបំពងឲ្យស្រួយខាងក្រៅ ទន់ខាងក្នុង។ វាជាអាហារសម្រន់ល្បីរបស់ស្កុន ខេត្តកំពង់ចាម។",
+    "en": "Tarantulas seasoned with salt, sugar and garlic and deep-fried until crisp outside and soft inside. They are a famous snack of Skuon in Kampong Cham, nicknamed \"Spiderville\"."
+   },
+   "categoryIds": [
+    "cat-street-food-snacks",
+    "cat-insects-wild-foods",
+    "cat-deep-fried"
+   ],
+   "provinceIds": [
+    "prov-kampong-cham"
+   ],
+   "recipeIds": [
+    "rec-a-ping-bompong-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-a-ping-bompong"
+   ],
+   "sourceIds": [
+    "src-wp-fried-spider",
+    "src-wp-cambodian-cuisine",
+    "src-cambodiancookbook-com"
+   ],
+   "cultureArticleIds": [
+    "cult-history-of-cambodian-cuisine",
+    "cult-fish-and-meat"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-changret-bompong",
+   "slug": "changret-bompong",
+   "name": {
+    "km": "ចង្រិតបំពង",
+    "en": "Fried crickets"
+   },
+   "aliases": [],
+   "transliterations": [
+    "changret bompong"
+   ],
+   "description": {
+    "km": "ចង្រិតប្រឡាក់អំបិល ស្ករ និងប្រេង ហើយបំពងលក់ជាអាហារតាមផ្លូវ។",
+    "en": "Crickets seasoned with salt, sugar and oil, deep-fried and sold as street food."
+   },
+   "categoryIds": [
+    "cat-street-food-snacks",
+    "cat-insects-wild-foods",
+    "cat-deep-fried"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-changret-bompong-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-changret-bompong"
+   ],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [
+    "cult-fish-and-meat"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-khmum-ang",
+   "slug": "khmum-ang",
+   "name": {
+    "km": "ឃ្មុំអាំង",
+    "en": "Grilled honeycomb with bee larvae"
+   },
+   "aliases": [
+    "kun khmom"
+   ],
+   "transliterations": [
+    "khmom ang"
+   ],
+   "description": {
+    "km": "សំបុកឃ្មុំព្រៃជាមួយកូនឃ្មុំ ប្រឡាក់អំបិល ម្ទេស និងស្លឹកខ្ទឹម ខ្ចប់ស្លឹកចេក ហើយអាំង។ វាជាអាហារតាមផ្លូវដ៏ថ្លៃនៅរដូវវស្សា។",
+    "en": "Wild honeycomb with its larvae, seasoned with salt, chilli and spring onion, wrapped in banana leaf and grilled. It is an expensive rainy-season street delicacy."
+   },
+   "categoryIds": [
+    "cat-street-food-snacks",
+    "cat-insects-wild-foods",
+    "cat-grilled"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-khmum-ang-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-khmum-ang"
+   ],
+   "sourceIds": [
+    "src-wp-grilled-honeycomb"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-pang-sach",
+   "slug": "num-pang-sach",
+   "name": {
+    "km": "នំបុ័ងសាច់",
+    "en": "Num pang sach (Cambodian baguette sandwich)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "num pang sach"
+   ],
+   "description": {
+    "km": "នំបុ័ងខ្លីៗមានសំបកស្រួយ ពុះហើយញាត់គ្រឿងរសប្រៃ។ នំបុ័ងបានក្លាយជារបស់ទូទៅក្នុងសម័យអាណាព្យាបាលបារាំង ហើយគេក៏បរិភោគជាមួយការីដែរ។",
+    "en": "A short baguette with a crisp crust, split and filled with savoury fillings. Baguettes became common during the French protectorate and are also eaten with curries."
+   },
+   "categoryIds": [
+    "cat-street-food-snacks",
+    "cat-breads-sandwiches"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-pang-sach-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-num-pang-sach"
+   ],
+   "sourceIds": [
+    "src-wp-num-pang",
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [
+    "cult-history-of-cambodian-cuisine"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-pao",
+   "slug": "num-pao",
+   "name": {
+    "km": "នំប៉ាវ",
+    "en": "Num pao (steamed buns)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "num pao"
+   ],
+   "description": {
+    "km": "នំប៉ាវចំហុយមានស្នូល ជាអាហារតាមផ្លូវពេញនិយម ដែលមកពីនំបាវជឺរបស់ចិន។",
+    "en": "Steamed filled buns, a popular street food in Cambodia, derived from Chinese baozi."
+   },
+   "categoryIds": [
+    "cat-street-food-snacks"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-pao-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-num-pao"
+   ],
+   "sourceIds": [
+    "src-wp-baozi"
+   ],
+   "cultureArticleIds": [
+    "cult-cambodian-chinese-cuisine"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-cha-kway",
+   "slug": "cha-kway",
+   "name": {
+    "km": "ឆាក្វៃ",
+    "en": "Cha kway (fried dough sticks)"
+   },
+   "aliases": [
+    "youtiao"
+   ],
+   "transliterations": [
+    "cha kway"
+   ],
+   "description": {
+    "km": "នំបំពងជាបន្ទះវែងៗ ដែលគេជ្រលក់ជាមួយគុយទាវ បបរ ឬកាហ្វេ។",
+    "en": "Fried dough sticks usually dipped in kuyteav, porridge or coffee."
+   },
+   "categoryIds": [
+    "cat-street-food-snacks",
+    "cat-fried-sweets"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-cha-kway-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-cha-kway"
+   ],
+   "sourceIds": [
+    "src-wp-youtiao"
+   ],
+   "cultureArticleIds": [
+    "cult-cambodian-chinese-cuisine"
+   ],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-pang-chen",
+   "slug": "num-pang-chen",
+   "name": {
+    "km": "នំបុ័ងចិន",
+    "en": "Num pang chen (scallion flatbread)"
+   },
+   "aliases": [
+    "cong you bing"
+   ],
+   "transliterations": [
+    "num pang chen"
+   ],
+   "description": {
+    "km": "នំស្លឹកខ្ទឹមដែលខ្មែរហៅថា «នំបុ័ងចិន»។ ប្រភេទខ្មែរដុតផង និងចៀនផង។",
+    "en": "A scallion pancake known in Khmer as \"Chinese bread\"; the Cambodian version is both baked and fried."
+   },
+   "categoryIds": [
+    "cat-street-food-snacks",
+    "cat-breads-sandwiches"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-pang-chen-cadt-edu"
+   ],
+   "mediaIds": [],
+   "sourceIds": [
+    "src-wp-cong-you-bing"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-sra-peang",
+   "slug": "sra-peang",
+   "name": {
+    "km": "ស្រាពាង",
+    "en": "Sra peang (jar rice wine)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "sra peang"
+   ],
+   "description": {
+    "km": "ស្រាធ្វើពីអង្ករដំណើបផ្អាប់ជាមួយរុក្ខជាតិក្នុងស្រុក ទុកក្នុងពាងដីយ៉ាងតិចមួយខែ។ ជនជាតិដើមភាគតិចជាច្រើននៅភាគឦសាន ដូចជានៅមណ្ឌលគិរី និងរតនគិរី ជាអ្នកធ្វើ ហើយរុក្ខជាតិ និងឈ្មោះខុសគ្នាតាមក្រុមនីមួយៗ។",
+    "en": "Rice wine of fermented glutinous rice and local herbs, stored in earthen jars for at least a month. It is made by several indigenous groups of northeastern Cambodia, such as in Mondulkiri and Ratanakiri; herbs and names vary by group."
+   },
+   "categoryIds": [
+    "cat-beverages",
+    "cat-alcoholic-beverages"
+   ],
+   "provinceIds": [
+    "prov-mondulkiri",
+    "prov-ratanakiri"
+   ],
+   "recipeIds": [
+    "rec-sra-peang-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-sra-peang"
+   ],
+   "sourceIds": [
+    "src-wp-sra-peang"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-sra-sar",
+   "slug": "sra-sar",
+   "name": {
+    "km": "ស្រាស",
+    "en": "Sra sar (distilled rice wine)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "sra sa"
+   ],
+   "description": {
+    "km": "ស្រាធ្វើពីបាយផ្អាប់ជាមួយមេស្រា ហើយចម្រាញ់។ រួមជាមួយទឹកត្នោតជូរ វាជាភេសជ្ជៈមានជាតិអាល់កុលដែលគេផឹកច្រើនជាងគេនៅជនបទ។",
+    "en": "Rice wine made by fermenting boiled rice with a natural starter (dom bai) and distilling it; with palm wine it is the most consumed alcoholic drink in rural areas."
+   },
+   "categoryIds": [
+    "cat-beverages",
+    "cat-alcoholic-beverages"
+   ],
+   "provinceIds": [],
+   "recipeIds": [],
+   "mediaIds": [
+    "media-sra-sar"
+   ],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": true
+  },
+  {
+   "id": "dish-tuk-tnaot-chou",
+   "slug": "tuk-tnaot-chou",
+   "name": {
+    "km": "ទឹកត្នោតជូរ",
+    "en": "Palm wine"
+   },
+   "aliases": [],
+   "transliterations": [
+    "tuk tnaot chu"
+   ],
+   "description": {
+    "km": "ទឹកត្នោតដែលផ្អាប់ដោយធម្មជាតិ ឬដោយប្រើមេធ្វើពីទឹកត្នោតផ្អាប់ និងសំបកឈើស្ងួត។",
+    "en": "Fermented sap of the Asian palmyra palm, fermented naturally or with a starter of fermented sap and dried bark."
+   },
+   "categoryIds": [
+    "cat-beverages",
+    "cat-alcoholic-beverages"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-tuk-tnaot-chou-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-tuk-tnaot-chou"
+   ],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-kmwp-11917"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-tuk-ampov",
+   "slug": "tuk-ampov",
+   "name": {
+    "km": "ទឹកអំពៅ",
+    "en": "Sugarcane juice"
+   },
+   "aliases": [],
+   "transliterations": [
+    "tuk ampov"
+   ],
+   "description": {
+    "km": "ទឹកអំពៅកិនដោយម៉ាស៊ីន បរិភោគជាមួយទឹកកក ហើយពេលខ្លះដាក់ក្រូចឲ្យរសផ្អែមស្រាល។",
+    "en": "Juice pressed from sugarcane stalks with a machine, served over ice and sometimes with citrus to balance the sweetness."
+   },
+   "categoryIds": [
+    "cat-beverages"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-tuk-ampov-cadt-edu"
+   ],
+   "mediaIds": [
+    "media-tuk-ampov"
+   ],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-tuk-sandaek",
+   "slug": "tuk-sandaek",
+   "name": {
+    "km": "ទឹកសណ្ដែក",
+    "en": "Soy milk"
+   },
+   "aliases": [],
+   "transliterations": [
+    "tuk sandaek"
+   ],
+   "description": {
+    "km": "ទឹកសណ្ដែកលក់ដោយអ្នកលក់តាមផ្លូវនៅពេលព្រឹក ក្ដៅ ឬត្រជាក់។ ប្រភេទពណ៌បៃតងផ្អែម និងខាប់ជាងប្រភេទស។",
+    "en": "Soy milk sold by street vendors in the morning, hot or cold; the green version is sweeter and thicker than the white."
+   },
+   "categoryIds": [
+    "cat-beverages"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-tuk-sandaek-kmwiki"
+   ],
+   "mediaIds": [],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-kfr-vity-tver-teuk-sandek-seang"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-kafe-tuk-kak",
+   "slug": "kafe-tuk-kak",
+   "name": {
+    "km": "កាហ្វេទឹកកក",
+    "en": "Iced coffee with condensed milk"
+   },
+   "aliases": [],
+   "transliterations": [
+    "kafe tuk kak"
+   ],
+   "description": {
+    "km": "កាហ្វេដែលច្រើនដាក់ទឹកដោះគោខាប់ផ្អែម ទឹកកក ឬក្ដៅ។ កាហ្វេបានចូលមកក្នុងសម័យបារាំង ហើយកាហ្វេភាគច្រើនត្រូវនាំចូល។",
+    "en": "Coffee usually served with sweetened condensed milk, iced or hot. Coffee was adopted during the French period; most coffee sold in Cambodia is imported."
+   },
+   "categoryIds": [
+    "cat-beverages"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-kafe-tuk-kak-cadt-edu"
+   ],
+   "mediaIds": [],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-tuk-taeuy",
+   "slug": "tuk-taeuy",
+   "name": {
+    "km": "ទឹកតើយ",
+    "en": "Pandan drink"
+   },
+   "aliases": [],
+   "transliterations": [
+    "tuk taeuy"
+   ],
+   "description": {
+    "km": "ភេសជ្ជៈធ្វើពីទឹកស្លឹកតើយ ដែលច្រើនលក់នៅតូបអាហារ។",
+    "en": "A drink made from pandan leaf extract, usually sold at food stalls."
+   },
+   "categoryIds": [
+    "cat-beverages"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-tuk-taeuy-cadt-edu"
+   ],
+   "mediaIds": [],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-trey-chien-chuon",
+   "slug": "trey-chien-chuon",
+   "name": {
+    "km": "ត្រីចៀនចួន",
+    "en": "Trey chien chuon (fried fish with ginger and fermented soybean)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "trei chien chuon"
+   ],
+   "description": {
+    "km": "ម្ហូបសាមញ្ញតាមផ្ទះ៖ ត្រីទឹកសាប ដូចជាត្រីកែស ឬត្រីសណ្ដាយ ចៀនឲ្យស្បែកក្រៀម បន្ទាប់មកស្រោចទឹកជ្រលក់ខ្ញីបំពង សៀង ស្ករត្នោត ទឹកត្រី និងអម្ពិលទុំ ហើយរោយស្លឹកខ្ទឹម ឬគូឆាយ។ គេបរិភោគជាមួយបាយ។",
+    "en": "A simple home dish: a whole river fish, such as kes or sandai catfish, is fried until the skin is crisp, then coated in a glossy sauce of fried ginger, fermented soybeans (sieng), palm sugar, fish sauce and ripe tamarind, finished with spring onion or garlic chives. It is eaten with rice."
+   },
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-deep-fried",
+    "cat-fish-seafood"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-trey-chien-chuon-kmwiki"
+   ],
+   "mediaIds": [
+    "media-trey-chien-chuon"
+   ],
+   "sourceIds": [
+    "src-kmwp-9569"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-neang-leut",
+   "slug": "num-neang-leut",
+   "name": {
+    "km": "នំនាងឡិត",
+    "en": "Num neang leut (puffed rice cakes with palm sugar)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "num neang lit"
+   ],
+   "description": {
+    "km": "នំរាងមូលស្រួយ ធ្វើពីបាយដំណើប សង្កត់ឲ្យសំប៉ែតលើស្លឹកចេកកាត់មូល ហើយហាលថ្ងៃ បន្ទាប់មកបំពងឲ្យរីកពណ៌ស និងរោយស្ករត្នោតខាប់ជារង្វង់។ បើទុកក្នុងកែវបិទជិត នំនៅស្រួយបានពីរបីថ្ងៃ ហើយគ្រួសារខ្លះធ្វើលក់។",
+    "en": "Crisp round cakes of cooked glutinous rice, pressed flat on banana-leaf circles and sun-dried, then deep-fried until they puff up white and drizzled with a spiral of thick palm sugar syrup. Kept in a sealed jar, they stay crisp for two to three days; some families make them to sell."
+   },
+   "categoryIds": [
+    "cat-desserts",
+    "cat-street-food-snacks",
+    "cat-rice-cakes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-num-neang-leut-kmwiki"
+   ],
+   "mediaIds": [],
+   "sourceIds": [
+    "src-kmwp-9380"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-chek-chhab",
+   "slug": "chek-chhab",
+   "name": {
+    "km": "ចេកឆាប",
+    "en": "Chek chhab (candied fried banana)"
+   },
+   "aliases": [],
+   "transliterations": [
+    "chek chhab"
+   ],
+   "description": {
+    "km": "បង្អែមចេក៖ ចេកណាំវ៉ាខ្ចីចិតជាបន្ទះស្ដើងតាមបណ្ដោយ ហាលថ្ងៃឲ្យស្ងួត ចៀនឲ្យលឿង ហើយកូរក្នុងទឹកស្ករក្លិនផ្កាម្លិះ រហូតដល់ស្ករស្រោបជាប់ និងស្ងួត។",
+    "en": "A banana sweet: thin lengthwise slices of young nam va bananas are sun-dried, fried until golden, then stirred in a jasmine-scented sugar syrup until the syrup coats them and dries."
+   },
+   "categoryIds": [
+    "cat-desserts"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-chek-chhab-kmwiki"
+   ],
+   "mediaIds": [
+    "media-chek-chhab"
+   ],
+   "sourceIds": [
+    "src-kmwp-11924"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-chha-kdam-samut",
+   "slug": "chha-kdam-samut",
+   "name": {
+    "km": "ឆាក្ដាមសមុទ្រ",
+    "en": "Stir-fried sea crab with tamarind"
+   },
+   "aliases": [
+    "ឆារក្ដាមសមុទ្រ"
+   ],
+   "transliterations": [
+    "chha kdam samut"
+   ],
+   "description": {
+    "km": "ក្ដាមសមុទ្រឆាជាមួយខ្ទឹមសច្រើន រួចលាយទឹកជ្រលក់អម្ពិលទុំ ស្ករ ទឹកត្រី និងម្រេច រហូតដល់ឆ្អិន។",
+    "en": "Sea crab stir-fried with plenty of garlic, then tossed in a sauce of ripe tamarind, sugar, fish sauce and black pepper until cooked."
+   },
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-stir-fried",
+    "cat-fish-seafood"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-chha-kdam-samut-kmwiki"
+   ],
+   "mediaIds": [
+    "media-chha-kdam-samut"
+   ],
+   "sourceIds": [
+    "src-kmwp-21113"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-moan-dot-cola",
+   "slug": "moan-dot-cola",
+   "name": {
+    "km": "ដុតមាន់កូកាកូឡា",
+    "en": "Cola-braised chicken"
+   },
+   "aliases": [],
+   "transliterations": [
+    "dot moan koka kola"
+   ],
+   "description": {
+    "km": "រូបមន្តតាមផ្ទះសម័យថ្មី៖ មាន់ទាំងមូលស្លយឺតៗក្នុងឆ្នាំងជាមួយស្លឹកគ្រៃ រំដេង និងស្លឹកក្រូច ក្នុងកូកាកូឡាមួយកំប៉ុង ដោយចាក់ពីរដង ពេលទឹករីង ហើយបរិភោគជាមួយទឹកជ្រលក់។",
+    "en": "A modern home recipe: a whole chicken cooked slowly in a pot with lemongrass, galangal and citrus leaves in a can of cola, added in two halves as the liquid reduces, and served with a dipping sauce."
+   },
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-braised",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-moan-dot-cola-kmwiki"
+   ],
+   "mediaIds": [
+    "media-moan-dot-cola"
+   ],
+   "sourceIds": [
+    "src-kmwp-21113"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-cheung-chrouk-chu-aem",
+   "slug": "cheung-chrouk-chu-aem",
+   "name": {
+    "km": "ជើងជ្រូកជូរអែម",
+    "en": "Sweet-and-sour pork trotter with salted plum and lychee"
+   },
+   "aliases": [],
+   "transliterations": [
+    "cheung chrouk chu aem"
+   ],
+   "description": {
+    "km": "ជើងជ្រូកកាប់ជាកង់ៗ រំងាស់រហូតដល់ផុយ ជាមួយខ្ញី គាមប៊ួយក្រៀមត្រាំទឹក ទឹកប៉េងប៉ោះខាប់ និងទឹក ហើយបញ្ចប់ដោយផ្លែគូលេនស្រស់ អំបិល និងស្ករ។",
+    "en": "Pork trotter cut into rounds and simmered until tender with ginger, soaked dried salted plums (kiam boey), tomato paste and water, then finished with fresh lychees, salt and sugar."
+   },
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-braised",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-cheung-chrouk-chu-aem-kmwiki"
+   ],
+   "mediaIds": [
+    "media-cheung-chrouk-chu-aem"
+   ],
+   "sourceIds": [
+    "src-kmwp-21111"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-chien-trasak-nhat-sach-chrouk",
+   "slug": "chien-trasak-nhat-sach-chrouk",
+   "name": {
+    "km": "ចៀនត្រសក់ញាត់សាច់ជ្រូក",
+    "en": "Fried cucumber rings stuffed with pork"
+   },
+   "aliases": [],
+   "transliterations": [
+    "chien trasak nhat sach chrouk"
+   ],
+   "description": {
+    "km": "ត្រសក់ចិតសំបក ខ្វេះគ្រាប់ ហាន់ជាកង់ក្រាស់ ប៉ាតម្សៅឆាខាងក្នុង ញាត់សាច់ជ្រូកចិញ្ច្រាំប្រឡាក់គ្រឿង ហើយចៀនទាំងសងខាងឲ្យឆ្អិន។",
+    "en": "Thick rings of peeled, seeded cucumber dusted inside with frying flour, filled with seasoned minced pork and fried on both sides until cooked through."
+   },
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-deep-fried",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-chien-trasak-nhat-sach-chrouk-kmwiki"
+   ],
+   "mediaIds": [
+    "media-chien-trasak-nhat-sach-chrouk"
+   ],
+   "sourceIds": [
+    "src-kmwp-21111"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-soda-kralok-pong-moan",
+   "slug": "soda-kralok-pong-moan",
+   "name": {
+    "km": "សូដាក្រឡុកពងមាន់",
+    "en": "Egg soda (soda with egg yolk and condensed milk)"
+   },
+   "aliases": [
+    "egg soda"
+   ],
+   "transliterations": [
+    "soda kralok pong moan"
+   ],
+   "description": {
+    "km": "ភេសជ្ជៈផ្អែម ធ្វើពីស្នូលពងមាន់ និងទឹកដោះគោខាប់ លាយជាមួយទឹកសូដា ហើយចាក់លើទឹកកក។ Wikibooks ពិពណ៌នាថា វាពេញនិយមទាំងនៅវៀតណាម និងកម្ពុជា។",
+    "en": "A sweet drink of egg yolk and sweetened condensed milk whisked with soda water and poured over ice. Wikibooks describes it as popular in both Vietnam and Cambodia."
+   },
+   "categoryIds": [
+    "cat-beverages"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-soda-kralok-pong-moan-wikibooks"
+   ],
+   "mediaIds": [
+    "media-soda-kralok-pong-moan"
+   ],
+   "sourceIds": [
+    "src-wikibooks-egg-soda"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-tau-hu-khon",
+   "slug": "tau-hu-khon",
+   "name": {
+    "km": "តៅហ៊ូខន់",
+    "en": "Tau hu khon (silken tofu in ginger syrup)"
+   },
+   "aliases": [
+    "tau fu fa",
+    "douhua",
+    "silken tofu dessert",
+    "កំហន់តៅហ៊ូ",
+    "សង់ខ្យាតៅហ៊ូ"
+   ],
+   "transliterations": [
+    "tau hu khon"
+   ],
+   "description": {
+    "km": "បង្អែមតៅហ៊ូទន់ ទទួលទានក្ដៅ ឬត្រជាក់ ជាមួយទឹកស្ករខ្ញីស្រាល។ សណ្តែកសៀងត្រាំទឹក កិនជាមួយទឹក ច្រោះយកទឹក បន្ថែមម្សៅម្នាងសិលាឲ្យកក ហើយដាំឲ្យទន់។ ជាទម្រង់ខ្មែរនៃតៅហ៊ូហួរបស់ចិន លក់តាមផ្លូវពេលព្រឹក ជាអាហារសម្រន់ផ្អែម។",
+    "en": "A soft tofu dessert eaten warm or chilled with a light ginger-and-sugar syrup. Soaked soybeans are blended with water, strained, set with food-grade gypsum and simmered until softly set. It is the Cambodian form of Chinese douhua, sold from morning stalls and eaten as a sweet snack."
+   },
+   "categoryIds": [
+    "cat-desserts",
+    "cat-puddings-sweet-soups",
+    "cat-tofu-dishes"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-tau-hu-khon-kmwiki"
+   ],
+   "mediaIds": [
+    "media-tau-hu-khon"
+   ],
+   "sourceIds": [
+    "src-kmwp-28971"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-jroak-trosak",
+   "slug": "jroak-trosak",
+   "name": {
+    "km": "ត្រសក់ជ្រក់",
+    "en": "Jroak trosak (pickled cucumber)"
+   },
+   "aliases": [
+    "pickled cucumber",
+    "cucumber pickle"
+   ],
+   "transliterations": [
+    "jroak trosak"
+   ],
+   "description": {
+    "km": "ត្រសក់ជ្រក់សម្រាប់បរិភោគជាមួយបាយ៖ ត្រាំទឹកអំបិល ហាលថ្ងៃច្រើនដង បន្ទាប់មកតម្រៀបជាមួយមេដំបែរអង្ករដំណើបផ្អែម ស្ករត្នោត និងគ្រឿងផ្សំ។ ប្រភពសរសេរជាដំណើរការកែច្នៃអាហារតាមផ្ទះ សម្រាប់បរិមាណ ១០ គីឡូក្រាម។",
+    "en": "Cucumber preserved for eating with rice: soaked in brine and sun-dried several times, then layered with a sweet fermented-rice starter, palm sugar and seasoning. The source writes it as a home food-processing procedure for a 10 kg batch."
+   },
+   "categoryIds": [
+    "cat-preserved-fermented",
+    "cat-pickles"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-jroak-trosak-kmwiki"
+   ],
+   "mediaIds": [
+    "media-jroak-trosak"
+   ],
+   "sourceIds": [
+    "src-kmwp-47687"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-sieng",
+   "slug": "sieng",
+   "name": {
+    "km": "សៀង",
+    "en": "Sieng (fermented soybean condiment)"
+   },
+   "aliases": [
+    "fermented soybeans",
+    "sweet sieng"
+   ],
+   "transliterations": [
+    "sieng"
+   ],
+   "description": {
+    "km": "សណ្តែកសៀងស្ងោរឆ្អិន លាយជាមួយមេដំបែរ ហើយទុកឲ្យផ្អាប់ បន្ទាប់មកលាយជាមួយទឹកស្ករត្នោតដាំ។ ប្រភេទផ្អែមដែលប្រភពកត់ត្រា ប្រើជាគ្រឿងផ្សំ។",
+    "en": "Cooked soybeans mixed with a rice starter and left to ferment, then combined with a boiled palm-sugar brine. The sweet version recorded by the source is eaten as a condiment."
+   },
+   "categoryIds": [
+    "cat-condiments",
+    "cat-preserved-fermented"
+   ],
+   "provinceIds": [],
+   "recipeIds": [
+    "rec-sieng-kmwiki"
+   ],
+   "mediaIds": [],
+   "sourceIds": [
+    "src-kmwp-47664"
+   ],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  }
+ ]
+}

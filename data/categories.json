@@ -1,0 +1,419 @@
+{
+ "meta": {
+  "kind": "dataset-export",
+  "verified": false,
+  "production": true,
+  "profile": "educational",
+  "collection": "categories",
+  "datasetVersion": "0.4.10",
+  "generated": "2026-12-11",
+  "release": {
+   "version": "0.4.10",
+   "tag": "v0.4.0",
+   "status": "approved",
+   "approvedUse": "Non-commercial educational website (CADT student project). CC BY-NC recipes are included, so the site must remain non-commercial in fact (no ads, sales, sponsorship or paid access).",
+   "scope": "publishable-records-only",
+   "licensePolicy": "fail-closed",
+   "contentVerification": "unreviewed",
+   "humanReviewedTranslations": 0,
+   "kitchenTestedRecipes": 0
+  },
+  "note": "Educational / non-commercial profile, approved for the project website. Includes CC BY-NC recipes. Publishable records only. Content is source-cited but not human-reviewed or kitchen-tested. verified=false describes CONTENT verification (no human translation review or kitchen test yet), not release approval; use release.status for the profile gate. Per-record status: record-status.json."
+ },
+ "items": [
+  {
+   "id": "cat-soups-stews",
+   "slug": "soups-stews",
+   "name": {
+    "km": "សម្ល",
+    "en": "Soups and stews (samlor)"
+   }
+  },
+  {
+   "id": "cat-samlor-machu",
+   "slug": "samlor-machu",
+   "name": {
+    "km": "សម្លម្ជូរ",
+    "en": "Sour soups"
+   },
+   "parentId": "cat-soups-stews"
+  },
+  {
+   "id": "cat-samlor-sngor",
+   "slug": "samlor-sngor",
+   "name": {
+    "km": "សម្លស្ងោរ",
+    "en": "Clear boiled soups"
+   },
+   "parentId": "cat-soups-stews"
+  },
+  {
+   "id": "cat-samlor-kari",
+   "slug": "samlor-kari",
+   "name": {
+    "km": "សម្លការី",
+    "en": "Curries"
+   },
+   "parentId": "cat-soups-stews"
+  },
+  {
+   "id": "cat-samlor-ktis",
+   "slug": "samlor-ktis",
+   "name": {
+    "km": "សម្លខ្ទិះ",
+    "en": "Coconut-milk soups"
+   },
+   "parentId": "cat-soups-stews"
+  },
+  {
+   "id": "cat-samlor-kroeung",
+   "slug": "samlor-kroeung",
+   "name": {
+    "km": "សម្លគ្រឿង",
+    "en": "Kroeung-based soups"
+   },
+   "parentId": "cat-soups-stews"
+  },
+  {
+   "id": "cat-main-dishes",
+   "slug": "main-dishes",
+   "name": {
+    "km": "ម្ហូបចម្បង",
+    "en": "Main dishes"
+   }
+  },
+  {
+   "id": "cat-stir-fried",
+   "slug": "stir-fried",
+   "name": {
+    "km": "ម្ហូបឆា",
+    "en": "Stir-fried dishes"
+   },
+   "parentId": "cat-main-dishes"
+  },
+  {
+   "id": "cat-grilled",
+   "slug": "grilled",
+   "name": {
+    "km": "ម្ហូបអាំង",
+    "en": "Grilled dishes"
+   },
+   "parentId": "cat-main-dishes"
+  },
+  {
+   "id": "cat-steamed",
+   "slug": "steamed",
+   "name": {
+    "km": "ម្ហូបចំហុយ",
+    "en": "Steamed dishes"
+   },
+   "parentId": "cat-main-dishes"
+  },
+  {
+   "id": "cat-deep-fried",
+   "slug": "deep-fried",
+   "name": {
+    "km": "ម្ហូបបំពង",
+    "en": "Deep-fried dishes"
+   },
+   "parentId": "cat-main-dishes"
+  },
+  {
+   "id": "cat-braised",
+   "slug": "braised",
+   "name": {
+    "km": "ម្ហូបខ",
+    "en": "Braised and caramelised dishes (kho)"
+   },
+   "parentId": "cat-main-dishes"
+  },
+  {
+   "id": "cat-fish-seafood",
+   "slug": "fish-seafood",
+   "name": {
+    "km": "ម្ហូបត្រី និងគ្រឿងសមុទ្រ",
+    "en": "Fish and seafood dishes"
+   },
+   "parentId": "cat-main-dishes"
+  },
+  {
+   "id": "cat-meat-dishes",
+   "slug": "meat-dishes",
+   "name": {
+    "km": "ម្ហូបសាច់",
+    "en": "Meat dishes"
+   },
+   "parentId": "cat-main-dishes"
+  },
+  {
+   "id": "cat-egg-dishes",
+   "slug": "egg-dishes",
+   "name": {
+    "km": "ម្ហូបពងមាន់ពងទា",
+    "en": "Egg dishes"
+   },
+   "parentId": "cat-main-dishes"
+  },
+  {
+   "id": "cat-vegetable-dishes",
+   "slug": "vegetable-dishes",
+   "name": {
+    "km": "ម្ហូបបន្លែ",
+    "en": "Vegetable dishes"
+   },
+   "parentId": "cat-main-dishes"
+  },
+  {
+   "id": "cat-tofu-dishes",
+   "slug": "tofu-dishes",
+   "name": {
+    "km": "ម្ហូបតៅហ៊ូ",
+    "en": "Tofu dishes"
+   },
+   "parentId": "cat-main-dishes"
+  },
+  {
+   "id": "cat-rice-noodles",
+   "slug": "rice-noodles",
+   "name": {
+    "km": "បាយ និងមី",
+    "en": "Rice and noodles"
+   }
+  },
+  {
+   "id": "cat-breakfast-rice",
+   "slug": "breakfast-rice",
+   "name": {
+    "km": "បាយពេលព្រឹក",
+    "en": "Breakfast rice dishes"
+   },
+   "parentId": "cat-rice-noodles"
+  },
+  {
+   "id": "cat-fried-rice",
+   "slug": "fried-rice",
+   "name": {
+    "km": "បាយឆា",
+    "en": "Fried rice"
+   },
+   "parentId": "cat-rice-noodles"
+  },
+  {
+   "id": "cat-rice-porridge",
+   "slug": "rice-porridge",
+   "name": {
+    "km": "បបរ",
+    "en": "Rice porridge (bobor)"
+   },
+   "parentId": "cat-rice-noodles"
+  },
+  {
+   "id": "cat-noodle-soups",
+   "slug": "noodle-soups",
+   "name": {
+    "km": "គុយទាវ និងមីទឹក",
+    "en": "Noodle soups"
+   },
+   "parentId": "cat-rice-noodles"
+  },
+  {
+   "id": "cat-stir-fried-noodles",
+   "slug": "stir-fried-noodles",
+   "name": {
+    "km": "មីឆា",
+    "en": "Stir-fried noodles"
+   },
+   "parentId": "cat-rice-noodles"
+  },
+  {
+   "id": "cat-rice-noodle-dishes",
+   "slug": "rice-noodle-dishes",
+   "name": {
+    "km": "នំបញ្ចុក",
+    "en": "Fresh rice noodle dishes (num banhchok)"
+   },
+   "parentId": "cat-rice-noodles"
+  },
+  {
+   "id": "cat-sticky-rice-dishes",
+   "slug": "sticky-rice-dishes",
+   "name": {
+    "km": "ម្ហូបបាយដំណើប",
+    "en": "Sticky rice dishes"
+   },
+   "parentId": "cat-rice-noodles"
+  },
+  {
+   "id": "cat-salads",
+   "slug": "salads",
+   "name": {
+    "km": "ញាំ ភ្លា និងបុក",
+    "en": "Salads (nhoam, pleah, bok)"
+   }
+  },
+  {
+   "id": "cat-desserts",
+   "slug": "desserts",
+   "name": {
+    "km": "បង្អែម និងនំ",
+    "en": "Desserts and sweets (bangaem, num)"
+   }
+  },
+  {
+   "id": "cat-rice-cakes",
+   "slug": "rice-cakes",
+   "name": {
+    "km": "នំធ្វើពីម្សៅ និងអង្ករ",
+    "en": "Traditional rice cakes"
+   },
+   "parentId": "cat-desserts"
+  },
+  {
+   "id": "cat-coconut-desserts",
+   "slug": "coconut-desserts",
+   "name": {
+    "km": "បង្អែមខ្ទិះដូង",
+    "en": "Coconut desserts"
+   },
+   "parentId": "cat-desserts"
+  },
+  {
+   "id": "cat-puddings-sweet-soups",
+   "slug": "puddings-sweet-soups",
+   "name": {
+    "km": "បបរផ្អែម និងចាហួយ",
+    "en": "Puddings, jellies and sweet soups"
+   },
+   "parentId": "cat-desserts"
+  },
+  {
+   "id": "cat-custards",
+   "slug": "custards",
+   "name": {
+    "km": "សង់ខ្យា",
+    "en": "Custards (sankya)"
+   },
+   "parentId": "cat-desserts"
+  },
+  {
+   "id": "cat-fried-sweets",
+   "slug": "fried-sweets",
+   "name": {
+    "km": "នំចៀន និងនំបំពង",
+    "en": "Fried sweets and pastries"
+   },
+   "parentId": "cat-desserts"
+  },
+  {
+   "id": "cat-preserved-fermented",
+   "slug": "preserved-fermented",
+   "name": {
+    "km": "អាហារផ្អាប់ និងអាហាររក្សាទុក",
+    "en": "Preserved and fermented foods"
+   }
+  },
+  {
+   "id": "cat-fermented-fish",
+   "slug": "fermented-fish",
+   "name": {
+    "km": "ត្រី និងគ្រឿងសមុទ្រផ្អាប់",
+    "en": "Fermented fish and seafood"
+   },
+   "parentId": "cat-preserved-fermented"
+  },
+  {
+   "id": "cat-dried-fish-seafood",
+   "slug": "dried-fish-seafood",
+   "name": {
+    "km": "ត្រីងៀត ត្រីប្រៃ និងត្រីឆ្អើរ",
+    "en": "Dried and salted fish and seafood"
+   },
+   "parentId": "cat-preserved-fermented"
+  },
+  {
+   "id": "cat-sausages-cured-meat",
+   "slug": "sausages-cured-meat",
+   "name": {
+    "km": "សាច់ក្រក និងសាច់ងៀត",
+    "en": "Sausages and cured meats"
+   },
+   "parentId": "cat-preserved-fermented"
+  },
+  {
+   "id": "cat-pickles",
+   "slug": "pickles",
+   "name": {
+    "km": "ជ្រក់",
+    "en": "Pickled vegetables and fruit (chrouk)"
+   },
+   "parentId": "cat-preserved-fermented"
+  },
+  {
+   "id": "cat-dips-sauces",
+   "slug": "dips-sauces",
+   "name": {
+    "km": "ទឹកជ្រលក់",
+    "en": "Dipping sauces and dips"
+   }
+  },
+  {
+   "id": "cat-spice-pastes",
+   "slug": "spice-pastes",
+   "name": {
+    "km": "គ្រឿង",
+    "en": "Spice pastes (kroeung)"
+   }
+  },
+  {
+   "id": "cat-condiments",
+   "slug": "condiments",
+   "name": {
+    "km": "គ្រឿងទេស និងគ្រឿងផ្សំរសជាតិ",
+    "en": "Condiments and seasonings"
+   }
+  },
+  {
+   "id": "cat-street-food-snacks",
+   "slug": "street-food-snacks",
+   "name": {
+    "km": "អាហារតាមផ្លូវ និងអាហារសម្រន់",
+    "en": "Street food and snacks"
+   }
+  },
+  {
+   "id": "cat-insects-wild-foods",
+   "slug": "insects-wild-foods",
+   "name": {
+    "km": "សត្វល្អិត និងអាហារព្រៃ",
+    "en": "Insects and wild foods"
+   },
+   "parentId": "cat-street-food-snacks"
+  },
+  {
+   "id": "cat-breads-sandwiches",
+   "slug": "breads-sandwiches",
+   "name": {
+    "km": "នំបុ័ង",
+    "en": "Breads and sandwiches"
+   },
+   "parentId": "cat-street-food-snacks"
+  },
+  {
+   "id": "cat-beverages",
+   "slug": "beverages",
+   "name": {
+    "km": "ភេសជ្ជៈ",
+    "en": "Beverages"
+   }
+  },
+  {
+   "id": "cat-alcoholic-beverages",
+   "slug": "alcoholic-beverages",
+   "name": {
+    "km": "ស្រាប្រពៃណី",
+    "en": "Traditional alcoholic beverages"
+   },
+   "parentId": "cat-beverages"
+  }
+ ]
+}

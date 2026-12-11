@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore all 107 Cambodian dishes with category, province, and recipe filters.">
+  <title>Explore Food — Taste of Khmer (រសជាតិខ្មែរ)</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <!-- Site Header & Navigation -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">រ</span>
+        <span class="brand-text">
+          <span class="brand-title" data-ui="brandTitle">Taste of Khmer</span>
+          <span class="brand-sub" data-ui="brandSub">រសជាតិខ្មែរ</span>
+        </span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="./index.html" data-ui="navHome">Home</a></li>
+          <li><a href="./explore.html" aria-current="page" data-ui="navExplore">Explore Food</a></li>
+          <li><a href="./kitchen.html" data-ui="navKitchen">My Kitchen</a></li>
+          <li><a href="./map.html" data-ui="navMap">Regional Map</a></li>
+          <li><a href="./culture.html" data-ui="navCulture">Culture</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="saved-badge-btn" id="open-saved-btn" aria-label="Saved Dishes">
+          ♥ <span id="saved-count-label">Saved (0)</span>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-set-lang="km" aria-pressed="false">ខ្មែរ</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menu-toggle-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+      <ul>
+        <li><a href="./index.html" data-ui="navHome">Home</a></li>
+        <li><a href="./explore.html" aria-current="page" data-ui="navExplore">Explore Food</a></li>
+        <li><a href="./kitchen.html" data-ui="navKitchen">My Kitchen</a></li>
+        <li><a href="./map.html" data-ui="navMap">Regional Map</a></li>
+        <li><a href="./culture.html" data-ui="navCulture">Culture</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="explore-main">
+    <!-- Page Heading -->
+    <section class="explore-header">
+      <div class="container">
+        <p class="eyebrow" data-page-text="eyebrow">Food Directory</p>
+        <h1 data-page-text="title">Explore Cambodian Food</h1>
+        <p class="section-lead" data-page-text="lead">
+          Browse all 107 documented Khmer dishes. Filter by category, province, or recipe availability — scroll down to load more automatically.
+        </p>
+      </div>
+    </section>
+
+    <!-- Search Bar Band -->
+    <section class="section-subtle section-compact" aria-label="Search dishes">
+      <div class="container">
+        <div class="search-box">
+          <form class="search-form" id="explore-search-form" role="search">
+            <label for="explore-search-input" class="sr-only">Search dishes</label>
+            <input id="explore-search-input" class="search-input" type="search" placeholder="Search Cambodian dishes (e.g. Amok, Lok Lak, សម្លកកូរ)...">
+            <button type="submit" class="btn btn-primary" data-ui="searchBtn">Search</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Pills, Sidebar Filters, and Full-Screen Food Grid -->
+    <section class="explore-body">
+      <div class="container">
+        <!-- Horizontal Category Filter Bar (populated by js/explore.js) -->
+        <div id="category-chip-bar" class="chip-bar" role="group" aria-label="Categories"></div>
+
+        <div class="explore-layout">
+          <!-- Left Sidebar Filters -->
+          <aside class="filter-sidebar" aria-label="Filters">
+            <h2 data-page-text="filtersTitle">Filters</h2>
+
+            <div class="filter-group">
+              <label for="filter-province" data-page-text="provinceLabel">Province</label>
+              <select id="filter-province" class="select-input">
+                <option value="">All provinces</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label class="checkbox-row">
+                <input type="checkbox" id="filter-recipe-only">
+                <span data-page-text="recipeOnly">Has complete recipe only</span>
+              </label>
+            </div>
+
+            <div class="filter-group">
+              <label class="checkbox-row">
+                <input type="checkbox" id="filter-photo-only">
+                <span data-page-text="photoOnly">Has photo only</span>
+              </label>
+            </div>
+
+            <button type="button" class="btn btn-secondary" id="clear-filters-btn" data-page-text="clearFilters">Clear filters</button>
+          </aside>
+
+          <!-- Dish Results Area -->
+          <section aria-live="polite">
+            <div class="results-toolbar">
+              <h2 id="results-count" class="results-count">Loading dishes...</h2>
+              <div class="toolbar-controls">
+                <label for="sort-select" class="muted-text" data-page-text="sortLabel">Sort by</label>
+                <select id="sort-select" class="select-input select-inline">
+                  <option value="name" data-page-text="sortName">Name (A–Z)</option>
+                  <option value="recipe" data-page-text="sortRecipe">Recipes first</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Dish Grid + Infinite Scroll Sentinel (populated by js/explore.js) -->
+            <div id="results-area"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer id="site-footer" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Taste of Khmer · រសជាតិខ្មែរ</h3>
+          <p class="footer-text" data-ui="footerAbout">An educational Cambodian culinary archive built with semantic HTML5, CSS3, and vanilla JavaScript.</p>
+        </div>
+        <div>
+          <h3 data-ui="footerNav">Explore</h3>
+          <ul>
+            <li><a href="./index.html" data-ui="navHome">Home</a></li>
+            <li><a href="./explore.html" data-ui="navExplore">Explore Food</a></li>
+            <li><a href="./kitchen.html" data-ui="navKitchen">My Kitchen</a></li>
+            <li><a href="./map.html" data-ui="navMap">Regional Map</a></li>
+            <li><a href="./culture.html" data-ui="navCulture">Culture</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 data-ui="footerDataset">Dataset</h3>
+          <p class="footer-text" data-ui="footerDatasetNote">Bundled v0.4.10 educational dataset: 107 dishes, 106 recipes, 170 ingredients, and 95 curated dish photos.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-ui="footerCopy">Taste of Khmer (រសជាតិខ្មែរ) — CADT Web Design Project</span>
+        <span>HTML5 · CSS3 · Vanilla JavaScript</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="saved-dialog" class="saved-dialog" aria-label="Saved Dishes"></dialog>
+
+  <script type="module" src="./js/explore.js"></script>
+</body>
+</html>

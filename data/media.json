@@ -1,0 +1,1211 @@
+{
+ "meta": {
+  "kind": "dataset-export",
+  "verified": false,
+  "production": true,
+  "profile": "educational",
+  "collection": "media",
+  "datasetVersion": "0.4.10",
+  "generated": "2026-12-11",
+  "release": {
+   "version": "0.4.10",
+   "tag": "v0.4.0",
+   "status": "approved",
+   "approvedUse": "Non-commercial educational website (CADT student project). CC BY-NC recipes are included, so the site must remain non-commercial in fact (no ads, sales, sponsorship or paid access).",
+   "scope": "publishable-records-only",
+   "licensePolicy": "fail-closed",
+   "contentVerification": "unreviewed",
+   "humanReviewedTranslations": 0,
+   "kitchenTestedRecipes": 0
+  },
+  "note": "Educational / non-commercial profile, approved for the project website. Includes CC BY-NC recipes. Publishable records only. Content is source-cited but not human-reviewed or kitchen-tested. verified=false describes CONTENT verification (no human translation review or kitchen test yet), not release approval; use release.status for the profile gate. Per-record status: record-status.json."
+ },
+ "items": [
+  {
+   "id": "media-a-ping-bompong",
+   "path": "assets/dishes/media-a-ping-bompong-800.webp",
+   "alt": {
+    "km": "រូបថតអាពីងបំពង",
+    "en": "Photograph of A-ping"
+   },
+   "attribution": "A-ping (fried tarantula).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 800,
+   "height": 450
+  },
+  {
+   "id": "media-aluek-trei-ngeat",
+   "path": "assets/dishes/media-aluek-trei-ngeat-800.webp",
+   "alt": {
+    "km": "រូបថតឪឡឹកត្រីងៀត",
+    "en": "Photograph of Watermelon with dried fish"
+   },
+   "attribution": "Watermelon with dried fish.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 800,
+   "height": 534
+  },
+  {
+   "id": "media-amok-trei",
+   "path": "assets/dishes/media-amok-trei-800.webp",
+   "alt": {
+    "km": "រូបថតអាម៉ុកត្រី",
+    "en": "Photograph of Amok trei"
+   },
+   "attribution": "Amok trei (steamed fish amok).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 678,
+   "height": 452
+  },
+  {
+   "id": "media-babor-skor-pot",
+   "path": "assets/dishes/media-babor-skor-pot-800.webp",
+   "alt": {
+    "km": "រូបថតបបរស្ករពោត",
+    "en": "Photograph of Sweet corn pudding"
+   },
+   "attribution": "Sweet corn pudding.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 678,
+   "height": 452
+  },
+  {
+   "id": "media-bai-cha",
+   "path": "assets/dishes/media-bai-cha-800.webp",
+   "alt": {
+    "km": "រូបថតបាយឆា",
+    "en": "Photograph of Bai cha"
+   },
+   "attribution": "Bai cha (Cambodian fried rice).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 554,
+   "height": 554
+  },
+  {
+   "id": "media-bai-pong-moan",
+   "path": "assets/dishes/media-bai-pong-moan-800.webp",
+   "alt": {
+    "km": "រូបថតបាយពងមាន់",
+    "en": "Photograph of Bai pong moan"
+   },
+   "attribution": "Bai pong moan (rice with fried egg).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 515,
+   "height": 388
+  },
+  {
+   "id": "media-bai-sach-chrouk",
+   "path": "assets/dishes/media-bai-sach-chrouk-400.webp",
+   "alt": {
+    "km": "រូបថតបាយសាច់ជ្រូក",
+    "en": "Photograph of Bai sach chrouk"
+   },
+   "attribution": "Bai sach chrouk (pork and rice).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 387,
+   "height": 516
+  },
+  {
+   "id": "media-bangaem-lot",
+   "path": "assets/dishes/media-bangaem-lot-800.webp",
+   "alt": {
+    "km": "រូបថតបង្អែមលត",
+    "en": "Photograph of Bangaem lot"
+   },
+   "attribution": "Bangaem lot (rice-flour jelly strands in coconut milk).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 415,
+   "height": 739
+  },
+  {
+   "id": "media-bobor",
+   "path": "assets/dishes/media-bobor-800.webp",
+   "alt": {
+    "km": "រូបថតបបរ",
+    "en": "Photograph of Bobor"
+   },
+   "attribution": "Bobor (Cambodian rice porridge).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 638,
+   "height": 480
+  },
+  {
+   "id": "media-bok-lhong",
+   "path": "assets/dishes/media-bok-lhong-800.webp",
+   "alt": {
+    "km": "រូបថតបុកល្ហុង",
+    "en": "Photograph of Bok lhong"
+   },
+   "attribution": "Bok lhong (pounded green papaya salad).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 500,
+   "height": 375
+  },
+  {
+   "id": "media-bor-bor-thnaut",
+   "path": "assets/dishes/media-bor-bor-thnaut-800.webp",
+   "alt": {
+    "km": "រូបថតបបរត្នោត",
+    "en": "Photograph of Bor bor thnaut"
+   },
+   "attribution": "Bor bor thnaut (palm seed rice pudding).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 739,
+   "height": 415
+  },
+  {
+   "id": "media-cha-houy-teuk",
+   "path": "assets/dishes/media-cha-houy-teuk-800.webp",
+   "alt": {
+    "km": "រូបថតចាហួយទឹក",
+    "en": "Photograph of Cha houy teuk"
+   },
+   "attribution": "Cha houy teuk (jelly dessert drink).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 600,
+   "height": 400
+  },
+  {
+   "id": "media-cha-kroeung",
+   "path": "assets/dishes/media-cha-kroeung-800.webp",
+   "alt": {
+    "km": "រូបថតឆាគ្រឿង",
+    "en": "Photograph of Cha kroeung"
+   },
+   "attribution": "Cha kroeung (stir-fry with yellow kroeung).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 451,
+   "height": 678
+  },
+  {
+   "id": "media-cha-kway",
+   "path": "assets/dishes/media-cha-kway-800.webp",
+   "alt": {
+    "km": "រូបថតឆាក្វៃ",
+    "en": "Photograph of Cha kway"
+   },
+   "attribution": "Cha kway (fried dough sticks).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 554,
+   "height": 554
+  },
+  {
+   "id": "media-chanang",
+   "path": "assets/dishes/media-chanang-800.webp",
+   "alt": {
+    "km": "រូបថតចាណាង",
+    "en": "Photograph of Chanang"
+   },
+   "attribution": "Chanang (Kreung highland soup).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 678,
+   "height": 452
+  },
+  {
+   "id": "media-changret-bompong",
+   "path": "assets/dishes/media-changret-bompong-800.webp",
+   "alt": {
+    "km": "រូបថតចង្រិតបំពង",
+    "en": "Photograph of Fried crickets"
+   },
+   "attribution": "Fried crickets.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 579,
+   "height": 530
+  },
+  {
+   "id": "media-chek-chhab",
+   "path": "assets/dishes/media-chek-chhab-800.webp",
+   "alt": {
+    "km": "រូបថតចេកឆាប",
+    "en": "Photograph of Chek chhab"
+   },
+   "attribution": "Chek chhab (candied fried banana.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "id": "media-chek-ktis",
+   "path": "assets/dishes/media-chek-ktis-800.webp",
+   "alt": {
+    "km": "រូបថតចេកខ្ទិះ",
+    "en": "Photograph of Chek ktis"
+   },
+   "attribution": "Chek ktis (banana in coconut milk).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 452,
+   "height": 678
+  },
+  {
+   "id": "media-cheung-chrouk-chu-aem",
+   "path": "assets/dishes/media-cheung-chrouk-chu-aem-800.webp",
+   "alt": {
+    "km": "រូបថតជើងជ្រូកជូរអែម",
+    "en": "Photograph of Sweet-and-sour pork trotter with salted plum and lychee"
+   },
+   "attribution": "Sweet-and-sour pork trotter with salted plum and lychee.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 600,
+   "height": 315
+  },
+  {
+   "id": "media-chha-kdam-samut",
+   "path": "assets/dishes/media-chha-kdam-samut-800.webp",
+   "alt": {
+    "km": "រូបថតឆាក្ដាមសមុទ្រ",
+    "en": "Photograph of Stir-fried sea crab with tamarind"
+   },
+   "attribution": "Stir-fried sea crab with tamarind.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 515,
+   "height": 388
+  },
+  {
+   "id": "media-chha-khnhei",
+   "path": "assets/dishes/media-chha-khnhei-800.webp",
+   "alt": {
+    "km": "រូបថតឆាខ្ញី",
+    "en": "Photograph of Chha khnhei"
+   },
+   "attribution": "Chha khnhei (ginger stir-fry).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 547,
+   "height": 365
+  },
+  {
+   "id": "media-chha-trob",
+   "path": "assets/dishes/media-chha-trob-400.webp",
+   "alt": {
+    "km": "រូបថតឆាត្រប់",
+    "en": "Photograph of Chha trob"
+   },
+   "attribution": "Chha trob (charred eggplant with pork).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 399,
+   "height": 501
+  },
+  {
+   "id": "media-chien-trasak-nhat-sach-chrouk",
+   "path": "assets/dishes/media-chien-trasak-nhat-sach-chrouk-800.webp",
+   "alt": {
+    "km": "រូបថតចៀនត្រសក់ញាត់សាច់ជ្រូក",
+    "en": "Photograph of Fried cucumber rings stuffed with pork"
+   },
+   "attribution": "Fried cucumber rings stuffed with pork.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 800,
+   "height": 533
+  },
+  {
+   "id": "media-jroak-trosak",
+   "path": "assets/dishes/media-jroak-trosak-800.webp",
+   "alt": {
+    "km": "រូបថតត្រសក់ជ្រក់",
+    "en": "Photograph of Jroak trosak"
+   },
+   "attribution": "Jroak trosak (pickled cucumber).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 480,
+   "height": 639
+  },
+  {
+   "id": "media-kampot-pepper-crab",
+   "path": "assets/dishes/media-kampot-pepper-crab-800.webp",
+   "alt": {
+    "km": "រូបថតក្ដាមឆាម្រេចកំពត",
+    "en": "Photograph of Kampot pepper crab"
+   },
+   "attribution": "Kampot pepper crab.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 680,
+   "height": 451
+  },
+  {
+   "id": "media-kapi",
+   "path": "assets/dishes/media-kapi-400.webp",
+   "alt": {
+    "km": "រូបថតកាពិ",
+    "en": "Photograph of Kapi"
+   },
+   "attribution": "Kapi (fermented shrimp paste).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 387,
+   "height": 516
+  },
+  {
+   "id": "media-kari-sach-moan",
+   "path": "assets/dishes/media-kari-sach-moan-800.webp",
+   "alt": {
+    "km": "រូបថតការីសាច់មាន់",
+    "en": "Photograph of Kari sach moan"
+   },
+   "attribution": "Kari sach moan (Khmer chicken curry).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 678,
+   "height": 452
+  },
+  {
+   "id": "media-khmum-ang",
+   "path": "assets/dishes/media-khmum-ang-800.webp",
+   "alt": {
+    "km": "រូបថតឃ្មុំអាំង",
+    "en": "Photograph of Grilled honeycomb with bee larvae"
+   },
+   "attribution": "Grilled honeycomb with bee larvae.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 495,
+   "height": 619
+  },
+  {
+   "id": "media-kho-sach-chrouk",
+   "path": "assets/dishes/media-kho-sach-chrouk-800.webp",
+   "alt": {
+    "km": "រូបថតខសាច់ជ្រូក",
+    "en": "Photograph of Kho sach chrouk"
+   },
+   "attribution": "Kho sach chrouk (caramelised braised pork).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 554,
+   "height": 554
+  },
+  {
+   "id": "media-kralan",
+   "path": "assets/dishes/media-kralan-800.webp",
+   "alt": {
+    "km": "រូបថតក្រឡាន",
+    "en": "Photograph of Kralan"
+   },
+   "attribution": "Kralan (sticky rice roasted in bamboo).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 800,
+   "height": 1067
+  },
+  {
+   "id": "media-krop-khnol",
+   "path": "assets/dishes/media-krop-khnol-800.webp",
+   "alt": {
+    "km": "រូបថតគ្រាប់ខ្នុរ",
+    "en": "Photograph of Krop khnol"
+   },
+   "attribution": "Krop khnol (egg-yolk threads).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "id": "media-kuyteav",
+   "path": "assets/dishes/media-kuyteav-400.webp",
+   "alt": {
+    "km": "រូបថតគុយទាវ",
+    "en": "Photograph of Kuyteav"
+   },
+   "attribution": "Kuyteav (Cambodian rice noodle soup).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 386,
+   "height": 518
+  },
+  {
+   "id": "media-kwa-ko",
+   "path": "assets/dishes/media-kwa-ko-400.webp",
+   "alt": {
+    "km": "រូបថតខ្វាគោ",
+    "en": "Photograph of Kwa ko"
+   },
+   "attribution": "Kwa ko (Khmer beef sausage).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 275,
+   "height": 183
+  },
+  {
+   "id": "media-larb",
+   "path": "assets/dishes/media-larb-800.webp",
+   "alt": {
+    "km": "រូបថតឡាប",
+    "en": "Photograph of Larb"
+   },
+   "attribution": "Larb (minced meat or fish salad).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "id": "media-lok-lak",
+   "path": "assets/dishes/media-lok-lak-800.webp",
+   "alt": {
+    "km": "រូបថតឡុកឡាក់",
+    "en": "Photograph of Lok lak"
+   },
+   "attribution": "Lok lak (stir-fried beef with lime-pepper dip).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 522,
+   "height": 586
+  },
+  {
+   "id": "media-lort-cha",
+   "path": "assets/dishes/media-lort-cha-400.webp",
+   "alt": {
+    "km": "រូបថតលតឆា",
+    "en": "Photograph of Lort cha"
+   },
+   "attribution": "Lort cha (stir-fried silver needle noodles).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 399,
+   "height": 501
+  },
+  {
+   "id": "media-mam",
+   "path": "assets/dishes/media-mam-800.webp",
+   "alt": {
+    "km": "រូបថតមាំ",
+    "en": "Photograph of Mam"
+   },
+   "attribution": "Mam (fermented fish with roasted rice).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 460,
+   "height": 667
+  },
+  {
+   "id": "media-mango-salad-soup-fao",
+   "path": "assets/dishes/media-mango-salad-soup-fao-800.webp",
+   "alt": {
+    "en": "Photograph of Mango salad soup with dried fish"
+   },
+   "attribution": "Mango salad soup with dried fish.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 515,
+   "height": 595
+  },
+  {
+   "id": "media-mee-kiev",
+   "path": "assets/dishes/media-mee-kiev-800.webp",
+   "alt": {
+    "km": "រូបថតមីគាវ",
+    "en": "Photograph of Mee kiev"
+   },
+   "attribution": "Mee kiev (wonton noodle soup).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 554,
+   "height": 554
+  },
+  {
+   "id": "media-mi-cha",
+   "path": "assets/dishes/media-mi-cha-800.webp",
+   "alt": {
+    "km": "រូបថតមីឆា",
+    "en": "Photograph of Mi cha"
+   },
+   "attribution": "Mi cha (Cambodian fried noodles).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 472,
+   "height": 423
+  },
+  {
+   "id": "media-moan-dot-cola",
+   "path": "assets/dishes/media-moan-dot-cola-800.webp",
+   "alt": {
+    "km": "រូបថតដុតមាន់កូកាកូឡា",
+    "en": "Photograph of Cola-braised chicken"
+   },
+   "attribution": "Cola-braised chicken.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 416,
+   "height": 737
+  },
+  {
+   "id": "media-muk-mee",
+   "path": "assets/dishes/media-muk-mee-800.webp",
+   "alt": {
+    "km": "រូបថតម៉ុកមី",
+    "en": "Photograph of Muk mee"
+   },
+   "attribution": "Muk mee (crispy rice vermicelli salad).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 452,
+   "height": 678
+  },
+  {
+   "id": "media-nataing",
+   "path": "assets/dishes/media-nataing-800.webp",
+   "alt": {
+    "km": "រូបថតណាតាំង",
+    "en": "Photograph of Nataing"
+   },
+   "attribution": "Nataing (pork and coconut dip with rice crackers).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 499,
+   "height": 375
+  },
+  {
+   "id": "media-nhoam-svay",
+   "path": "assets/dishes/media-nhoam-svay-800.webp",
+   "alt": {
+    "km": "រូបថតញាំស្វាយ",
+    "en": "Photograph of Nhoam svay"
+   },
+   "attribution": "Nhoam svay (green mango salad with smoked fish).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 800,
+   "height": 449
+  },
+  {
+   "id": "media-num-akor",
+   "path": "assets/dishes/media-num-akor-800.webp",
+   "alt": {
+    "km": "រូបថតនំអាកោរ",
+    "en": "Photograph of Num akor"
+   },
+   "attribution": "Num akor (steamed fermented rice cakes).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 596,
+   "height": 335
+  },
+  {
+   "id": "media-num-ansom",
+   "path": "assets/dishes/media-num-ansom-800.webp",
+   "alt": {
+    "km": "រូបថតនំអន្សម",
+    "en": "Photograph of Num ansom"
+   },
+   "attribution": "Num ansom (cylindrical sticky rice cake).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 415,
+   "height": 739
+  },
+  {
+   "id": "media-num-ansom-chek",
+   "path": "assets/dishes/media-num-ansom-chek-400.webp",
+   "alt": {
+    "km": "រូបថតនំអន្សមចេក",
+    "en": "Photograph of Num ansom chek"
+   },
+   "attribution": "Num ansom chek (sticky rice cake with banana).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 262,
+   "height": 164
+  },
+  {
+   "id": "media-num-ansom-chrouk",
+   "path": "assets/dishes/media-num-ansom-chrouk-800.webp",
+   "alt": {
+    "km": "រូបថតនំអន្សមជ្រូក",
+    "en": "Photograph of Num ansom chrouk"
+   },
+   "attribution": "Num ansom chrouk (sticky rice cake with pork).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 600,
+   "height": 338
+  },
+  {
+   "id": "media-num-ansom-khnol",
+   "path": "assets/dishes/media-num-ansom-khnol-800.webp",
+   "alt": {
+    "km": "រូបថតនំអន្សមខ្នុរ",
+    "en": "Photograph of Num ansom khnol"
+   },
+   "attribution": "Num ansom khnol (sticky rice cake with jackfruit).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 678,
+   "height": 452
+  },
+  {
+   "id": "media-num-banhchok",
+   "path": "assets/dishes/media-num-banhchok-800.webp",
+   "alt": {
+    "km": "រូបថតនំបញ្ចុក",
+    "en": "Photograph of Num banhchok"
+   },
+   "attribution": "Num banhchok (Khmer rice noodles with curry or fish gravy).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "id": "media-num-banhchok-kampot",
+   "path": "assets/dishes/media-num-banhchok-kampot-400.webp",
+   "alt": {
+    "km": "រូបថតនំបញ្ចុកកំពត",
+    "en": "Photograph of Num banhchok Kampot"
+   },
+   "attribution": "Num banhchok Kampot (cold Kampot noodles).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 201,
+   "height": 251
+  },
+  {
+   "id": "media-num-banhchok-samlor-kari",
+   "path": "assets/dishes/media-num-banhchok-samlor-kari-800.webp",
+   "alt": {
+    "km": "រូបថតនំបញ្ចុកសម្លការី",
+    "en": "Photograph of Num banhchok samlor kari"
+   },
+   "attribution": "Num banhchok samlor kari (rice noodles with red curry).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 638,
+   "height": 480
+  },
+  {
+   "id": "media-num-banhchok-samlor-khmer",
+   "path": "assets/dishes/media-num-banhchok-samlor-khmer-800.webp",
+   "alt": {
+    "km": "រូបថតនំបញ្ចុកសម្លខ្មែរ",
+    "en": "Photograph of Num banhchok samlor Khmer"
+   },
+   "attribution": "Num banhchok samlor Khmer.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 452,
+   "height": 678
+  },
+  {
+   "id": "media-num-banhchok-samlor-namya",
+   "path": "assets/dishes/media-num-banhchok-samlor-namya-800.webp",
+   "alt": {
+    "km": "រូបថតនំបញ្ចុកសម្លណាំយ៉ា",
+    "en": "Photograph of Num banhchok samlor namya"
+   },
+   "attribution": "Num banhchok samlor namya (red fish curry).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 415,
+   "height": 739
+  },
+  {
+   "id": "media-num-banhchok-samlor-proher",
+   "path": "assets/dishes/media-num-banhchok-samlor-proher-800.webp",
+   "alt": {
+    "km": "រូបថតនំបញ្ចុកសម្លប្រហើរ",
+    "en": "Photograph of Num banhchok samlor proher"
+   },
+   "attribution": "Num banhchok samlor proher (green fish gravy).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 452,
+   "height": 678
+  },
+  {
+   "id": "media-num-banhchok-siem-reap",
+   "path": "assets/dishes/media-num-banhchok-siem-reap-400.webp",
+   "alt": {
+    "km": "រូបថតនំបញ្ចុកសៀមរាប",
+    "en": "Photograph of Num banhchok Siem Reap"
+   },
+   "attribution": "Num banhchok Siem Reap.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 237,
+   "height": 212
+  },
+  {
+   "id": "media-num-chek-chien",
+   "path": "assets/dishes/media-num-chek-chien-400.webp",
+   "alt": {
+    "km": "រូបថតនំចេកចៀន",
+    "en": "Photograph of Banana fritters"
+   },
+   "attribution": "Banana fritters.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 335,
+   "height": 597
+  },
+  {
+   "id": "media-num-kom",
+   "path": "assets/dishes/media-num-kom-800.webp",
+   "alt": {
+    "km": "រូបថតនំគម",
+    "en": "Photograph of Num kom"
+   },
+   "attribution": "Num kom (pyramid sticky rice cake).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 652,
+   "height": 470
+  },
+  {
+   "id": "media-num-kreab",
+   "path": "assets/dishes/media-num-kreab-800.webp",
+   "alt": {
+    "km": "រូបថតនំក្រៀប",
+    "en": "Photograph of Num kreab"
+   },
+   "attribution": "Num kreab (grilled rice crackers).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 638,
+   "height": 481
+  },
+  {
+   "id": "media-num-krouch",
+   "path": "assets/dishes/media-num-krouch-800.webp",
+   "alt": {
+    "km": "រូបថតនំក្រូច",
+    "en": "Photograph of Num krouch"
+   },
+   "attribution": "Num krouch (sesame balls).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 480,
+   "height": 639
+  },
+  {
+   "id": "media-num-pang-sach",
+   "path": "assets/dishes/media-num-pang-sach-800.webp",
+   "alt": {
+    "km": "រូបថតនំបុ័ងសាច់",
+    "en": "Photograph of Num pang sach"
+   },
+   "attribution": "Num pang sach (Cambodian baguette sandwich).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 554,
+   "height": 554
+  },
+  {
+   "id": "media-num-pao",
+   "path": "assets/dishes/media-num-pao-800.webp",
+   "alt": {
+    "km": "រូបថតនំប៉ាវ",
+    "en": "Photograph of Num pao"
+   },
+   "attribution": "Num pao (steamed buns).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 563,
+   "height": 422
+  },
+  {
+   "id": "media-num-plae-ai",
+   "path": "assets/dishes/media-num-plae-ai-400.webp",
+   "alt": {
+    "km": "រូបថតនំផ្លែអាយ",
+    "en": "Photograph of Num plae ai"
+   },
+   "attribution": "Num plae ai (palm sugar rice balls).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 387,
+   "height": 516
+  },
+  {
+   "id": "media-num-poum",
+   "path": "assets/dishes/media-num-poum-800.webp",
+   "alt": {
+    "km": "រូបថតនំពុម្ព",
+    "en": "Photograph of Num poum"
+   },
+   "attribution": "Num poum (Cambodian rice-flour waffles).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 495,
+   "height": 619
+  },
+  {
+   "id": "media-pleah-sach-ko",
+   "path": "assets/dishes/media-pleah-sach-ko-800.webp",
+   "alt": {
+    "km": "រូបថតភ្លាសាច់គោ",
+    "en": "Photograph of Pleah sach ko"
+   },
+   "attribution": "Pleah sach ko (lime-cured beef salad).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 500,
+   "height": 500
+  },
+  {
+   "id": "media-pong-moan-chien-sach-chrouk-trei-ngeat",
+   "path": "assets/dishes/media-pong-moan-chien-sach-chrouk-trei-ngeat-400.webp",
+   "alt": {
+    "km": "រូបថតពងមាន់ចៀនសាច់ជ្រូកត្រីងៀត",
+    "en": "Photograph of Pork and dried fish omelette"
+   },
+   "attribution": "Pork and dried fish omelette.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 365,
+   "height": 547
+  },
+  {
+   "id": "media-prahok",
+   "path": "assets/dishes/media-prahok-800.webp",
+   "alt": {
+    "km": "រូបថតប្រហុក",
+    "en": "Photograph of Prahok"
+   },
+   "attribution": "Prahok (fermented fish paste).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "id": "media-prahok-ang",
+   "path": "assets/dishes/media-prahok-ang-800.webp",
+   "alt": {
+    "km": "រូបថតប្រហុកអាំង",
+    "en": "Photograph of Prahok ang"
+   },
+   "attribution": "Prahok ang (grilled prahok in banana leaf).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "id": "media-prahok-chien",
+   "path": "assets/dishes/media-prahok-chien-800.webp",
+   "alt": {
+    "km": "រូបថតប្រហុកចៀន",
+    "en": "Photograph of Prahok chien"
+   },
+   "attribution": "Prahok chien (fried prahok).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 480,
+   "height": 638
+  },
+  {
+   "id": "media-prahok-ktis",
+   "path": "assets/dishes/media-prahok-ktis-800.webp",
+   "alt": {
+    "km": "រូបថតប្រហុកខ្ទិះ",
+    "en": "Photograph of Prahok ktis"
+   },
+   "attribution": "Prahok ktis (prahok and coconut pork dip).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 415,
+   "height": 737
+  },
+  {
+   "id": "media-sach-krok",
+   "path": "assets/dishes/media-sach-krok-800.webp",
+   "alt": {
+    "km": "រូបថតសាច់ក្រក",
+    "en": "Photograph of Sach krok"
+   },
+   "attribution": "Sach krok (Khmer pork sausage).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 554,
+   "height": 554
+  },
+  {
+   "id": "media-samlor-kari",
+   "path": "assets/dishes/media-samlor-kari-400.webp",
+   "alt": {
+    "km": "រូបថតសម្លការី",
+    "en": "Photograph of Samlor kari"
+   },
+   "attribution": "Samlor kari (Khmer curries).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 399,
+   "height": 501
+  },
+  {
+   "id": "media-samlor-korko",
+   "path": "assets/dishes/media-samlor-korko-800.webp",
+   "alt": {
+    "km": "រូបថតសម្លកកូរ",
+    "en": "Photograph of Samlor korko"
+   },
+   "attribution": "Samlor korko (Cambodian stirring soup).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 639,
+   "height": 613
+  },
+  {
+   "id": "media-samlor-ktis",
+   "path": "assets/dishes/media-samlor-ktis-800.webp",
+   "alt": {
+    "km": "រូបថតសម្លខ្ទិះ",
+    "en": "Photograph of Samlor ktis"
+   },
+   "attribution": "Samlor ktis (coconut-milk soup).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 554,
+   "height": 554
+  },
+  {
+   "id": "media-samlor-machu",
+   "path": "assets/dishes/media-samlor-machu-800.webp",
+   "alt": {
+    "km": "រូបថតសម្លម្ជូរ",
+    "en": "Photograph of Samlor machu"
+   },
+   "attribution": "Samlor machu (Khmer sour soups).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 554,
+   "height": 554
+  },
+  {
+   "id": "media-samlor-machu-kroeung",
+   "path": "assets/dishes/media-samlor-machu-kroeung-800.webp",
+   "alt": {
+    "km": "រូបថតសម្លម្ជូរគ្រឿង",
+    "en": "Photograph of Samlor machu kroeung"
+   },
+   "attribution": "Samlor machu kroeung (sour soup with yellow kroeung).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 638,
+   "height": 480
+  },
+  {
+   "id": "media-samlor-machu-ktis",
+   "path": "assets/dishes/media-samlor-machu-ktis-800.webp",
+   "alt": {
+    "km": "រូបថតសម្លម្ជូរខ្ទិះ",
+    "en": "Photograph of Samlor machu ktis"
+   },
+   "attribution": "Samlor machu ktis (sour coconut-milk soup).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 554,
+   "height": 554
+  },
+  {
+   "id": "media-samlor-machu-yuon",
+   "path": "assets/dishes/media-samlor-machu-yuon-800.webp",
+   "alt": {
+    "km": "រូបថតសម្លម្ជូរយួន",
+    "en": "Photograph of Samlor machu yuon"
+   },
+   "attribution": "Samlor machu yuon (tamarind sour soup with fish and pineapple).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 554,
+   "height": 554
+  },
+  {
+   "id": "media-samlor-prahal",
+   "path": "assets/dishes/media-samlor-prahal-400.webp",
+   "alt": {
+    "km": "រូបថតសម្លប្រហើរ",
+    "en": "Photograph of Samlor prahal"
+   },
+   "attribution": "Samlor prahal (fragrant village soup).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 387,
+   "height": 516
+  },
+  {
+   "id": "media-sankya-lapov",
+   "path": "assets/dishes/media-sankya-lapov-800.webp",
+   "alt": {
+    "km": "រូបថតសង់ខ្យាល្ពៅ",
+    "en": "Photograph of Sankya lapov"
+   },
+   "attribution": "Sankya lapov (pumpkin coconut custard).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 447,
+   "height": 447
+  },
+  {
+   "id": "media-saraman",
+   "path": "assets/dishes/media-saraman-400.webp",
+   "alt": {
+    "km": "រូបថតការីសារ៉ាម៉ាន់",
+    "en": "Photograph of Saraman curry"
+   },
+   "attribution": "Saraman curry.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 365,
+   "height": 547
+  },
+  {
+   "id": "media-sngor-chrouk",
+   "path": "assets/dishes/media-sngor-chrouk-400.webp",
+   "alt": {
+    "km": "រូបថតស្ងោរជ្រក់",
+    "en": "Photograph of Sngor chrouk"
+   },
+   "attribution": "Sngor chrouk (clear soup soured with lime).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 335,
+   "height": 597
+  },
+  {
+   "id": "media-soda-kralok-pong-moan",
+   "path": "assets/dishes/media-soda-kralok-pong-moan-800.webp",
+   "alt": {
+    "km": "រូបថតសូដាក្រឡុកពងមាន់",
+    "en": "Photograph of Egg soda"
+   },
+   "attribution": "Cambodian egg soda tuk dos ko.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 579,
+   "height": 529
+  },
+  {
+   "id": "media-sra-peang",
+   "path": "assets/dishes/media-sra-peang-800.webp",
+   "alt": {
+    "km": "រូបថតស្រាពាង",
+    "en": "Photograph of Sra peang"
+   },
+   "attribution": "Sra peang Cambodian jar rice wine.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 800,
+   "height": 1200
+  },
+  {
+   "id": "media-sra-sar",
+   "path": "assets/dishes/media-sra-sar-400.webp",
+   "alt": {
+    "km": "រូបថតស្រាស",
+    "en": "Photograph of Sra sar"
+   },
+   "attribution": "Sra sar Cambodia rice wine.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 387,
+   "height": 516
+  },
+  {
+   "id": "media-tau-hu-khon",
+   "path": "assets/dishes/media-tau-hu-khon-800.webp",
+   "alt": {
+    "km": "រូបថតតៅហ៊ូខន់",
+    "en": "Photograph of Tau hu khon"
+   },
+   "attribution": "Tau hu khon (silken tofu in ginger syrup).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 576,
+   "height": 384
+  },
+  {
+   "id": "media-teuk-kroeung",
+   "path": "assets/dishes/media-teuk-kroeung-800.webp",
+   "alt": {
+    "km": "រូបថតទឹកគ្រឿង",
+    "en": "Photograph of Teuk kroeung"
+   },
+   "attribution": "Teuk kroeung (prahok and kroeung dip).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 480,
+   "height": 638
+  },
+  {
+   "id": "media-trey-chha-eur",
+   "path": "assets/dishes/media-trey-chha-eur-800.webp",
+   "alt": {
+    "km": "រូបថតត្រីឆ្អើរ",
+    "en": "Photograph of Trey chha-eur"
+   },
+   "attribution": "Trey chha-eur (smoke-dried fish).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 447,
+   "height": 447
+  },
+  {
+   "id": "media-trey-chien-chuon",
+   "path": "assets/dishes/media-trey-chien-chuon-800.webp",
+   "alt": {
+    "km": "រូបថតត្រីចៀនចួន",
+    "en": "Photograph of Trey chien chuon"
+   },
+   "attribution": "Trey chien chuon (fried fish with ginger and fermented soybean).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "id": "media-trey-kho",
+   "path": "assets/dishes/media-trey-kho-800.webp",
+   "alt": {
+    "km": "រូបថតត្រីខ",
+    "en": "Photograph of Trey kho"
+   },
+   "attribution": "Trey kho (caramelised braised fish).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 452,
+   "height": 678
+  },
+  {
+   "id": "media-trey-ngiet",
+   "path": "assets/dishes/media-trey-ngiet-800.webp",
+   "alt": {
+    "km": "រូបថតត្រីងៀត",
+    "en": "Photograph of Trey ngiet"
+   },
+   "attribution": "Trey ngiet (salted sun-dried fish).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 452,
+   "height": 678
+  },
+  {
+   "id": "media-tuk-ampov",
+   "path": "assets/dishes/media-tuk-ampov-800.webp",
+   "alt": {
+    "km": "រូបថតទឹកអំពៅ",
+    "en": "Photograph of Sugarcane juice"
+   },
+   "attribution": "Cambodian sugarcane juice tuk ampov.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 471,
+   "height": 650
+  },
+  {
+   "id": "media-tuk-tnaot-chou",
+   "path": "assets/dishes/media-tuk-tnaot-chou-800.webp",
+   "alt": {
+    "km": "រូបថតទឹកត្នោតជូរ",
+    "en": "Photograph of Palm wine"
+   },
+   "attribution": "Cambodian palm wine tuk tnaot chu.jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 800,
+   "height": 1287
+  },
+  {
+   "id": "media-tung-lamaow",
+   "path": "assets/dishes/media-tung-lamaow-800.webp",
+   "alt": {
+    "en": "Photograph of Tung lamaow"
+   },
+   "attribution": "Tung lamaow (Cham beef sausage).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 800,
+   "height": 493
+  },
+  {
+   "id": "media-yao-hon",
+   "path": "assets/dishes/media-yao-hon-400.webp",
+   "alt": {
+    "km": "រូបថតយ៉ាហន",
+    "en": "Photograph of Yao hon"
+   },
+   "attribution": "Yao hon (Cambodian coconut hot pot).jpg — Taste of Khmer (CADT Educational Project) food photo collection, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+   "license": "CC BY-SA 4.0",
+   "width": 391,
+   "height": 511
+  },
+  {
+   "id": "media-kampot-pepper",
+   "path": "assets/ingredients/media-kampot-pepper-800.webp",
+   "alt": {
+    "km": "រូបថតម្រេចកំពត",
+    "en": "Photograph of Kampot pepper"
+   },
+   "attribution": "Kampot pepper.jpg by Bapak Alex, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "width": 800,
+   "height": 905
+  },
+  {
+   "id": "media-baskets-of-kampot-sea-salt",
+   "path": "assets/ingredients/media-baskets-of-kampot-sea-salt-800.webp",
+   "alt": {
+    "km": "រូបថតអំបិលសមុទ្រកំពត",
+    "en": "Photograph of Kampot sea salt"
+   },
+   "attribution": "Baskets of Kampot sea salt.jpg by James Antrobus, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "width": 800,
+   "height": 600
+  },
+  {
+   "id": "media-a-spoonful-of-green-kroeung",
+   "path": "assets/ingredients/media-a-spoonful-of-green-kroeung-800.webp",
+   "alt": {
+    "km": "រូបថតគ្រឿងសម្លកកូរ",
+    "en": "Photograph of Green kroeung"
+   },
+   "attribution": "A spoonful of green kroeung.jpg by Goomba King (en:User:Trilinguist), CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/), via Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "width": 800,
+   "height": 600
+  },
+  {
+   "id": "media-red-kroeung-paste",
+   "path": "assets/ingredients/media-red-kroeung-paste-800.webp",
+   "alt": {
+    "km": "រូបថតគ្រឿងក្រហម",
+    "en": "Photograph of Red kroeung"
+   },
+   "attribution": "Red Kroeung Paste.jpg by Trilinguist (talk), CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "width": 800,
+   "height": 600
+  }
+ ]
+}

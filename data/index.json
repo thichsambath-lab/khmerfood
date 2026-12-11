@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "kind": "dataset-export",
+    "verified": false,
+    "production": true,
+    "profile": "educational",
+    "collection": "index",
+    "datasetVersion": "0.4.10",
+    "generated": "2026-12-11",
+    "release": {
+      "version": "0.4.10",
+      "tag": "v0.4.0",
+      "status": "approved",
+      "approvedUse": "Non-commercial educational website (CADT student project). CC BY-NC recipes are included, so the site must remain non-commercial in fact (no ads, sales, sponsorship or paid access).",
+      "scope": "publishable-records-only",
+      "licensePolicy": "fail-closed",
+      "contentVerification": "unreviewed",
+      "humanReviewedTranslations": 0,
+      "kitchenTestedRecipes": 0
+    },
+    "note": "Educational / non-commercial profile, approved for the project website. Includes CC BY-NC recipes. Publishable records only. Content is source-cited but not human-reviewed or kitchen-tested. verified=false describes CONTENT verification (no human translation review or kitchen test yet), not release approval; use release.status for the profile gate. Per-record status: record-status.json."
+  },
+  "counts": {
+    "catalog": 107,
+    "dishes": 107,
+    "recipes": 106,
+    "ingredients": 170,
+    "categories": 45,
+    "provinces": 25,
+    "culture": 13,
+    "festivals": 4,
+    "sources": 162,
+    "media": 99,
+    "techniques": 32,
+    "substitutions": 23,
+    "record-status": 487
+  },
+  "flags": {
+    "dishesWithCompleteRecipe": 106,
+    "catalogOnlyDishes": 1,
+    "draftOrReviewDishes": 0,
+    "dishesMissingPhoto": 12,
+    "publishedRecipes": 106,
+    "recipesWithoutSourceServings": 19,
+    "physicallyTestedRecipes": 0,
+    "humanReviewedTranslations": 0,
+    "releaseStatus": "approved",
+    "approved": true,
+    "publishedOnly": true
+  },
+  "files": [
+    "catalog.json",
+    "dishes.json",
+    "recipes.json",
+    "ingredients.json",
+    "categories.json",
+    "provinces.json",
+    "culture.json",
+    "festivals.json",
+    "sources.json",
+    "media.json",
+    "techniques.json",
+    "substitutions.json",
+    "record-status.json"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "version": "0.4.10",
+  "tag": "v0.4.10",
+  "commit": "076d7a70270047a95e1b59666c3beeee13440585",
+  "contentCommit": "dc88c474cd2ca4cd2b0d37f6365408fa2cbfb39c",
+  "releaseId": "b662819c46ff5766f8ca72252ad786c6e1b14afdbe2aa0c0a90c4ba27cdd3900",
+  "profile": "educational",
+  "collections": {
+    "catalog.json": "2bd61161843012d6c75167a29622d5436aa78d94638982d9dad3dd3ccc0c124c",
+    "categories.json": "b24d17c50b5fcb590498315595af4d3fa33405e4d32bef3e3fa0577d78600dbf",
+    "culture.json": "9ff24a2f817471d4d14683b4486a78946fb1f03e0b0b8c45177ebd4d227c21ff",
+    "dishes.json": "ad8854f590acee45e4c0c7dd71111d3616bc6d6306d1b72f203376f4404d2e90",
+    "festivals.json": "ae05ade585a6c68fbf70914ea5f9c9e33ffc0435bb65306414b1189e6d39c0cb",
+    "index.json": "7f8444ab4c6a038877401ffa83c5a56439314dc9fb6f45f25c43bb3f6fbe151f",
+    "ingredients.json": "09554340ab61f24f6f8a5240b8109ae052d438b2fd722ff93f8d139b001ea450",
+    "media.json": "14c34dfc4a10028559b109836643700ed39dfea0d1f4a95ff4f2041c92346509",
+    "provinces.json": "d37b543d4e57a76b46bc9e4df94cb33db02862a9b95f15948d29ce582e709a6a",
+    "recipes.json": "954302440ae9409886b2c33097af0b88d9a56548fe27a6faac5593e450754856",
+    "record-status.json": "c6ddf970b0420c20741a5d92c7a6f58428daa690eca96ba1cad1b84eb9af3c34",
+    "sources.json": "031234dfbe80c86bd1912eaa26eacde1cf9847a12c8acde96e9aee9b6969757f",
+    "substitutions.json": "81f44f634fcaa5b1cec5ad997d544aa34b5b93900c831064156d5830e882a654",
+    "techniques.json": "949709055bc02dfdb1da85d8bedcb0edd385d56d2d5d5f79cfef2e4172d80783"
+  },
+  "assets": 190,
+  "counts": {
+    "catalog": 107,
+    "dishes": 107,
+    "recipes": 106,
+    "ingredients": 170,
+    "categories": 45,
+    "provinces": 25,
+    "culture": 13,
+    "festivals": 4,
+    "sources": 162,
+    "media": 99,
+    "techniques": 32,
+    "substitutions": 23,
+    "record-status": 487
+  },
+  "importedAt": "2026-12-11T02:58:29.519Z"
+}

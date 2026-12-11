@@ -1,0 +1,2940 @@
+{
+ "meta": {
+  "kind": "dataset-export",
+  "verified": false,
+  "production": true,
+  "profile": "educational",
+  "collection": "ingredients",
+  "datasetVersion": "0.4.10",
+  "generated": "2026-12-11",
+  "release": {
+   "version": "0.4.10",
+   "tag": "v0.4.0",
+   "status": "approved",
+   "approvedUse": "Non-commercial educational website (CADT student project). CC BY-NC recipes are included, so the site must remain non-commercial in fact (no ads, sales, sponsorship or paid access).",
+   "scope": "publishable-records-only",
+   "licensePolicy": "fail-closed",
+   "contentVerification": "unreviewed",
+   "humanReviewedTranslations": 0,
+   "kitchenTestedRecipes": 0
+  },
+  "note": "Educational / non-commercial profile, approved for the project website. Includes CC BY-NC recipes. Publishable records only. Content is source-cited but not human-reviewed or kitchen-tested. verified=false describes CONTENT verification (no human translation review or kitchen test yet), not release approval; use release.status for the profile gate. Per-record status: record-status.json."
+ },
+ "items": [
+  {
+   "id": "ing-lemongrass",
+   "slug": "lemongrass",
+   "name": {
+    "km": "ស្លឹកគ្រៃ",
+    "en": "Lemongrass"
+   },
+   "aliases": [
+    "lemon grass",
+    "គ្រៃ",
+    "sloek krei"
+   ],
+   "categoryId": "icat-herbs",
+   "description": {
+    "km": "ស្លឹកគ្រៃមានក្លិនក្រូចឆ្មារ។ គល់ និងស្លឹកហាន់ស្ដើងៗ បុកជាគ្រឿង ហើយដាក់ក្នុងសម្ល និងការី។ នៅកម្ពុជា គេប្រើទាំងស្លឹក និងគល់។",
+    "en": "A lemon-scented grass; the stem and the finely sliced leaves are pounded into kroeung and added to soups and curries. In Cambodia the leaf is used as well as the stem."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-cymbopogon"
+   ]
+  },
+  {
+   "id": "ing-galangal",
+   "slug": "galangal",
+   "name": {
+    "km": "រំដេង",
+    "en": "Galangal"
+   },
+   "aliases": [
+    "greater galangal",
+    "romdeng"
+   ],
+   "categoryId": "icat-aromatics",
+   "description": {
+    "km": "មើមក្រអូបក្នុងគ្រួសារខ្ញី មានរសហឹរ និងក្លិនដូចជ័រស្រល់ ខ្លាំងជាងខ្ញី។ ជាគ្រឿងក្រអូបសំខាន់មួយក្នុងគ្រឿងខ្មែរ។",
+    "en": "A pungent rhizome of the ginger family, sharper and more pine-like than ginger; one of the main aromatics in Khmer kroeung."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-galangal"
+   ]
+  },
+  {
+   "id": "ing-turmeric",
+   "slug": "turmeric",
+   "name": {
+    "km": "រមៀត",
+    "en": "Turmeric (fresh)"
+   },
+   "aliases": [
+    "fresh turmeric",
+    "romiet"
+   ],
+   "categoryId": "icat-aromatics",
+   "description": {
+    "km": "មើមពណ៌លឿងទុំ ប្រើស្រស់ក្នុងគ្រឿង ដែលផ្ដល់ពណ៌ដល់គ្រឿង។ ក៏ប្រើក្នុងការប្រឡាក់សាច់ខ្លះដែរ។",
+    "en": "A bright orange rhizome used fresh in kroeung, where it gives the paste its colour; it is also used in some marinades."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-turmeric"
+   ]
+  },
+  {
+   "id": "ing-fingerroot",
+   "slug": "fingerroot",
+   "name": {
+    "km": "ខ្ជាយ",
+    "en": "Fingerroot (krachai)"
+   },
+   "aliases": [
+    "krachai",
+    "lesser ginger",
+    "Chinese keys",
+    "khchiay"
+   ],
+   "categoryId": "icat-aromatics",
+   "description": {
+    "km": "មើមតូចរាងដូចម្រាមដៃ មានក្លិនស្រស់ និងក្លិនឱសថបន្តិច ប្រើក្នុងម្ហូបត្រី និងគ្រឿង។",
+    "en": "A small, finger-shaped rhizome with a fresh, slightly medicinal aroma, used in fish dishes and in kroeung."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-boesenbergia-rotunda"
+   ]
+  },
+  {
+   "id": "ing-kaffir-lime-leaf",
+   "slug": "kaffir-lime-leaf",
+   "name": {
+    "km": "ស្លឹកក្រូចសើច",
+    "en": "Kaffir lime leaf"
+   },
+   "aliases": [
+    "makrut lime leaf",
+    "wild lime leaf",
+    "sloek kroch saoech"
+   ],
+   "categoryId": "icat-herbs",
+   "description": {
+    "km": "ស្លឹកក្រូចសើចដែលមានស្លឹកពីរភ្ជាប់គ្នា។ ហាន់ស្ដើងៗ ប្រើស្រស់ជាគ្រឿងលម្អ និងក្នុងគ្រឿង។",
+    "en": "The glossy double leaves of the kaffir (makrut) lime; shredded finely, they are used raw as a garnish and in kroeung."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-kaffir-lime"
+   ]
+  },
+  {
+   "id": "ing-kaffir-lime",
+   "slug": "kaffir-lime",
+   "name": {
+    "km": "ក្រូចសើច",
+    "en": "Kaffir lime (fruit and zest)"
+   },
+   "aliases": [
+    "makrut lime",
+    "kaffir lime zest",
+    "kroch saoech"
+   ],
+   "categoryId": "icat-fruits",
+   "description": {
+    "km": "ក្រូចពណ៌បៃតងសំបករដុប។ សំបក និងទឹកប្រើក្នុងគ្រឿង ការប្រឡាក់ និងទឹកជ្រលក់ ហើយស្លឹកក៏មកពីដើមតែមួយ។",
+    "en": "A bumpy green citrus; its zest and juice are used in pastes, marinades and dips, and its leaves come from the same tree."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-kaffir-lime"
+   ]
+  },
+  {
+   "id": "ing-garlic",
+   "slug": "garlic",
+   "name": {
+    "km": "ខ្ទឹមស",
+    "en": "Garlic"
+   },
+   "aliases": [
+    "garlic clove",
+    "khtoem sar"
+   ],
+   "categoryId": "icat-aromatics",
+   "description": {
+    "km": "មើមក្រអូបខ្លាំង បុកជាគ្រឿង ឆាជាមូលដ្ឋាននៃម្ហូបឆា និងទឹកជ្រលក់ ហើយក៏ជ្រក់ទាំងមូលដែរ។",
+    "en": "A pungent bulb pounded into kroeung, fried as a base for stir-fries and sauces, and pickled whole."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-garlic"
+   ]
+  },
+  {
+   "id": "ing-shallot",
+   "slug": "shallot",
+   "name": {
+    "km": "ខ្ទឹមក្រហម",
+    "en": "Shallot (purple shallot)"
+   },
+   "aliases": [
+    "purple shallot",
+    "red shallot",
+    "khtoem krahom"
+   ],
+   "categoryId": "icat-aromatics",
+   "description": {
+    "km": "ខ្ទឹមក្រហមសំបកស្តើង មានរសស្រាល និងផ្អែមជាងខ្ទឹមបារាំង ប្រើក្នុងគ្រឿង ហើយឆាជាគ្រឿងលម្អ។",
+    "en": "A small purple-skinned onion, milder and sweeter than a large onion, used in kroeung and fried as a garnish."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-shallot"
+   ]
+  },
+  {
+   "id": "ing-onion",
+   "slug": "onion",
+   "name": {
+    "km": "ខ្ទឹមបារាំង",
+    "en": "Onion"
+   },
+   "aliases": [
+    "yellow onion",
+    "white onion",
+    "khtoem barang"
+   ],
+   "categoryId": "icat-aromatics",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-spring-onion",
+   "slug": "spring-onion",
+   "name": {
+    "km": "ស្លឹកខ្ទឹម",
+    "en": "Spring onion (scallion)"
+   },
+   "aliases": [
+    "scallion",
+    "green onion",
+    "sloek khtoem"
+   ],
+   "categoryId": "icat-herbs",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-chives",
+   "slug": "chives",
+   "name": {
+    "km": "គូឆាយ",
+    "en": "Garlic chives"
+   },
+   "aliases": [
+    "chinese chives",
+    "kuchhay"
+   ],
+   "categoryId": "icat-herbs",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-ginger",
+   "slug": "ginger",
+   "name": {
+    "km": "ខ្ញី",
+    "en": "Ginger"
+   },
+   "aliases": [
+    "ginger root",
+    "khnhei"
+   ],
+   "categoryId": "icat-aromatics",
+   "description": {
+    "km": "មើមក្រអូបក្ដៅ ប្រើក្នុងម្ហូបឆា ម្ហូបខ ម្ហូបត្រី និងទឹកស្ករ។ ធម្មតាមិនដាក់ក្នុងគ្រឿងខៀវទេ។",
+    "en": "A warm, pungent rhizome used in stir-fries, braises, fish dishes and sweet syrups; it is not usually part of green kroeung."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-ginger"
+   ]
+  },
+  {
+   "id": "ing-holy-basil",
+   "slug": "holy-basil",
+   "name": {
+    "km": "ម្រះព្រៅ",
+    "en": "Holy basil"
+   },
+   "aliases": [
+    "tulsi",
+    "mreah prov"
+   ],
+   "categoryId": "icat-herbs",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-thai-basil",
+   "slug": "thai-basil",
+   "name": {
+    "km": "ជីរនាងវង",
+    "en": "Asian sweet basil"
+   },
+   "aliases": [
+    "basil",
+    "Thai basil",
+    "sweet basil",
+    "chi neang vong"
+   ],
+   "categoryId": "icat-herbs",
+   "description": {
+    "km": "ជីរក្រអូបមានក្លិនដូចជីរអង្កាមបន្តិច ដាក់ក្នុងម្ហូបឆា ហើយបម្រើស្រស់ជាមួយសម្ល និងមី។",
+    "en": "An aromatic basil with a slight aniseed note, added to stir-fries and served fresh with soups and noodles."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-thai-basil"
+   ]
+  },
+  {
+   "id": "ing-hot-mint",
+   "slug": "hot-mint",
+   "name": {
+    "km": "ជីរពងទាកូន",
+    "en": "Hot mint (Vietnamese coriander)"
+   },
+   "aliases": [
+    "Vietnamese coriander",
+    "laksa leaf",
+    "chi pong tea kon"
+   ],
+   "categoryId": "icat-herbs",
+   "description": {
+    "km": "ជីរដើមរត់តាមដី មានរសហឹរ និងក្លិនដូចជីរវ៉ាន់ស៊ុយ បរិភោគស្រស់ក្នុងញាំ និងជាមួយសម្ល និងមី។",
+    "en": "A trailing herb with a sharp, coriander-like flavour, eaten raw in salads and with soups and noodles."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-persicaria-odorata"
+   ]
+  },
+  {
+   "id": "ing-mint",
+   "slug": "mint",
+   "name": {
+    "km": "ជីរអង្កាម",
+    "en": "Mint"
+   },
+   "aliases": [
+    "peppermint",
+    "spearmint",
+    "chi angkam"
+   ],
+   "categoryId": "icat-herbs",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-coriander-leaf",
+   "slug": "coriander-leaf",
+   "name": {
+    "km": "ជីរវ៉ាន់ស៊ុយ",
+    "en": "Coriander leaf (cilantro)"
+   },
+   "aliases": [
+    "cilantro",
+    "coriander",
+    "chi van suy"
+   ],
+   "categoryId": "icat-herbs",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-sawtooth-coriander",
+   "slug": "sawtooth-coriander",
+   "name": {
+    "km": "ជីរបន្លា",
+    "en": "Sawtooth coriander"
+   },
+   "aliases": [
+    "saw leaf herb",
+    "culantro",
+    "long coriander",
+    "saw mint",
+    "chi banla"
+   ],
+   "categoryId": "icat-herbs",
+   "description": {
+    "km": "ជីរស្លឹកធ្មេញរណារ មានក្លិនជីរវ៉ាន់ស៊ុយខ្លាំង ប្រើស្រស់ក្នុងញាំ និងសម្ល។",
+    "en": "A serrated-leaf herb with a strong coriander flavour, used raw in salads and soups."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-eryngium-foetidum"
+   ]
+  },
+  {
+   "id": "ing-rice-paddy-herb",
+   "slug": "rice-paddy-herb",
+   "name": {
+    "km": "ម្អម",
+    "en": "Rice paddy herb"
+   },
+   "aliases": [
+    "ma-om",
+    "limnophila"
+   ],
+   "categoryId": "icat-herbs",
+   "description": {
+    "km": "ជីរតូចដុះក្នុងទឹក មានរសជូរក្រអូប ដាក់នៅចុងក្រោយនៃសម្លម្ជូរ។",
+    "en": "A small marsh herb with a citrus-herbal flavour, added at the end of sour soups."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-limnophila-aromatica"
+   ]
+  },
+  {
+   "id": "ing-moringa-leaf",
+   "slug": "moringa-leaf",
+   "name": {
+    "km": "ស្លឹកម្រុំ",
+    "en": "Moringa leaf"
+   },
+   "aliases": [
+    "drumstick leaf",
+    "mrum",
+    "sloek mrum"
+   ],
+   "categoryId": "icat-leafy-greens",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-noni-leaf",
+   "slug": "noni-leaf",
+   "name": {
+    "km": "ស្លឹកញរ",
+    "en": "Noni leaf"
+   },
+   "aliases": [
+    "Indian mulberry leaf",
+    "slok gno",
+    "slok ngor",
+    "ស្លឹកញ"
+   ],
+   "categoryId": "icat-leafy-greens",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-neem-leaf",
+   "slug": "neem-leaf",
+   "name": {
+    "km": "ស្លឹកស្ដៅ",
+    "en": "Neem leaf"
+   },
+   "aliases": [
+    "sdao",
+    "sloek sdau"
+   ],
+   "categoryId": "icat-leafy-greens",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-pandan-leaf",
+   "slug": "pandan-leaf",
+   "name": {
+    "km": "ស្លឹកតើយ",
+    "en": "Pandan leaf"
+   },
+   "aliases": [
+    "screwpine leaf",
+    "sloek taeuy"
+   ],
+   "categoryId": "icat-herbs",
+   "description": {
+    "km": "ស្លឹកវែងមានក្លិនក្រអូប ប្រើដាក់ក្នុងបាយ បង្អែម ភេសជ្ជៈ និងខ្ចប់អាហារ។",
+    "en": "A long, fragrant leaf used to scent rice, desserts and drinks and to wrap food."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-pandanus-amaryllifolius"
+   ]
+  },
+  {
+   "id": "ing-chilli",
+   "slug": "chilli",
+   "name": {
+    "km": "ម្ទេស",
+    "en": "Fresh chilli"
+   },
+   "aliases": [
+    "chili",
+    "chilli pepper",
+    "bird's eye chilli",
+    "red chilli",
+    "cayenne pepper",
+    "mtes"
+   ],
+   "categoryId": "icat-spices",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-dried-red-chilli",
+   "slug": "dried-red-chilli",
+   "name": {
+    "km": "ម្ទេសក្រហមស្ងួត",
+    "en": "Dried red chilli"
+   },
+   "aliases": [
+    "dried chili",
+    "mtes krahom snguot"
+   ],
+   "categoryId": "icat-spices",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-black-pepper",
+   "slug": "black-pepper",
+   "name": {
+    "km": "ម្រេច",
+    "en": "Black pepper"
+   },
+   "aliases": [
+    "pepper",
+    "ground pepper",
+    "peppercorns",
+    "mrech"
+   ],
+   "categoryId": "icat-spices",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-kampot-pepper",
+   "slug": "kampot-pepper",
+   "name": {
+    "km": "ម្រេចកំពត",
+    "en": "Kampot pepper"
+   },
+   "aliases": [
+    "poivre de Kampot",
+    "mrech Kampot"
+   ],
+   "categoryId": "icat-spices",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-green-peppercorn",
+   "slug": "green-peppercorn",
+   "name": {
+    "km": "ម្រេចខ្ចី",
+    "en": "Green peppercorns (fresh)"
+   },
+   "aliases": [
+    "fresh green pepper",
+    "young pepper",
+    "mrech khchei"
+   ],
+   "categoryId": "icat-spices",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-star-anise",
+   "slug": "star-anise",
+   "name": {
+    "km": "ផ្កាចន្ទក្រស្នា",
+    "en": "Star anise"
+   },
+   "aliases": [
+    "phka chan krasna"
+   ],
+   "categoryId": "icat-spices",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-cardamom",
+   "slug": "cardamom",
+   "name": {
+    "km": "ក្រវាញ",
+    "en": "Cardamom (Cambodian)"
+   },
+   "aliases": [
+    "krervanh",
+    "kravanh"
+   ],
+   "categoryId": "icat-spices",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-yellow-kroeung",
+   "slug": "yellow-kroeung",
+   "name": {
+    "km": "គ្រឿងសម្លម្ជូរ",
+    "en": "Yellow kroeung"
+   },
+   "aliases": [
+    "yellow lemongrass paste",
+    "គ្រឿងលឿង",
+    "kroeung samlor machu"
+   ],
+   "categoryId": "icat-spice-pastes",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-green-kroeung",
+   "slug": "green-kroeung",
+   "name": {
+    "km": "គ្រឿងសម្លកកូរ",
+    "en": "Green kroeung"
+   },
+   "aliases": [
+    "green lemongrass paste",
+    "គ្រឿងខៀវ",
+    "kroeung samlor korko"
+   ],
+   "categoryId": "icat-spice-pastes",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-red-kroeung",
+   "slug": "red-kroeung",
+   "name": {
+    "km": "គ្រឿងក្រហម",
+    "en": "Red kroeung"
+   },
+   "aliases": [
+    "red curry paste (Khmer)",
+    "គ្រឿងការី",
+    "kroeung krahom"
+   ],
+   "categoryId": "icat-spice-pastes",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-prahok",
+   "slug": "prahok",
+   "name": {
+    "km": "ប្រហុក",
+    "en": "Prahok (fermented fish paste)"
+   },
+   "aliases": [
+    "fermented fish paste",
+    "mudfish paste",
+    "prahok"
+   ],
+   "categoryId": "icat-fermented",
+   "description": {
+    "km": "ត្រីប្រឡាក់អំបិលហើយផ្អាប់ ភាគច្រើនធ្វើពីត្រីដើមគ ប្រើជាគ្រឿងផ្សំក្នុងសម្ល និងទឹកជ្រលក់ ហើយក៏ឆាជាម្ហូបដោយឡែកដែរ។",
+    "en": "Salted, fermented fish paste, usually of mudfish, used as a seasoning in soups and dips and fried as a dish in its own right."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-prahok"
+   ]
+  },
+  {
+   "id": "ing-kapi",
+   "slug": "kapi",
+   "name": {
+    "km": "កាពិ",
+    "en": "Kapi (fermented shrimp paste)"
+   },
+   "aliases": [
+    "shrimp paste",
+    "kapi"
+   ],
+   "categoryId": "icat-fermented",
+   "description": {
+    "km": "បង្គាផ្អាប់ប្រឡាក់អំបិល ប្រៃ និងហឹរជាងប្រហុក ប្រើក្នុងគ្រឿង និងទឹកជ្រលក់ខ្លះ។",
+    "en": "A fermented shrimp paste, saltier and sharper than prahok, used in some kroeung and dips."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-shrimp-paste"
+   ]
+  },
+  {
+   "id": "ing-fish-sauce",
+   "slug": "fish-sauce",
+   "name": {
+    "km": "ទឹកត្រី",
+    "en": "Fish sauce"
+   },
+   "aliases": [
+    "nam pla",
+    "nuoc mam",
+    "tuk trei"
+   ],
+   "categoryId": "icat-sauces",
+   "description": {
+    "km": "ទឹកថ្លាប្រៃធ្វើពីត្រីផ្អាប់ ប្រើដាក់រសជាតិក្នុងសម្ល ការប្រឡាក់ និងទឹកជ្រលក់។",
+    "en": "A clear, salty liquid made from fermented fish, used to season soups, marinades and dipping sauces."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-fish-sauce"
+   ]
+  },
+  {
+   "id": "ing-kampot-fish-sauce",
+   "slug": "kampot-fish-sauce",
+   "name": {
+    "km": "ទឹកត្រីកំពត",
+    "en": "Kampot fish sauce"
+   },
+   "aliases": [
+    "tuk trei Kampot"
+   ],
+   "categoryId": "icat-sauces",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-soy-sauce",
+   "slug": "soy-sauce",
+   "name": {
+    "km": "ទឹកស៊ីអ៊ីវ",
+    "en": "Soy sauce"
+   },
+   "aliases": [
+    "light soy sauce",
+    "សាអ៊ីវ",
+    "តៅអ៊ីវ",
+    "tuk si-iv"
+   ],
+   "categoryId": "icat-sauces",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-dark-soy-sauce",
+   "slug": "dark-soy-sauce",
+   "name": {
+    "km": "ទឹកស៊ីអ៊ីវខ្មៅ",
+    "en": "Dark soy sauce"
+   },
+   "aliases": [
+    "black soy sauce",
+    "sweet soy sauce",
+    "tuk si-iv khmau"
+   ],
+   "categoryId": "icat-sauces",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-mushroom-soy-sauce",
+   "slug": "mushroom-soy-sauce",
+   "name": {
+    "en": "Mushroom soy sauce"
+   },
+   "aliases": [],
+   "categoryId": "icat-sauces",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-oyster-sauce",
+   "slug": "oyster-sauce",
+   "name": {
+    "km": "ទឹកប្រេងខ្យង",
+    "en": "Oyster sauce"
+   },
+   "aliases": [
+    "tuk preng khyang"
+   ],
+   "categoryId": "icat-sauces",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-hoisin-sauce",
+   "slug": "hoisin-sauce",
+   "name": {
+    "km": "ទឹកសៀង",
+    "en": "Hoisin sauce"
+   },
+   "aliases": [
+    "tuk siang"
+   ],
+   "categoryId": "icat-sauces",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-tomato-ketchup",
+   "slug": "tomato-ketchup",
+   "name": {
+    "km": "ទឹកប៉េងប៉ោះ",
+    "en": "Tomato ketchup"
+   },
+   "aliases": [
+    "tomato sauce (ketchup)",
+    "tuk pengpos"
+   ],
+   "categoryId": "icat-sauces",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-msg",
+   "slug": "msg",
+   "name": {
+    "km": "ម្សៅប៊ីចេង",
+    "en": "Monosodium glutamate (MSG)"
+   },
+   "aliases": [
+    "MSG",
+    "flavour enhancer",
+    "msao bicheng"
+   ],
+   "categoryId": "icat-sauces",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-vinegar",
+   "slug": "vinegar",
+   "name": {
+    "km": "ទឹកខ្មេះ",
+    "en": "Vinegar"
+   },
+   "aliases": [
+    "tuk khmeh"
+   ],
+   "categoryId": "icat-salt-acids",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-tamarind",
+   "slug": "tamarind",
+   "name": {
+    "km": "អម្ពិលទុំ",
+    "en": "Tamarind pulp (ripe)"
+   },
+   "aliases": [
+    "tamarind paste",
+    "tamarind",
+    "អម្ពិល",
+    "ampil tum"
+   ],
+   "categoryId": "icat-salt-acids",
+   "description": {
+    "km": "ផ្លែជូរ។ សាច់អម្ពិលត្រាំទឹក ដើម្បីធ្វើទឹកជូរសម្រាប់សម្លម្ជូរខ្មែរជាច្រើន។",
+    "en": "A sour fruit pod; its pulp is soaked in water to make the souring liquid for many Khmer sour soups."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-tamarind"
+   ]
+  },
+  {
+   "id": "ing-lime",
+   "slug": "lime",
+   "name": {
+    "km": "ក្រូចឆ្មារ",
+    "en": "Lime"
+   },
+   "aliases": [
+    "lime juice",
+    "kroch chhmar"
+   ],
+   "categoryId": "icat-salt-acids",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-salt",
+   "slug": "salt",
+   "name": {
+    "km": "អំបិល",
+    "en": "Salt"
+   },
+   "aliases": [
+    "table salt",
+    "sea salt",
+    "ambel"
+   ],
+   "categoryId": "icat-salt-acids",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-kampot-sea-salt",
+   "slug": "kampot-sea-salt",
+   "name": {
+    "km": "អំបិលសមុទ្រកំពត",
+    "en": "Kampot sea salt"
+   },
+   "aliases": [
+    "sel de mer de Kampot",
+    "ambel samut Kampot"
+   ],
+   "categoryId": "icat-salt-acids",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-sugar",
+   "slug": "sugar",
+   "name": {
+    "km": "ស្ករស",
+    "en": "White sugar"
+   },
+   "aliases": [
+    "sugar",
+    "granulated sugar",
+    "skor sar"
+   ],
+   "categoryId": "icat-sweeteners",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-palm-sugar",
+   "slug": "palm-sugar",
+   "name": {
+    "km": "ស្ករត្នោត",
+    "en": "Palm sugar"
+   },
+   "aliases": [
+    "palmyra palm sugar",
+    "jaggery",
+    "skor tnaot"
+   ],
+   "categoryId": "icat-sweeteners",
+   "description": {
+    "km": "ស្ករដាំពីទឹកត្នោត មានរសផ្អែម និងក្លិនដូចស្ករឆ្អិនបន្តិច។ ជាស្ករធម្មតាដែលគេប្រើក្នុងម្ហូបខ្មែរ។",
+    "en": "Sugar boiled from the sap of palm trees, with a caramel and slightly smoky taste; it is the usual sweetener in Khmer cooking."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-palm-sugar"
+   ]
+  },
+  {
+   "id": "ing-kampong-speu-palm-sugar",
+   "slug": "kampong-speu-palm-sugar",
+   "name": {
+    "km": "ស្ករត្នោតកំពង់ស្ពឺ",
+    "en": "Kampong Speu palm sugar"
+   },
+   "aliases": [
+    "skor tnaot Kampong Speu"
+   ],
+   "categoryId": "icat-sweeteners",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-honey",
+   "slug": "honey",
+   "name": {
+    "km": "ទឹកឃ្មុំ",
+    "en": "Honey"
+   },
+   "aliases": [
+    "tuk khmum"
+   ],
+   "categoryId": "icat-sweeteners",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-mondulkiri-wild-honey",
+   "slug": "mondulkiri-wild-honey",
+   "name": {
+    "km": "ទឹកឃ្មុំព្រៃមណ្ឌលគិរី",
+    "en": "Mondulkiri wild honey"
+   },
+   "aliases": [
+    "wild forest honey",
+    "tuk khmum prei Mondulkiri"
+   ],
+   "categoryId": "icat-sweeteners",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-cooking-oil",
+   "slug": "cooking-oil",
+   "name": {
+    "km": "ប្រេងឆា",
+    "en": "Cooking oil (neutral)"
+   },
+   "aliases": [
+    "vegetable oil",
+    "oil",
+    "peanut oil",
+    "rice bran oil",
+    "preng chha"
+   ],
+   "categoryId": "icat-oils-fats",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-lard",
+   "slug": "lard",
+   "name": {
+    "km": "ខ្លាញ់ជ្រូក",
+    "en": "Lard"
+   },
+   "aliases": [
+    "pork fat",
+    "khlanh chrouk"
+   ],
+   "categoryId": "icat-oils-fats",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-peanut",
+   "slug": "peanut",
+   "name": {
+    "km": "សណ្ដែកដី",
+    "en": "Peanuts"
+   },
+   "aliases": [
+    "groundnuts",
+    "roasted peanuts",
+    "sandaek dei"
+   ],
+   "categoryId": "icat-nuts-seeds",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-sesame-seed",
+   "slug": "sesame-seed",
+   "name": {
+    "km": "ល្ង",
+    "en": "Sesame seeds"
+   },
+   "aliases": [
+    "toasted sesame",
+    "lngo"
+   ],
+   "categoryId": "icat-nuts-seeds",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-coconut-milk",
+   "slug": "coconut-milk",
+   "name": {
+    "km": "ខ្ទិះដូង",
+    "en": "Coconut milk"
+   },
+   "aliases": [
+    "thin coconut milk",
+    "ខ្ទិះ",
+    "khtih daung"
+   ],
+   "categoryId": "icat-coconut",
+   "description": {
+    "km": "ទឹកច្របាច់ពីសាច់ដូងកោស ប្រើដាក់ក្នុងការី សម្ល និងបង្អែមឲ្យខ្លាញ់ឆ្ងាញ់។ ការច្របាច់លើកដំបូងខាប់ជាង ហៅថាក្បាលខ្ទិះ។",
+    "en": "The liquid pressed from grated coconut, used to enrich curries, soups and desserts; the first pressing is thicker and is called coconut cream."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-coconut-milk"
+   ]
+  },
+  {
+   "id": "ing-coconut-cream",
+   "slug": "coconut-cream",
+   "name": {
+    "km": "ក្បាលខ្ទិះ",
+    "en": "Coconut cream"
+   },
+   "aliases": [
+    "thick coconut milk",
+    "head of coconut milk",
+    "kbal khtih"
+   ],
+   "categoryId": "icat-coconut",
+   "description": {
+    "km": "ខ្ទិះខាប់ពីការច្របាច់លើកដំបូង ប្រើពេលចង់បានរសខ្លាញ់ខាប់ ហើយច្រើនតែស្រោចលើបង្អែម។",
+    "en": "The thick first pressing of grated coconut, used where a rich, creamy result is wanted and often spooned over desserts."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-coconut-milk"
+   ]
+  },
+  {
+   "id": "ing-grated-coconut",
+   "slug": "grated-coconut",
+   "name": {
+    "km": "ដូងកោស",
+    "en": "Grated coconut"
+   },
+   "aliases": [
+    "shredded coconut",
+    "coconut shavings",
+    "daung kaos"
+   ],
+   "categoryId": "icat-coconut",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-coconut-water",
+   "slug": "coconut-water",
+   "name": {
+    "km": "ទឹកដូង",
+    "en": "Coconut water / juice"
+   },
+   "aliases": [
+    "coconut juice",
+    "tuk daung"
+   ],
+   "categoryId": "icat-coconut",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-roasted-rice-powder",
+   "slug": "roasted-rice-powder",
+   "name": {
+    "km": "អង្ករលីងបុក",
+    "en": "Roasted ground rice"
+   },
+   "aliases": [
+    "ground roasted rice",
+    "toasted rice powder",
+    "angkor ling bok"
+   ],
+   "categoryId": "icat-rice-grains",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-rice",
+   "slug": "rice",
+   "name": {
+    "km": "អង្ករ",
+    "en": "Rice (white, long-grain)"
+   },
+   "aliases": [
+    "jasmine rice",
+    "steamed rice",
+    "cooked rice",
+    "បាយ",
+    "angkor"
+   ],
+   "categoryId": "icat-rice-grains",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-malys-angkor-rice",
+   "slug": "malys-angkor-rice",
+   "name": {
+    "km": "ម្លិះអង្គរ",
+    "en": "Malys Angkor fragrant rice"
+   },
+   "aliases": [
+    "Phka Malis",
+    "fragrant rice",
+    "mlih Angkor"
+   ],
+   "categoryId": "icat-rice-grains",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-glutinous-rice",
+   "slug": "glutinous-rice",
+   "name": {
+    "km": "អង្ករដំណើប",
+    "en": "Glutinous rice (sticky rice)"
+   },
+   "aliases": [
+    "sticky rice",
+    "sweet rice",
+    "angkor damnaeb"
+   ],
+   "categoryId": "icat-rice-grains",
+   "description": {
+    "km": "អង្ករដំណើប ត្រាំ ហើយចំហុយ ប្រើធ្វើនំ អន្សម និងបង្អែម។",
+    "en": "A sticky rice, soaked and steamed, used for rice cakes, ansom and desserts."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-glutinous-rice"
+   ]
+  },
+  {
+   "id": "ing-rice-flour",
+   "slug": "rice-flour",
+   "name": {
+    "km": "ម្សៅអង្ករ",
+    "en": "Rice flour"
+   },
+   "aliases": [
+    "msao angkor"
+   ],
+   "categoryId": "icat-flours-starches",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-glutinous-rice-flour",
+   "slug": "glutinous-rice-flour",
+   "name": {
+    "km": "ម្សៅដំណើប",
+    "en": "Glutinous rice flour"
+   },
+   "aliases": [
+    "sticky rice flour",
+    "msao damnaeb"
+   ],
+   "categoryId": "icat-flours-starches",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-wheat-flour",
+   "slug": "wheat-flour",
+   "name": {
+    "km": "ម្សៅស្រូវសាលី",
+    "en": "Wheat flour"
+   },
+   "aliases": [
+    "all-purpose flour",
+    "plain flour",
+    "flour",
+    "ម្សៅមី",
+    "msao srov sali"
+   ],
+   "categoryId": "icat-flours-starches",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-cornstarch",
+   "slug": "cornstarch",
+   "name": {
+    "km": "ម្សៅពោត",
+    "en": "Cornflour (cornstarch)"
+   },
+   "aliases": [
+    "corn starch",
+    "corn flour",
+    "msao pot"
+   ],
+   "categoryId": "icat-flours-starches",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-tapioca-pearls",
+   "slug": "tapioca-pearls",
+   "name": {
+    "km": "សាគូ",
+    "en": "Tapioca pearls"
+   },
+   "aliases": [
+    "sago pearls",
+    "sagu"
+   ],
+   "categoryId": "icat-flours-starches",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-kuyteav-noodles",
+   "slug": "kuyteav-noodles",
+   "name": {
+    "km": "គុយទាវ",
+    "en": "Rice noodles (kuyteav)"
+   },
+   "aliases": [
+    "rice stick noodles",
+    "rice vermicelli",
+    "kuyteav"
+   ],
+   "categoryId": "icat-noodles-bread",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-silver-needle-noodles",
+   "slug": "silver-needle-noodles",
+   "name": {
+    "km": "លត",
+    "en": "Silver needle noodles (lort)"
+   },
+   "aliases": [
+    "pin noodles",
+    "rat noodles",
+    "lort"
+   ],
+   "categoryId": "icat-noodles-bread",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-num-banhchok-noodles",
+   "slug": "num-banhchok-noodles",
+   "name": {
+    "km": "នំបញ្ចុក",
+    "en": "Fresh fermented rice noodles (num banhchok)"
+   },
+   "aliases": [
+    "Khmer rice noodles",
+    "num banhchok"
+   ],
+   "categoryId": "icat-noodles-bread",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-wheat-noodles",
+   "slug": "wheat-noodles",
+   "name": {
+    "km": "មី",
+    "en": "Wheat noodles (mi)"
+   },
+   "aliases": [
+    "egg noodles",
+    "yellow noodles",
+    "mi"
+   ],
+   "categoryId": "icat-noodles-bread",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-baguette",
+   "slug": "baguette",
+   "name": {
+    "km": "នំបុ័ង",
+    "en": "Baguette (num pang)"
+   },
+   "aliases": [
+    "bread",
+    "French bread",
+    "num pang"
+   ],
+   "categoryId": "icat-noodles-bread",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-water-spinach",
+   "slug": "water-spinach",
+   "name": {
+    "km": "ត្រកួន",
+    "en": "Water spinach (morning glory)"
+   },
+   "aliases": [
+    "morning glory",
+    "water morning glory",
+    "kangkong",
+    "trakuon"
+   ],
+   "categoryId": "icat-leafy-greens",
+   "description": {
+    "km": "បន្លែស្លឹកដើមប្រហោង ឆាជាមួយខ្ទឹមស ឬដាក់ក្នុងសម្ល។",
+    "en": "A hollow-stemmed leafy green, stir-fried with garlic or added to soups."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-ipomoea-aquatica"
+   ]
+  },
+  {
+   "id": "ing-cabbage",
+   "slug": "cabbage",
+   "name": {
+    "km": "ស្ពៃក្ដោប",
+    "en": "Cabbage"
+   },
+   "aliases": [
+    "green cabbage",
+    "spei kdaop"
+   ],
+   "categoryId": "icat-leafy-greens",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-chinese-kale",
+   "slug": "chinese-kale",
+   "name": {
+    "km": "ខាត់ណា",
+    "en": "Chinese kale (gai lan)"
+   },
+   "aliases": [
+    "gai lan",
+    "Chinese broccoli",
+    "ខាត់ណាចិន",
+    "khat na"
+   ],
+   "categoryId": "icat-leafy-greens",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-lettuce",
+   "slug": "lettuce",
+   "name": {
+    "km": "សាឡាដ",
+    "en": "Lettuce"
+   },
+   "aliases": [
+    "salad"
+   ],
+   "categoryId": "icat-leafy-greens",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-papaya",
+   "slug": "papaya",
+   "name": {
+    "km": "ល្ហុង",
+    "en": "Papaya"
+   },
+   "aliases": [
+    "lhong"
+   ],
+   "categoryId": "icat-fruits",
+   "description": {
+    "km": "ផ្លែឈើតំបន់ក្ដៅ។ ល្ហុងខ្ចីកោសជាសសៃសម្រាប់ញាំ ដូចជាបុកល្ហុង។",
+    "en": "A tropical fruit; unripe green papaya is shredded for salads such as bok lhong."
+   },
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-papaya"
+   ]
+  },
+  {
+   "id": "ing-green-papaya",
+   "slug": "green-papaya",
+   "name": {
+    "km": "ល្ហុងខ្ចី",
+    "en": "Green (unripe) papaya"
+   },
+   "aliases": [
+    "unripe papaya",
+    "lhong khchei"
+   ],
+   "categoryId": "icat-fruit-vegetables",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-mango",
+   "slug": "mango",
+   "name": {
+    "km": "ស្វាយ",
+    "en": "Mango"
+   },
+   "aliases": [
+    "svay"
+   ],
+   "categoryId": "icat-fruits",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-green-mango",
+   "slug": "green-mango",
+   "name": {
+    "km": "ស្វាយខ្ចី",
+    "en": "Green (unripe) mango"
+   },
+   "aliases": [
+    "unripe mango",
+    "sour mango",
+    "svay khchei"
+   ],
+   "categoryId": "icat-fruit-vegetables",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-ripe-mango",
+   "slug": "ripe-mango",
+   "name": {
+    "km": "ស្វាយទុំ",
+    "en": "Ripe mango"
+   },
+   "aliases": [
+    "svay tum"
+   ],
+   "categoryId": "icat-fruits",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-banana",
+   "slug": "banana",
+   "name": {
+    "km": "ចេក",
+    "en": "Banana"
+   },
+   "aliases": [
+    "chek"
+   ],
+   "categoryId": "icat-fruits",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-green-banana",
+   "slug": "green-banana",
+   "name": {
+    "km": "ចេកខ្ចី",
+    "en": "Green (unripe) banana"
+   },
+   "aliases": [
+    "unripe banana",
+    "chek khchei"
+   ],
+   "categoryId": "icat-fruit-vegetables",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-jackfruit",
+   "slug": "jackfruit",
+   "name": {
+    "km": "ខ្នុរ",
+    "en": "Jackfruit"
+   },
+   "aliases": [
+    "ផ្លែខ្នុរ",
+    "khnol"
+   ],
+   "categoryId": "icat-fruits",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-green-jackfruit",
+   "slug": "green-jackfruit",
+   "name": {
+    "km": "ខ្នុរខ្ចី",
+    "en": "Green (unripe) jackfruit"
+   },
+   "aliases": [
+    "young jackfruit",
+    "khnol khchei"
+   ],
+   "categoryId": "icat-fruit-vegetables",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-pumpkin",
+   "slug": "pumpkin",
+   "name": {
+    "km": "ល្ពៅ",
+    "en": "Pumpkin"
+   },
+   "aliases": [
+    "kabocha",
+    "butternut pumpkin",
+    "squash",
+    "lpov"
+   ],
+   "categoryId": "icat-fruit-vegetables",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-eggplant",
+   "slug": "eggplant",
+   "name": {
+    "km": "ត្រប់",
+    "en": "Eggplant (Thai / round)"
+   },
+   "aliases": [
+    "aubergine",
+    "Thai eggplant",
+    "small eggplant",
+    "trob"
+   ],
+   "categoryId": "icat-fruit-vegetables",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-pea-eggplant",
+   "slug": "pea-eggplant",
+   "name": {
+    "en": "Pea eggplant"
+   },
+   "aliases": [
+    "turkey berry"
+   ],
+   "categoryId": "icat-fruit-vegetables",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-yardlong-bean",
+   "slug": "yardlong-bean",
+   "name": {
+    "km": "សណ្ដែកកួរ",
+    "en": "Yardlong bean (snake bean)"
+   },
+   "aliases": [
+    "snake bean",
+    "long bean",
+    "string bean",
+    "sandaek kour"
+   ],
+   "categoryId": "icat-fruit-vegetables",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-water-lily-stem",
+   "slug": "water-lily-stem",
+   "name": {
+    "km": "ព្រលិត",
+    "en": "Water lily stem (prolit)"
+   },
+   "aliases": [
+    "lotus stem",
+    "prolit"
+   ],
+   "categoryId": "icat-vegetables",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-tomato",
+   "slug": "tomato",
+   "name": {
+    "km": "ប៉េងប៉ោះ",
+    "en": "Tomato"
+   },
+   "aliases": [
+    "green tomato",
+    "pengpos"
+   ],
+   "categoryId": "icat-fruit-vegetables",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-cucumber",
+   "slug": "cucumber",
+   "name": {
+    "km": "ត្រសក់",
+    "en": "Cucumber"
+   },
+   "aliases": [
+    "trasak"
+   ],
+   "categoryId": "icat-fruit-vegetables",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-carrot",
+   "slug": "carrot",
+   "name": {
+    "km": "ការ៉ុត",
+    "en": "Carrot"
+   },
+   "aliases": [
+    "karot"
+   ],
+   "categoryId": "icat-roots-tubers",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-bean-sprouts",
+   "slug": "bean-sprouts",
+   "name": {
+    "km": "សណ្ដែកបណ្ដុះ",
+    "en": "Mung bean sprouts"
+   },
+   "aliases": [
+    "bean sprouts",
+    "sandaek bandoh"
+   ],
+   "categoryId": "icat-vegetables",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-sweet-potato",
+   "slug": "sweet-potato",
+   "name": {
+    "km": "ដំឡូងជ្វា",
+    "en": "Sweet potato"
+   },
+   "aliases": [
+    "damlong chvea"
+   ],
+   "categoryId": "icat-roots-tubers",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-taro",
+   "slug": "taro",
+   "name": {
+    "km": "ត្រាវ",
+    "en": "Taro"
+   },
+   "aliases": [
+    "taro root",
+    "trav"
+   ],
+   "categoryId": "icat-roots-tubers",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-pineapple",
+   "slug": "pineapple",
+   "name": {
+    "km": "ម្នាស់",
+    "en": "Pineapple"
+   },
+   "aliases": [
+    "mnoas"
+   ],
+   "categoryId": "icat-fruits",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-bamboo-shoot",
+   "slug": "bamboo-shoot",
+   "name": {
+    "km": "ទំពាំង",
+    "en": "Bamboo shoot"
+   },
+   "aliases": [
+    "tumpeang"
+   ],
+   "categoryId": "icat-vegetables",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-bitter-melon",
+   "slug": "bitter-melon",
+   "name": {
+    "km": "ម្រះ",
+    "en": "Bitter melon"
+   },
+   "aliases": [
+    "bitter gourd",
+    "mreah"
+   ],
+   "categoryId": "icat-fruit-vegetables",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-winter-melon",
+   "slug": "winter-melon",
+   "name": {
+    "km": "ត្រឡាច",
+    "en": "Winter melon"
+   },
+   "aliases": [
+    "wax gourd",
+    "ផ្លែត្រឡាច",
+    "tralach"
+   ],
+   "categoryId": "icat-fruit-vegetables",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-luffa",
+   "slug": "luffa",
+   "name": {
+    "km": "ននោង",
+    "en": "Luffa"
+   },
+   "aliases": [
+    "sponge gourd",
+    "angled luffa",
+    "nonong"
+   ],
+   "categoryId": "icat-fruit-vegetables",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-straw-mushroom",
+   "slug": "straw-mushroom",
+   "name": {
+    "km": "ផ្សិតចំបើង",
+    "en": "Straw mushroom"
+   },
+   "aliases": [
+    "mushroom",
+    "phset chambaeng"
+   ],
+   "categoryId": "icat-vegetables",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-banana-leaf",
+   "slug": "banana-leaf",
+   "name": {
+    "km": "ស្លឹកចេក",
+    "en": "Banana leaf"
+   },
+   "aliases": [
+    "sloek chek"
+   ],
+   "categoryId": "icat-wrappers",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-mung-bean",
+   "slug": "mung-bean",
+   "name": {
+    "km": "សណ្ដែកខៀវ",
+    "en": "Mung beans"
+   },
+   "aliases": [
+    "green gram",
+    "sandaek khiev"
+   ],
+   "categoryId": "icat-legumes-soy",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-tofu",
+   "slug": "tofu",
+   "name": {
+    "km": "តៅហ៊ូ",
+    "en": "Tofu (firm)"
+   },
+   "aliases": [
+    "bean curd",
+    "firm tofu",
+    "fried tofu",
+    "tauhu"
+   ],
+   "categoryId": "icat-legumes-soy",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-pomelo",
+   "slug": "pomelo",
+   "name": {
+    "km": "ក្រូចថ្លុង",
+    "en": "Pomelo"
+   },
+   "aliases": [
+    "kroch thlong"
+   ],
+   "categoryId": "icat-fruits",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-mixed-vegetables",
+   "slug": "mixed-vegetables",
+   "name": {
+    "km": "បន្លែចម្រុះ",
+    "en": "Mixed vegetables (cook’s choice)"
+   },
+   "aliases": [
+    "mixed vegetables",
+    "vegetable mix",
+    "bonle chamrous"
+   ],
+   "categoryId": "icat-vegetables",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-fish",
+   "slug": "fish",
+   "name": {
+    "km": "ត្រី",
+    "en": "Fish (firm white-fleshed)"
+   },
+   "aliases": [
+    "white fish",
+    "fish fillet",
+    "fish steaks",
+    "សាច់ត្រី",
+    "trei"
+   ],
+   "categoryId": "icat-freshwater-fish",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-snakehead-fish",
+   "slug": "snakehead-fish",
+   "name": {
+    "km": "ត្រីរ៉ស់",
+    "en": "Striped snakehead fish"
+   },
+   "aliases": [
+    "snakehead",
+    "mudfish",
+    "trei ros"
+   ],
+   "categoryId": "icat-freshwater-fish",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-catfish",
+   "slug": "catfish",
+   "name": {
+    "km": "ត្រីអណ្ដែង",
+    "en": "Catfish"
+   },
+   "aliases": [
+    "trei andeng"
+   ],
+   "categoryId": "icat-freshwater-fish",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-dried-salted-fish",
+   "slug": "dried-salted-fish",
+   "name": {
+    "km": "ត្រីងៀត",
+    "en": "Dried salted fish (trey ngiet)"
+   },
+   "aliases": [
+    "trey ngiet",
+    "salted dried fish",
+    "ត្រីប្រៃ",
+    "trei ngeat"
+   ],
+   "categoryId": "icat-dried-fish",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-trey-prama",
+   "slug": "trey-prama",
+   "name": {
+    "km": "ត្រីប្រម៉ា",
+    "en": "Trey prama (semi-fermented dried fish)"
+   },
+   "aliases": [
+    "prama",
+    "trei prama"
+   ],
+   "categoryId": "icat-dried-fish",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-smoked-fish",
+   "slug": "smoked-fish",
+   "name": {
+    "km": "ត្រីឆ្អើរ",
+    "en": "Dried smoked fish (trey chha-eur)"
+   },
+   "aliases": [
+    "smoked fish",
+    "dried smoked fish",
+    "trei chhaeur"
+   ],
+   "categoryId": "icat-dried-fish",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-dried-shrimp",
+   "slug": "dried-shrimp",
+   "name": {
+    "km": "បង្គាក្រៀម",
+    "en": "Dried shrimp"
+   },
+   "aliases": [
+    "bangkea kriem"
+   ],
+   "categoryId": "icat-seafood",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-shrimp",
+   "slug": "shrimp",
+   "name": {
+    "km": "បង្គា",
+    "en": "Shrimp / prawns"
+   },
+   "aliases": [
+    "prawn",
+    "bangkea"
+   ],
+   "categoryId": "icat-seafood",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-crab",
+   "slug": "crab",
+   "name": {
+    "km": "ក្ដាម",
+    "en": "Crab"
+   },
+   "aliases": [
+    "kdam"
+   ],
+   "categoryId": "icat-seafood",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-squid",
+   "slug": "squid",
+   "name": {
+    "km": "មឹក",
+    "en": "Squid"
+   },
+   "aliases": [
+    "ត្រីមឹក",
+    "meuk"
+   ],
+   "categoryId": "icat-seafood",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-cockle",
+   "slug": "cockle",
+   "name": {
+    "km": "ងាវ",
+    "en": "Cockles"
+   },
+   "aliases": [
+    "ngeav"
+   ],
+   "categoryId": "icat-seafood",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-pork",
+   "slug": "pork",
+   "name": {
+    "km": "សាច់ជ្រូក",
+    "en": "Pork"
+   },
+   "aliases": [
+    "boneless pork",
+    "pork shoulder",
+    "pork loin",
+    "sach chrouk"
+   ],
+   "categoryId": "icat-meat",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-pork-ribs",
+   "slug": "pork-ribs",
+   "name": {
+    "km": "ឆ្អឹងជំនីជ្រូក",
+    "en": "Pork ribs"
+   },
+   "aliases": [
+    "spare ribs",
+    "chhaoeng chumni chrouk"
+   ],
+   "categoryId": "icat-meat",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-minced-pork",
+   "slug": "minced-pork",
+   "name": {
+    "km": "សាច់ជ្រូកចិញ្ច្រាំ",
+    "en": "Minced pork"
+   },
+   "aliases": [
+    "ground pork",
+    "sach chrouk chenhchram"
+   ],
+   "categoryId": "icat-meat",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-pork-belly",
+   "slug": "pork-belly",
+   "name": {
+    "km": "សាច់ជ្រូកបីជាន់",
+    "en": "Pork belly"
+   },
+   "aliases": [
+    "sach chrouk bei choan"
+   ],
+   "categoryId": "icat-meat",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-beef",
+   "slug": "beef",
+   "name": {
+    "km": "សាច់គោ",
+    "en": "Beef"
+   },
+   "aliases": [
+    "sach ko"
+   ],
+   "categoryId": "icat-meat",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-chicken",
+   "slug": "chicken",
+   "name": {
+    "km": "សាច់មាន់",
+    "en": "Chicken"
+   },
+   "aliases": [
+    "chicken thigh",
+    "chicken breast",
+    "sach moan"
+   ],
+   "categoryId": "icat-poultry",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-duck",
+   "slug": "duck",
+   "name": {
+    "km": "សាច់ទា",
+    "en": "Duck"
+   },
+   "aliases": [
+    "sach tea"
+   ],
+   "categoryId": "icat-poultry",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-egg",
+   "slug": "egg",
+   "name": {
+    "km": "ពង",
+    "en": "Egg (hen or duck)"
+   },
+   "aliases": [
+    "eggs",
+    "pong"
+   ],
+   "categoryId": "icat-eggs",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-chicken-egg",
+   "slug": "chicken-egg",
+   "name": {
+    "km": "ពងមាន់",
+    "en": "Chicken egg"
+   },
+   "aliases": [
+    "hen egg",
+    "pong moan"
+   ],
+   "categoryId": "icat-eggs",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-duck-egg",
+   "slug": "duck-egg",
+   "name": {
+    "km": "ពងទា",
+    "en": "Duck egg"
+   },
+   "aliases": [
+    "pong tea"
+   ],
+   "categoryId": "icat-eggs",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-frog",
+   "slug": "frog",
+   "name": {
+    "km": "កង្កែប",
+    "en": "Frog"
+   },
+   "aliases": [
+    "kangkaep"
+   ],
+   "categoryId": "icat-meat",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-tarantula",
+   "slug": "tarantula",
+   "name": {
+    "km": "អាពីង",
+    "en": "Tarantula (a-ping)"
+   },
+   "aliases": [
+    "edible spider",
+    "a-ping"
+   ],
+   "categoryId": "icat-insects",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-cricket",
+   "slug": "cricket",
+   "name": {
+    "km": "ចង្រិត",
+    "en": "Cricket"
+   },
+   "aliases": [
+    "changret"
+   ],
+   "categoryId": "icat-insects",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-sandai-fish",
+   "slug": "sandai-fish",
+   "name": {
+    "km": "ត្រីសណ្ដាយ",
+    "en": "Sandai fish (Wallago catfish)"
+   },
+   "aliases": [
+    "sandai",
+    "wallago",
+    "trei sandai"
+   ],
+   "categoryId": "icat-freshwater-fish",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-trey-kes",
+   "slug": "trey-kes",
+   "name": {
+    "km": "ត្រីកែស",
+    "en": "Trey kes (glass/sheatfish catfish)"
+   },
+   "aliases": [
+    "kes fish",
+    "trei kes"
+   ],
+   "categoryId": "icat-freshwater-fish",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-giant-snakehead",
+   "slug": "giant-snakehead",
+   "name": {
+    "km": "ត្រីឆ្ដោរ",
+    "en": "Giant snakehead fish"
+   },
+   "aliases": [
+    "trey chhdor",
+    "ត្រីឆ្ដោ",
+    "trei chhdau"
+   ],
+   "categoryId": "icat-freshwater-fish",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-sieng",
+   "slug": "sieng",
+   "name": {
+    "km": "សៀង",
+    "en": "Sieng (fermented soybeans)"
+   },
+   "aliases": [
+    "fermented soybeans",
+    "salted soybeans",
+    "tauco",
+    "sieng"
+   ],
+   "categoryId": "icat-fermented",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-soup-powder",
+   "slug": "soup-powder",
+   "name": {
+    "km": "ម្សៅស៊ុប",
+    "en": "Soup powder (bouillon seasoning)"
+   },
+   "aliases": [
+    "bouillon powder",
+    "stock powder",
+    "chicken powder",
+    "msao sup"
+   ],
+   "categoryId": "icat-sauces",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-split-mung-bean",
+   "slug": "split-mung-bean",
+   "name": {
+    "km": "សណ្ដែកបាយ",
+    "en": "Split dehulled mung beans"
+   },
+   "aliases": [
+    "yellow mung beans",
+    "split mung dal",
+    "sandaek bai"
+   ],
+   "categoryId": "icat-legumes-soy",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-mature-coconut",
+   "slug": "mature-coconut",
+   "name": {
+    "km": "ដូងទុំ",
+    "en": "Mature coconut (for grating)"
+   },
+   "aliases": [
+    "ripe coconut",
+    "brown coconut",
+    "daung tum"
+   ],
+   "categoryId": "icat-coconut",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-pork-fat",
+   "slug": "pork-fat",
+   "name": {
+    "km": "ខ្លាញ់ជ្រូក (ដុំ)",
+    "en": "Pork back fat (in a piece)"
+   },
+   "aliases": [
+    "fatback",
+    "pork fat",
+    "khlanh chrouk"
+   ],
+   "categoryId": "icat-meat",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-sausage",
+   "slug": "sausage",
+   "name": {
+    "km": "សាច់ក្រក",
+    "en": "Khmer/Chinese-style pork sausage"
+   },
+   "aliases": [
+    "sausage",
+    "lap cheong",
+    "sach krok"
+   ],
+   "categoryId": "icat-meat",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-wood-apple",
+   "slug": "wood-apple",
+   "name": {
+    "km": "ក្រសាំង",
+    "en": "Wood apple"
+   },
+   "aliases": [
+    "krasang",
+    "elephant apple"
+   ],
+   "categoryId": "icat-fruits",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-star-gooseberry-leaf",
+   "slug": "star-gooseberry-leaf",
+   "name": {
+    "km": "ស្លឹកកន្ទួត",
+    "en": "Kantuot leaf (star gooseberry)"
+   },
+   "aliases": [
+    "kantuot leaf",
+    "sloek kantuot"
+   ],
+   "categoryId": "icat-leafy-greens",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-large-chilli",
+   "slug": "large-chilli",
+   "name": {
+    "km": "ម្ទេសប្លោក",
+    "en": "Large red chilli (mtes plok)"
+   },
+   "aliases": [
+    "long red chilli",
+    "spur chilli",
+    "mtes plok"
+   ],
+   "categoryId": "icat-spices",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-dried-large-chilli",
+   "slug": "dried-large-chilli",
+   "name": {
+    "km": "ម្ទេសប្លោកក្រៀម",
+    "en": "Dried large red chilli"
+   },
+   "aliases": [
+    "dried long chilli",
+    "mtes plok kriem"
+   ],
+   "categoryId": "icat-spices",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-birds-eye-chilli",
+   "slug": "birds-eye-chilli",
+   "name": {
+    "km": "ម្ទេសខ្មាំង",
+    "en": "Bird’s eye chilli"
+   },
+   "aliases": [
+    "small hot chilli",
+    "mtes khmang"
+   ],
+   "categoryId": "icat-spices",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-jasmine-water",
+   "slug": "jasmine-water",
+   "name": {
+    "km": "ទឹកអប់ផ្កាម្លិះ",
+    "en": "Jasmine-scented water"
+   },
+   "aliases": [
+    "jasmine flower water",
+    "ទឹកអប់ផ្កាម្ល៉េះ",
+    "tuk ab phka mlih"
+   ],
+   "categoryId": "icat-basics",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-cola",
+   "slug": "cola",
+   "name": {
+    "km": "កូកាកូឡា",
+    "en": "Cola soft drink"
+   },
+   "aliases": [
+    "Coca-Cola",
+    "cola",
+    "koka kola"
+   ],
+   "categoryId": "icat-sauces",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-salted-plum",
+   "slug": "salted-plum",
+   "name": {
+    "km": "គាមប៊ួយ",
+    "en": "Dried salted plum (kiam boey)"
+   },
+   "aliases": [
+    "kiam boey",
+    "preserved plum",
+    "li hing mui",
+    "keam buoy"
+   ],
+   "categoryId": "icat-fruits",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-lychee",
+   "slug": "lychee",
+   "name": {
+    "km": "គូលេន",
+    "en": "Lychee"
+   },
+   "aliases": [
+    "litchi",
+    "ផ្លែគូលេន",
+    "kulen"
+   ],
+   "categoryId": "icat-fruits",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-pork-trotter",
+   "slug": "pork-trotter",
+   "name": {
+    "km": "ជើងជ្រូក",
+    "en": "Pork trotter"
+   },
+   "aliases": [
+    "pig’s foot",
+    "pork hock",
+    "cheung chrouk"
+   ],
+   "categoryId": "icat-meat",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-tomato-paste",
+   "slug": "tomato-paste",
+   "name": {
+    "km": "ទឹកប៉េងប៉ោះខាប់",
+    "en": "Tomato paste"
+   },
+   "aliases": [
+    "concentrated tomato",
+    "tuk pengpos khap"
+   ],
+   "categoryId": "icat-sauces",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-chicken-offal",
+   "slug": "chicken-offal",
+   "name": {
+    "km": "កោះ ថ្លើមមាន់",
+    "en": "Chicken gizzard and liver"
+   },
+   "aliases": [
+    "giblets",
+    "kaoh thlaeum moan"
+   ],
+   "categoryId": "icat-poultry",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-fresh-herbs-mixed",
+   "slug": "fresh-herbs-mixed",
+   "name": {
+    "km": "ស្លឹកជីរ",
+    "en": "Fresh herbs (mixed, cook’s choice)"
+   },
+   "aliases": [
+    "herbs",
+    "sloek chi"
+   ],
+   "categoryId": "icat-herbs",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-soybean",
+   "slug": "soybean",
+   "name": {
+    "km": "សណ្ដែកសៀង",
+    "en": "Soybeans (dried)"
+   },
+   "aliases": [
+    "soya beans",
+    "sandaek sieng"
+   ],
+   "categoryId": "icat-legumes-soy",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-starter-yeast",
+   "slug": "starter-yeast",
+   "name": {
+    "km": "មេដំបែ",
+    "en": "Rice fermentation starter (dom bai)"
+   },
+   "aliases": [
+    "dom bai",
+    "yeast ball",
+    "starter",
+    "មេដំបែរ",
+    "me dombae"
+   ],
+   "categoryId": "icat-fermented",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-gypsum",
+   "slug": "gypsum",
+   "name": {
+    "km": "ម្សៅម្នាងសិលា",
+    "en": "Food-grade gypsum (calcium sulfate)"
+   },
+   "aliases": [
+    "calcium sulfate",
+    "tofu coagulant",
+    "msao mneang sila"
+   ],
+   "categoryId": "icat-basics",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-agar",
+   "slug": "agar",
+   "name": {
+    "km": "ម្សៅសារាយ",
+    "en": "Agar powder"
+   },
+   "aliases": [
+    "agar-agar",
+    "msao saray"
+   ],
+   "categoryId": "icat-flours-starches",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-chilli-oil",
+   "slug": "chilli-oil",
+   "name": {
+    "km": "ប្រេងម្ទេស",
+    "en": "Chilli oil"
+   },
+   "aliases": [
+    "chili oil",
+    "preng mtes"
+   ],
+   "categoryId": "icat-oils-fats",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-frying-flour",
+   "slug": "frying-flour",
+   "name": {
+    "km": "ម្សៅឆា",
+    "en": "Frying flour (seasoned batter flour)"
+   },
+   "aliases": [
+    "tempura flour",
+    "fry flour",
+    "msao chha"
+   ],
+   "categoryId": "icat-flours-starches",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-sweetened-condensed-milk",
+   "slug": "sweetened-condensed-milk",
+   "name": {
+    "km": "ទឹកដោះគោខាប់",
+    "en": "Sweetened condensed milk"
+   },
+   "aliases": [
+    "condensed milk",
+    "tuk dos ko khab"
+   ],
+   "categoryId": "icat-dairy",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-egg-yolk",
+   "slug": "egg-yolk",
+   "name": {
+    "km": "ស្នូលពងមាន់",
+    "en": "Egg yolk (hen)"
+   },
+   "aliases": [
+    "yolk",
+    "snoul pong moan"
+   ],
+   "categoryId": "icat-eggs",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-soda-water",
+   "slug": "soda-water",
+   "name": {
+    "km": "ទឹកសូដា",
+    "en": "Soda water (carbonated water)"
+   },
+   "aliases": [
+    "carbonated water",
+    "club soda",
+    "sparkling water",
+    "tuk soda"
+   ],
+   "categoryId": "icat-basics",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-brined-green-peppercorn",
+   "slug": "brined-green-peppercorn",
+   "name": {
+    "km": "ម្រេចខ្ចីត្រាំទឹកអំបិល",
+    "en": "Green peppercorns in brine"
+   },
+   "aliases": [
+    "pickled green peppercorns",
+    "brined peppercorns",
+    "mrech khchei tram tuk ambel"
+   ],
+   "categoryId": "icat-spices",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-food-preservative",
+   "slug": "food-preservative",
+   "name": {
+    "km": "ម្សៅការពារ",
+    "en": "Food preservative powder (generic)"
+   },
+   "aliases": [
+    "preservative",
+    "msao karpea"
+   ],
+   "categoryId": "icat-basics",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-water",
+   "slug": "water",
+   "name": {
+    "km": "ទឹក",
+    "en": "Water"
+   },
+   "aliases": [
+    "tuk"
+   ],
+   "categoryId": "icat-basics",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "ing-ice",
+   "slug": "ice",
+   "name": {
+    "km": "ទឹកកក",
+    "en": "Ice"
+   },
+   "aliases": [
+    "crushed ice",
+    "tuk kak"
+   ],
+   "categoryId": "icat-basics",
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ]
+  }
+ ]
+}

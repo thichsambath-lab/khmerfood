@@ -1,0 +1,346 @@
+{
+ "meta": {
+  "kind": "dataset-export",
+  "verified": false,
+  "production": true,
+  "profile": "educational",
+  "collection": "substitutions",
+  "datasetVersion": "0.4.10",
+  "generated": "2026-12-11",
+  "release": {
+   "version": "0.4.10",
+   "tag": "v0.4.0",
+   "status": "approved",
+   "approvedUse": "Non-commercial educational website (CADT student project). CC BY-NC recipes are included, so the site must remain non-commercial in fact (no ads, sales, sponsorship or paid access).",
+   "scope": "publishable-records-only",
+   "licensePolicy": "fail-closed",
+   "contentVerification": "unreviewed",
+   "humanReviewedTranslations": 0,
+   "kitchenTestedRecipes": 0
+  },
+  "note": "Educational / non-commercial profile, approved for the project website. Includes CC BY-NC recipes. Publishable records only. Content is source-cited but not human-reviewed or kitchen-tested. verified=false describes CONTENT verification (no human translation review or kitchen test yet), not release approval; use release.status for the profile gate. Per-record status: record-status.json."
+ },
+ "items": [
+  {
+   "id": "sub-fish-tofu",
+   "ingredientId": "ing-fish",
+   "substituteIngredientId": "ing-tofu",
+   "notes": {
+    "en": "Phnomenon: for a vegetarian amok use firm tofu instead of fish (and omit shrimp paste and fish sauce). Omit the shrimp paste and fish sauce for a vegetarian version (source)."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-phn-amok"
+   ]
+  },
+  {
+   "id": "sub-smoked-fish-chicken-nhoam-svay-fao",
+   "ingredientId": "ing-smoked-fish",
+   "substituteIngredientId": "ing-chicken",
+   "notes": {
+    "en": "FAO OCOP Food Book: if dried smoked fish is unavailable, use shredded chicken. Shred the chicken (source). Only when dried smoked fish is unavailable (source)."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-fao-ocop-food-book-2026"
+   ]
+  },
+  {
+   "id": "sub-dried-salted-fish-fish-mango-salad-soup-fao",
+   "ingredientId": "ing-dried-salted-fish",
+   "substituteIngredientId": "ing-fish",
+   "notes": {
+    "en": "FAO OCOP Food Book: beef or white fish can be used when dried fish is not available. Only when dried fish is not available (source)."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-fao-ocop-food-book-2026"
+   ]
+  },
+  {
+   "id": "sub-dried-salted-fish-beef-mango-salad-soup-fao",
+   "ingredientId": "ing-dried-salted-fish",
+   "substituteIngredientId": "ing-beef",
+   "notes": {
+    "en": "FAO OCOP Food Book: beef or white fish can be used when dried fish is not available. Only when dried fish is not available (source)."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-fao-ocop-food-book-2026"
+   ]
+  },
+  {
+   "id": "sub-fish-pork-belly-trey-kho-svay-fao",
+   "ingredientId": "ing-fish",
+   "substituteIngredientId": "ing-pork-belly",
+   "notes": {
+    "en": "FAO OCOP Food Book: pork belly can be used instead of fish."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-fao-ocop-food-book-2026"
+   ]
+  },
+  {
+   "id": "sub-oyster-sauce-soy-sauce-lok-lak-phnomenon",
+   "ingredientId": "ing-oyster-sauce",
+   "substituteIngredientId": "ing-soy-sauce",
+   "notes": {
+    "en": "Phnomenon: cooks vary between oyster, soy or fish sauce for the sauce. Some cooks thicken the soy and fish sauce mix with cornflour (source)."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-phn-loclac"
+   ]
+  },
+  {
+   "id": "sub-oyster-sauce-fish-sauce-lok-lak-phnomenon",
+   "ingredientId": "ing-oyster-sauce",
+   "substituteIngredientId": "ing-fish-sauce",
+   "notes": {
+    "en": "Phnomenon: cooks vary between oyster, soy or fish sauce for the sauce. Some cooks thicken the soy and fish sauce mix with cornflour (source)."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-phn-loclac"
+   ]
+  },
+  {
+   "id": "sub-tomato-ketchup-soy-sauce-lok-lak-phnomenon",
+   "ingredientId": "ing-tomato-ketchup",
+   "substituteIngredientId": "ing-soy-sauce",
+   "notes": {
+    "en": "Phnomenon: the author suspects ketchup + oyster sauce is often replaced by soy and fish sauce thickened with cornflour. Thicken with cornflour (source)."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-phn-loclac"
+   ]
+  },
+  {
+   "id": "sub-dried-salted-fish-trey-prama-omelette-pork-trey-ngiet-phnomenon",
+   "ingredientId": "ing-dried-salted-fish",
+   "substituteIngredientId": "ing-trey-prama",
+   "ratio": {
+    "from": 1,
+    "to": 1
+   },
+   "notes": {
+    "en": "Phnomenon: trey prama, a semi-fermented semi-dried fish, can replace trey ngiet."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-phn-omelette"
+   ]
+  },
+  {
+   "id": "sub-snakehead-fish-giant-snakehead-amok-trei-kmwiki",
+   "ingredientId": "ing-snakehead-fish",
+   "substituteIngredientId": "ing-giant-snakehead",
+   "ratio": {
+    "from": 1,
+    "to": 1
+   },
+   "notes": {
+    "km": "រូបមន្តប្រើត្រីរ៉ស់ ឬត្រីឆ្ដោរ ១គីឡូក្រាមដូចគ្នា។",
+    "en": "The recipe lists striped snakehead or giant snakehead for the same 1 kg."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-kmwp-9564"
+   ]
+  },
+  {
+   "id": "sub-kapi-prahok-amok-trei-kmwiki",
+   "ingredientId": "ing-kapi",
+   "substituteIngredientId": "ing-prahok",
+   "ratio": {
+    "from": 1,
+    "to": 1
+   },
+   "notes": {
+    "km": "រូបមន្តប្រើកាពិ ឬប្រហុកសាច់ ២ក្រាមដូចគ្នា។",
+    "en": "The recipe lists kapi or prahok for the same 2 g. Prahok is minced fine; kapi is pounded into the paste (source method)."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-kmwp-9564"
+   ]
+  },
+  {
+   "id": "sub-noni-leaf-star-gooseberry-leaf-amok-trei-kmwiki",
+   "ingredientId": "ing-noni-leaf",
+   "substituteIngredientId": "ing-star-gooseberry-leaf",
+   "ratio": {
+    "from": 1,
+    "to": 1
+   },
+   "notes": {
+    "km": "អាចប្រើស្លឹកកន្ទួតជំនួសស្លឹកញ សម្រាប់ទ្រាប់កន្ទោង។",
+    "en": "Kantuot (star gooseberry) leaves can line the cups instead of noni leaves."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-kmwp-9564"
+   ]
+  },
+  {
+   "id": "sub-kaffir-lime-kaffir-lime-leaf-samlor-machu-kroeung-trey-sandai-kmwiki",
+   "ingredientId": "ing-kaffir-lime",
+   "substituteIngredientId": "ing-kaffir-lime-leaf",
+   "ratio": {
+    "from": 1,
+    "to": 3
+   },
+   "notes": {
+    "km": "សម្បកក្រូចសើច ១ចំណិត ឬស្លឹកក្រូចសើច ៣។",
+    "en": "The recipe allows 1 slice of kaffir lime zest or 3 kaffir lime leaves. Ratio: 1 slice of zest = 3 leaves."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-kmwp-9567"
+   ]
+  },
+  {
+   "id": "sub-trey-kes-sandai-fish-trey-chien-chuon-kmwiki",
+   "ingredientId": "ing-trey-kes",
+   "substituteIngredientId": "ing-sandai-fish",
+   "ratio": {
+    "from": 1,
+    "to": 1
+   },
+   "notes": {
+    "km": "ត្រីកែស ឬត្រីសណ្ដាយ កន្លះគីឡូក្រាមដូចគ្នា។",
+    "en": "The recipe lists kes or sandai fish for the same half kilo."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-kmwp-9569"
+   ]
+  },
+  {
+   "id": "sub-spring-onion-chives-trey-chien-chuon-kmwiki",
+   "ingredientId": "ing-spring-onion",
+   "substituteIngredientId": "ing-chives",
+   "notes": {
+    "km": "ស្លឹកខ្ទឹម ឬស្លឹកគូឆាយ។",
+    "en": "Spring onion or garlic chives can finish the dish."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-kmwp-9569"
+   ]
+  },
+  {
+   "id": "sub-cooking-oil-lard-num-neang-leut-kmwiki",
+   "ingredientId": "ing-cooking-oil",
+   "substituteIngredientId": "ing-lard",
+   "ratio": {
+    "from": 1,
+    "to": 1
+   },
+   "notes": {
+    "km": "ខ្លាញ់រាវ ឬប្រេងធញ្ញជាតិ ១គីឡូក្រាមដូចគ្នា។",
+    "en": "The recipe lists liquid lard or vegetable oil for the same 1 kg of frying fat."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-kmwp-9380"
+   ]
+  },
+  {
+   "id": "sub-cooking-oil-lard-cheung-chrouk-chu-aem-kmwiki",
+   "ingredientId": "ing-cooking-oil",
+   "substituteIngredientId": "ing-lard",
+   "notes": {
+    "km": "ខ្លាញ់ ឬប្រេងឆា។",
+    "en": "The recipe lists lard or cooking oil."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-kmwp-21111"
+   ]
+  },
+  {
+   "id": "sub-sugar-palm-sugar-sngor-chrouk-sach-moan-kmwiki",
+   "ingredientId": "ing-sugar",
+   "substituteIngredientId": "ing-palm-sugar",
+   "ratio": {
+    "from": 1,
+    "to": 1
+   },
+   "notes": {
+    "km": "ស្ករស ឬស្ករត្នោត ១ស្លាបព្រាកាផែដូចគ្នា។",
+    "en": "The recipe lists white sugar or palm sugar for the same 1 teaspoon."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-kmwp-9383"
+   ]
+  },
+  {
+   "id": "sub-fish-sauce-prahok-sngor-chrouk-sach-moan-kmwiki",
+   "ingredientId": "ing-fish-sauce",
+   "substituteIngredientId": "ing-prahok",
+   "notes": {
+    "en": "Roasted prahok can replace the fish sauce in the dipping sauce. Roast the prahok first (source). Applies to the dipping sauce only (source)."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-kmwp-9383"
+   ]
+  },
+  {
+   "id": "sub-green-peppercorn-brined-green-peppercorn-kampot-pepper-crab-phnomenon",
+   "ingredientId": "ing-green-peppercorn",
+   "substituteIngredientId": "ing-brined-green-peppercorn",
+   "ratio": {
+    "from": 1,
+    "to": 1
+   },
+   "notes": {
+    "en": "Brined green peppercorns can replace fresh ones. Wash off the excess salt (source)."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-phn-peppercrab"
+   ]
+  },
+  {
+   "id": "sub-beef-pork-lok-lak-phnomenon",
+   "ingredientId": "ing-beef",
+   "substituteIngredientId": "ing-pork",
+   "notes": {
+    "en": "Pork can replace beef, according to the source."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-phn-loclac"
+   ]
+  },
+  {
+   "id": "sub-beef-chicken-lok-lak-phnomenon",
+   "ingredientId": "ing-beef",
+   "substituteIngredientId": "ing-chicken",
+   "notes": {
+    "en": "Chicken can replace beef, according to the source."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-phn-loclac"
+   ]
+  },
+  {
+   "id": "sub-pork-ribs-tofu-samlor-korko-phnomenon",
+   "ingredientId": "ing-pork-ribs",
+   "substituteIngredientId": "ing-tofu",
+   "notes": {
+    "en": "For a vegetarian samlor korko (samlor korko sap) the source suggests firm tofu or textured vegetable protein instead of the meat. The source suggests a vegetarian fish-sauce substitute but does not say what to use instead of prahok, so the result is not fully vegetarian as written."
+   },
+   "provenance": "sourced",
+   "sourceIds": [
+    "src-phn-korko"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "meta": {
+  "kind": "dataset-export",
+  "verified": false,
+  "production": true,
+  "profile": "educational",
+  "collection": "festivals",
+  "datasetVersion": "0.4.10",
+  "generated": "2026-12-11",
+  "release": {
+   "version": "0.4.10",
+   "tag": "v0.4.0",
+   "status": "approved",
+   "approvedUse": "Non-commercial educational website (CADT student project). CC BY-NC recipes are included, so the site must remain non-commercial in fact (no ads, sales, sponsorship or paid access).",
+   "scope": "publishable-records-only",
+   "licensePolicy": "fail-closed",
+   "contentVerification": "unreviewed",
+   "humanReviewedTranslations": 0,
+   "kitchenTestedRecipes": 0
+  },
+  "note": "Educational / non-commercial profile, approved for the project website. Includes CC BY-NC recipes. Publishable records only. Content is source-cited but not human-reviewed or kitchen-tested. verified=false describes CONTENT verification (no human translation review or kitchen test yet), not release approval; use release.status for the profile gate. Per-record status: record-status.json."
+ },
+ "items": [
+  {
+   "id": "fest-khmer-new-year",
+   "slug": "khmer-new-year",
+   "name": {
+    "km": "បុណ្យចូលឆ្នាំខ្មែរ",
+    "en": "Khmer New Year (Choul Chnam Thmey)"
+   },
+   "description": {
+    "km": "បុណ្យចូលឆ្នាំប្រពៃណីរបស់ខ្មែរ ជាពេលដែលគ្រួសាររៀបចំម្ហូបពិសេស។ ក្រឡានដែលជាបាយដំណើបលាយសណ្ដែក និងដូងដុតក្នុងបំពង់ឫស្សី ត្រូវបានកត់ត្រាថាជាអាហារបុណ្យចូលឆ្នាំ ហើយនំអន្សមក៏ជាអាហារនិយមក្នុងរដូវនេះដែរ។",
+    "en": "The traditional Cambodian new year, a time when families prepare special dishes. Kralan, sticky rice roasted with beans and coconut in bamboo, is documented as a New Year food, and num ansom is also described as typical of the season."
+   },
+   "relatedDishIds": [
+    "dish-kralan",
+    "dish-num-ansom",
+    "dish-num-kom"
+   ],
+   "sourceIds": [
+    "src-wp-cambodian-new-year",
+    "src-wp-num-ansom",
+    "src-wp-sticky-rice-in-bamboo",
+    "src-wp-num-kom"
+   ]
+  },
+  {
+   "id": "fest-pchum-ben",
+   "slug": "pchum-ben",
+   "name": {
+    "km": "បុណ្យភ្ជុំបិណ្ឌ",
+    "en": "Pchum Ben (Ancestors’ Day)"
+   },
+   "description": {
+    "km": "បុណ្យព្រះពុទ្ធសាសនាសម្រាប់ឧទ្ទិសដល់ញាតិដែលបានចែកឋានទៅ។ គេប្រគេនអាហារដល់ព្រះសង្ឃ ហើយនៅវត្តជាច្រើនមានការបោះបាយបិណ្ឌ។ នំអន្សម និងនំគម ត្រូវបានកត់ត្រាថាជាអាហារប្រគេនក្នុងបុណ្យភ្ជុំបិណ្ឌ។",
+    "en": "A Buddhist festival for honouring deceased relatives. Food is offered to monks, and in many temples rice balls are offered on behalf of the dead. Sticky rice cakes such as num ansom and num kom are documented as Pchum Ben offerings."
+   },
+   "relatedDishIds": [
+    "dish-num-ansom",
+    "dish-num-kom"
+   ],
+   "sourceIds": [
+    "src-wp-pchum-ben",
+    "src-wp-num-ansom",
+    "src-wp-num-kom"
+   ]
+  },
+  {
+   "id": "fest-bon-om-touk",
+   "slug": "bon-om-touk",
+   "name": {
+    "km": "បុណ្យអុំទូក បណ្ដែតប្រទីប សំពះព្រះខែ និងអកអំបុក",
+    "en": "Water Festival (Bon Om Touk) and Ak Ambok"
+   },
+   "description": {
+    "km": "បុណ្យរយៈពេលបីថ្ងៃនៅរដូវច្រូតកាត់។ ឈ្មោះផ្លូវការរួមមានពិធីអកអំបុក ដែលគេបរិភោគអំបុកជាមួយទឹកដូង និងចេក នៅពេលសំពះព្រះខែ។",
+    "en": "A three-day festival at the rice harvest. Its official title includes Ak Ambok, the eating of pounded flattened rice at the moon salutation; ambok is eaten with coconut juice and bananas."
+   },
+   "relatedDishIds": [
+    "dish-ambok"
+   ],
+   "sourceIds": [
+    "src-wp-bon-om-touk"
+   ]
+  },
+  {
+   "id": "fest-khmer-wedding",
+   "slug": "khmer-wedding",
+   "name": {
+    "km": "ពិធីរៀបការខ្មែរ",
+    "en": "Traditional Khmer wedding"
+   },
+   "description": {
+    "km": "នំអន្សម និងនំគម ត្រូវបានរៀបរាប់ថាមិនអាចខ្វះបានក្នុងពិធីរៀបការខ្មែរ ដោយជានិមិត្តរូបនៃការគោរពមាតាបិតា។ សម្លការីក៏សំខាន់សម្រាប់ពិធីបុណ្យផ្សេងៗដែរ។",
+    "en": "Num ansom and num kom are described as indispensable at traditional Khmer weddings, where the pair symbolises respect for father and mother (mea ba). Curries are documented as important for ceremonial occasions."
+   },
+   "relatedDishIds": [
+    "dish-num-ansom",
+    "dish-num-kom",
+    "dish-samlor-kari"
+   ],
+   "sourceIds": [
+    "src-wp-num-ansom",
+    "src-wp-num-kom",
+    "src-wp-cambodian-cuisine"
+   ]
+  }
+ ]
+}

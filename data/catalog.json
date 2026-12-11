@@ -1,0 +1,2665 @@
+{
+ "meta": {
+  "kind": "dataset-export",
+  "verified": false,
+  "production": true,
+  "profile": "educational",
+  "collection": "catalog",
+  "datasetVersion": "0.4.10",
+  "generated": "2026-12-11",
+  "release": {
+   "version": "0.4.10",
+   "tag": "v0.4.0",
+   "status": "approved",
+   "approvedUse": "Non-commercial educational website (CADT student project). CC BY-NC recipes are included, so the site must remain non-commercial in fact (no ads, sales, sponsorship or paid access).",
+   "scope": "publishable-records-only",
+   "licensePolicy": "fail-closed",
+   "contentVerification": "unreviewed",
+   "humanReviewedTranslations": 0,
+   "kitchenTestedRecipes": 0
+  },
+  "note": "Educational / non-commercial profile, approved for the project website. Includes CC BY-NC recipes. Publishable records only. Content is source-cited but not human-reviewed or kitchen-tested. verified=false describes CONTENT verification (no human translation review or kitchen test yet), not release approval; use release.status for the profile gate. Per-record status: record-status.json."
+ },
+ "items": [
+  {
+   "id": "dish-samlor-korko",
+   "slug": "samlor-korko",
+   "kind": "dish",
+   "name": {
+    "km": "សម្លកកូរ",
+    "en": "Samlor korko (Cambodian stirring soup)"
+   },
+   "names": [
+    "Samlor korko (Cambodian stirring soup)",
+    "សម្លកកូរ",
+    "Samlor korko",
+    "samlor korko"
+   ],
+   "aliases": [
+    "samlar kako",
+    "samlor kako",
+    "Cambodian ratatouille",
+    "សម្លរកកូរ"
+   ],
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-kroeung"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-samlor-machu",
+   "slug": "samlor-machu",
+   "kind": "dish",
+   "name": {
+    "km": "សម្លម្ជូរ",
+    "en": "Samlor machu (Khmer sour soups)"
+   },
+   "names": [
+    "Samlor machu (Khmer sour soups)",
+    "សម្លម្ជូរ",
+    "Samlor machu",
+    "samlor machu"
+   ],
+   "aliases": [
+    "sour soup",
+    "samla machu",
+    "សម្លរម្ជូរ"
+   ],
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-machu"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-samlor-machu-yuon",
+   "slug": "samlor-machu-yuon",
+   "kind": "dish",
+   "name": {
+    "km": "សម្លម្ជូរយួន",
+    "en": "Samlor machu yuon (tamarind sour soup with fish and pineapple)"
+   },
+   "names": [
+    "Samlor machu yuon (tamarind sour soup with fish and pineapple)",
+    "សម្លម្ជូរយួន",
+    "Samlor machu yuon",
+    "samlor machu yuon"
+   ],
+   "aliases": [
+    "samla machou yuon",
+    "samla machu trei",
+    "សម្លរម្ជូរយួន",
+    "សម្លម្ជូរត្រី"
+   ],
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-machu",
+    "cat-fish-seafood"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-samlor-machu-kroeung",
+   "slug": "samlor-machu-kroeung",
+   "kind": "dish",
+   "name": {
+    "km": "សម្លម្ជូរគ្រឿង",
+    "en": "Samlor machu kroeung (sour soup with yellow kroeung)"
+   },
+   "names": [
+    "Samlor machu kroeung (sour soup with yellow kroeung)",
+    "សម្លម្ជូរគ្រឿង",
+    "Samlor machu kroeung",
+    "samlor machu kroeung"
+   ],
+   "aliases": [
+    "sour kroeung soup",
+    "សម្លរម្ជូរគ្រឿង"
+   ],
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-machu",
+    "cat-samlor-kroeung"
+   ],
+   "provinceIds": [
+    "prov-battambang"
+   ],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-samlor-machu-ktis",
+   "slug": "samlor-machu-ktis",
+   "kind": "dish",
+   "name": {
+    "km": "សម្លម្ជូរខ្ទិះ",
+    "en": "Samlor machu ktis (sour coconut-milk soup)"
+   },
+   "names": [
+    "Samlor machu ktis (sour coconut-milk soup)",
+    "សម្លម្ជូរខ្ទិះ",
+    "Samlor machu ktis",
+    "samlor machu ktis"
+   ],
+   "aliases": [
+    "sour coconut milk soup"
+   ],
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-machu",
+    "cat-samlor-ktis"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-samlor-prahal",
+   "slug": "samlor-prahal",
+   "kind": "dish",
+   "name": {
+    "km": "សម្លប្រហើរ",
+    "en": "Samlor prahal (fragrant village soup)"
+   },
+   "names": [
+    "Samlor prahal (fragrant village soup)",
+    "សម្លប្រហើរ",
+    "Samlor prahal",
+    "samlor proher"
+   ],
+   "aliases": [
+    "samlor proher",
+    "samlor prahar",
+    "សម្លរប្រហើរ"
+   ],
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-kroeung"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-samlor-kari",
+   "slug": "samlor-kari",
+   "kind": "dish",
+   "name": {
+    "km": "សម្លការី",
+    "en": "Samlor kari (Khmer curries)"
+   },
+   "names": [
+    "Samlor kari (Khmer curries)",
+    "សម្លការី",
+    "Samlor kari",
+    "samlor kari"
+   ],
+   "aliases": [
+    "Khmer curry",
+    "Cambodian red curry",
+    "សម្លរការី",
+    "ការី"
+   ],
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-kari"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-kari-sach-moan",
+   "slug": "kari-sach-moan",
+   "kind": "dish",
+   "name": {
+    "km": "ការីសាច់មាន់",
+    "en": "Kari sach moan (Khmer chicken curry)"
+   },
+   "names": [
+    "Kari sach moan (Khmer chicken curry)",
+    "ការីសាច់មាន់",
+    "Kari sach moan",
+    "kari sach moan"
+   ],
+   "aliases": [
+    "sach moan carii",
+    "Cambodian chicken curry",
+    "សម្លរការីសាច់មាន់",
+    "សម្លការីសាច់មាន់"
+   ],
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-kari",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-saraman",
+   "slug": "saraman",
+   "kind": "dish",
+   "name": {
+    "km": "ការីសារ៉ាម៉ាន់",
+    "en": "Saraman curry"
+   },
+   "names": [
+    "Saraman curry",
+    "ការីសារ៉ាម៉ាន់",
+    "kari saraman"
+   ],
+   "aliases": [
+    "samlor saraman",
+    "សារ៉ាម៉ាន់"
+   ],
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-kari",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-samlor-ktis",
+   "slug": "samlor-ktis",
+   "kind": "dish",
+   "name": {
+    "km": "សម្លខ្ទិះ",
+    "en": "Samlor ktis (coconut-milk soup)"
+   },
+   "names": [
+    "Samlor ktis (coconut-milk soup)",
+    "សម្លខ្ទិះ",
+    "Samlor ktis",
+    "samlor ktis"
+   ],
+   "aliases": [
+    "សម្លរខ្ទិះ"
+   ],
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-ktis"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-chanang",
+   "slug": "chanang",
+   "kind": "dish",
+   "name": {
+    "km": "ចាណាង",
+    "en": "Chanang (Kreung highland soup)"
+   },
+   "names": [
+    "Chanang (Kreung highland soup)",
+    "ចាណាង",
+    "Chanang",
+    "chanang"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [
+    "prov-ratanakiri"
+   ],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-sngor-chrouk",
+   "slug": "sngor-chrouk",
+   "kind": "dish",
+   "name": {
+    "km": "ស្ងោរជ្រក់",
+    "en": "Sngor chrouk (clear soup soured with lime)"
+   },
+   "names": [
+    "Sngor chrouk (clear soup soured with lime)",
+    "ស្ងោរជ្រក់",
+    "Sngor chrouk",
+    "sngor chrouk"
+   ],
+   "aliases": [
+    "ស្ងោជ្រក់"
+   ],
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-samlor-sngor"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-yao-hon",
+   "slug": "yao-hon",
+   "kind": "dish",
+   "name": {
+    "km": "យ៉ាហន",
+    "en": "Yao hon (Cambodian coconut hot pot)"
+   },
+   "names": [
+    "Yao hon (Cambodian coconut hot pot)",
+    "យ៉ាហន",
+    "Yao hon",
+    "yao hon"
+   ],
+   "aliases": [
+    "chhnang pleurng",
+    "Cambodian hot pot",
+    "ឆ្នាំងភ្លើង"
+   ],
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-bobor",
+   "slug": "bobor",
+   "kind": "dish",
+   "name": {
+    "km": "បបរ",
+    "en": "Bobor (Cambodian rice porridge)"
+   },
+   "names": [
+    "Bobor (Cambodian rice porridge)",
+    "បបរ",
+    "Bobor",
+    "babor"
+   ],
+   "aliases": [
+    "congee",
+    "borbor",
+    "rice porridge"
+   ],
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-rice-porridge"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-bai-sach-chrouk",
+   "slug": "bai-sach-chrouk",
+   "kind": "dish",
+   "name": {
+    "km": "បាយសាច់ជ្រូក",
+    "en": "Bai sach chrouk (pork and rice)"
+   },
+   "names": [
+    "Bai sach chrouk (pork and rice)",
+    "បាយសាច់ជ្រូក",
+    "Bai sach chrouk",
+    "bay sach chrouk"
+   ],
+   "aliases": [
+    "broken rice with grilled pork"
+   ],
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-breakfast-rice",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-bai-pong-moan",
+   "slug": "bai-pong-moan",
+   "kind": "dish",
+   "name": {
+    "km": "បាយពងមាន់",
+    "en": "Bai pong moan (rice with fried egg)"
+   },
+   "names": [
+    "Bai pong moan (rice with fried egg)",
+    "បាយពងមាន់",
+    "Bai pong moan",
+    "bay pong moan"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-egg-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-bai-cha",
+   "slug": "bai-cha",
+   "kind": "dish",
+   "name": {
+    "km": "បាយឆា",
+    "en": "Bai cha (Cambodian fried rice)"
+   },
+   "names": [
+    "Bai cha (Cambodian fried rice)",
+    "បាយឆា",
+    "Bai cha",
+    "bai cha"
+   ],
+   "aliases": [
+    "fried rice"
+   ],
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-fried-rice"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-kuyteav",
+   "slug": "kuyteav",
+   "kind": "dish",
+   "name": {
+    "km": "គុយទាវ",
+    "en": "Kuyteav (Cambodian rice noodle soup)"
+   },
+   "names": [
+    "Kuyteav (Cambodian rice noodle soup)",
+    "គុយទាវ",
+    "Kuyteav",
+    "kuy teav"
+   ],
+   "aliases": [
+    "kathiew",
+    "katieu",
+    "Phnom Penh noodle soup"
+   ],
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-noodle-soups"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-mee-kiev",
+   "slug": "mee-kiev",
+   "kind": "dish",
+   "name": {
+    "km": "មីគាវ",
+    "en": "Mee kiev (wonton noodle soup)"
+   },
+   "names": [
+    "Mee kiev (wonton noodle soup)",
+    "មីគាវ",
+    "Mee kiev",
+    "mee kiev"
+   ],
+   "aliases": [
+    "wonton noodles"
+   ],
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-noodle-soups"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-lort-cha",
+   "slug": "lort-cha",
+   "kind": "dish",
+   "name": {
+    "km": "លតឆា",
+    "en": "Lort cha (stir-fried silver needle noodles)"
+   },
+   "names": [
+    "Lort cha (stir-fried silver needle noodles)",
+    "លតឆា",
+    "Lort cha",
+    "lort cha"
+   ],
+   "aliases": [
+    "Khmer lo mein"
+   ],
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-street-food-snacks",
+    "cat-stir-fried-noodles"
+   ],
+   "provinceIds": [
+    "prov-phnom-penh"
+   ],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-mi-cha",
+   "slug": "mi-cha",
+   "kind": "dish",
+   "name": {
+    "km": "មីឆា",
+    "en": "Mi cha (Cambodian fried noodles)"
+   },
+   "names": [
+    "Mi cha (Cambodian fried noodles)",
+    "មីឆា",
+    "Mi cha",
+    "mii chaa"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-stir-fried-noodles"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-banhchok",
+   "slug": "num-banhchok",
+   "kind": "dish",
+   "name": {
+    "km": "នំបញ្ចុក",
+    "en": "Num banhchok (Khmer rice noodles with curry or fish gravy)"
+   },
+   "names": [
+    "Num banhchok (Khmer rice noodles with curry or fish gravy)",
+    "នំបញ្ចុក",
+    "Num banhchok",
+    "num banhchok"
+   ],
+   "aliases": [
+    "nom banh chok",
+    "Khmer noodles"
+   ],
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-rice-noodle-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-banhchok-samlor-proher",
+   "slug": "num-banhchok-samlor-proher",
+   "kind": "dish",
+   "name": {
+    "km": "នំបញ្ចុកសម្លប្រហើរ",
+    "en": "Num banhchok samlor proher (green fish gravy)"
+   },
+   "names": [
+    "Num banhchok samlor proher (green fish gravy)",
+    "នំបញ្ចុកសម្លប្រហើរ",
+    "Num banhchok samlor proher",
+    "num banhchok samlor proher"
+   ],
+   "aliases": [
+    "សម្លរប្រហើរនំបញ្ចុក"
+   ],
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-rice-noodle-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-banhchok-siem-reap",
+   "slug": "num-banhchok-siem-reap",
+   "kind": "dish",
+   "name": {
+    "km": "នំបញ្ចុកសៀមរាប",
+    "en": "Num banhchok Siem Reap"
+   },
+   "names": [
+    "Num banhchok Siem Reap",
+    "នំបញ្ចុកសៀមរាប",
+    "num banhchok Siem Reap"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-rice-noodle-dishes"
+   ],
+   "provinceIds": [
+    "prov-siem-reap"
+   ],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-banhchok-samlor-khmer",
+   "slug": "num-banhchok-samlor-khmer",
+   "kind": "dish",
+   "name": {
+    "km": "នំបញ្ចុកសម្លខ្មែរ",
+    "en": "Num banhchok samlor Khmer"
+   },
+   "names": [
+    "Num banhchok samlor Khmer",
+    "នំបញ្ចុកសម្លខ្មែរ",
+    "num banhchok samlor Khmer"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-rice-noodle-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-banhchok-samlor-kari",
+   "slug": "num-banhchok-samlor-kari",
+   "kind": "dish",
+   "name": {
+    "km": "នំបញ្ចុកសម្លការី",
+    "en": "Num banhchok samlor kari (rice noodles with red curry)"
+   },
+   "names": [
+    "Num banhchok samlor kari (rice noodles with red curry)",
+    "នំបញ្ចុកសម្លការី",
+    "Num banhchok samlor kari",
+    "num banhchok samlor kari"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-rice-noodle-dishes",
+    "cat-samlor-kari"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-banhchok-samlor-namya",
+   "slug": "num-banhchok-samlor-namya",
+   "kind": "dish",
+   "name": {
+    "km": "នំបញ្ចុកសម្លណាំយ៉ា",
+    "en": "Num banhchok samlor namya (red fish curry)"
+   },
+   "names": [
+    "Num banhchok samlor namya (red fish curry)",
+    "នំបញ្ចុកសម្លណាំយ៉ា",
+    "Num banhchok samlor namya",
+    "num banhchok samlor namya"
+   ],
+   "aliases": [
+    "num banhchok ktis trei"
+   ],
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-rice-noodle-dishes",
+    "cat-samlor-kari"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-banhchok-kampot",
+   "slug": "num-banhchok-kampot",
+   "kind": "dish",
+   "name": {
+    "km": "នំបញ្ចុកកំពត",
+    "en": "Num banhchok Kampot (cold Kampot noodles)"
+   },
+   "names": [
+    "Num banhchok Kampot (cold Kampot noodles)",
+    "នំបញ្ចុកកំពត",
+    "Num banhchok Kampot",
+    "num banhchok Kampot"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-salads",
+    "cat-rice-noodle-dishes"
+   ],
+   "provinceIds": [
+    "prov-kampot"
+   ],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-muk-mee",
+   "slug": "muk-mee",
+   "kind": "dish",
+   "name": {
+    "km": "ម៉ុកមី",
+    "en": "Muk mee (crispy rice vermicelli salad)"
+   },
+   "names": [
+    "Muk mee (crispy rice vermicelli salad)",
+    "ម៉ុកមី",
+    "Muk mee",
+    "muk mee"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-rice-noodles",
+    "cat-salads"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-amok-trei",
+   "slug": "amok-trei",
+   "kind": "dish",
+   "name": {
+    "km": "អាម៉ុកត្រី",
+    "en": "Amok trei (steamed fish amok)"
+   },
+   "names": [
+    "Amok trei (steamed fish amok)",
+    "អាម៉ុកត្រី",
+    "Amok trei",
+    "amok trei"
+   ],
+   "aliases": [
+    "fish amok",
+    "amok trey"
+   ],
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-steamed",
+    "cat-fish-seafood"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-nataing",
+   "slug": "nataing",
+   "kind": "dish",
+   "name": {
+    "km": "ណាតាំង",
+    "en": "Nataing (pork and coconut dip with rice crackers)"
+   },
+   "names": [
+    "Nataing (pork and coconut dip with rice crackers)",
+    "ណាតាំង",
+    "Nataing",
+    "nataing"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-dips-sauces",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-cha-kroeung",
+   "slug": "cha-kroeung",
+   "kind": "dish",
+   "name": {
+    "km": "ឆាគ្រឿង",
+    "en": "Cha kroeung (stir-fry with yellow kroeung)"
+   },
+   "names": [
+    "Cha kroeung (stir-fry with yellow kroeung)",
+    "ឆាគ្រឿង",
+    "Cha kroeung",
+    "cha kroeung"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-stir-fried",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-chha-khnhei",
+   "slug": "chha-khnhei",
+   "kind": "dish",
+   "name": {
+    "km": "ឆាខ្ញី",
+    "en": "Chha khnhei (ginger stir-fry)"
+   },
+   "names": [
+    "Chha khnhei (ginger stir-fry)",
+    "ឆាខ្ញី",
+    "Chha khnhei",
+    "chha kh’nhei"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-stir-fried"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-chha-trob",
+   "slug": "chha-trob",
+   "kind": "dish",
+   "name": {
+    "km": "ឆាត្រប់",
+    "en": "Chha trob (charred eggplant with pork)"
+   },
+   "names": [
+    "Chha trob (charred eggplant with pork)",
+    "ឆាត្រប់",
+    "Chha trob",
+    "chha trob"
+   ],
+   "aliases": [
+    "dot trob",
+    "ដុតត្រប់"
+   ],
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-vegetable-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-lok-lak",
+   "slug": "lok-lak",
+   "kind": "dish",
+   "name": {
+    "km": "ឡុកឡាក់",
+    "en": "Lok lak (stir-fried beef with lime-pepper dip)"
+   },
+   "names": [
+    "Lok lak (stir-fried beef with lime-pepper dip)",
+    "ឡុកឡាក់",
+    "Lok lak",
+    "lok lak"
+   ],
+   "aliases": [
+    "beef lok lak",
+    "loc lac",
+    "shaking beef",
+    "ឡុកឡាក់សាច់គោ"
+   ],
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-stir-fried",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-kampot-pepper-crab",
+   "slug": "kampot-pepper-crab",
+   "kind": "dish",
+   "name": {
+    "km": "ក្ដាមឆាម្រេចកំពត",
+    "en": "Kampot pepper crab"
+   },
+   "names": [
+    "Kampot pepper crab",
+    "ក្ដាមឆាម្រេចកំពត",
+    "kdam chha mrech Kampot"
+   ],
+   "aliases": [
+    "Kep crab with green pepper",
+    "ឆាក្តាមម្រេច",
+    "ក្ដាមឆាម្រេចខ្ចី"
+   ],
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-stir-fried",
+    "cat-fish-seafood"
+   ],
+   "provinceIds": [
+    "prov-kampot",
+    "prov-kep"
+   ],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-trey-kho",
+   "slug": "trey-kho",
+   "kind": "dish",
+   "name": {
+    "km": "ត្រីខ",
+    "en": "Trey kho (caramelised braised fish)"
+   },
+   "names": [
+    "Trey kho (caramelised braised fish)",
+    "ត្រីខ",
+    "Trey kho",
+    "trei kho"
+   ],
+   "aliases": [
+    "caramelised fish",
+    "braised fish"
+   ],
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-braised",
+    "cat-fish-seafood"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-kho-sach-chrouk",
+   "slug": "kho-sach-chrouk",
+   "kind": "dish",
+   "name": {
+    "km": "ខសាច់ជ្រូក",
+    "en": "Kho sach chrouk (caramelised braised pork)"
+   },
+   "names": [
+    "Kho sach chrouk (caramelised braised pork)",
+    "ខសាច់ជ្រូក",
+    "Kho sach chrouk",
+    "kho sach chrouk"
+   ],
+   "aliases": [
+    "braised pork and eggs",
+    "ខជើងជ្រូកពងទា"
+   ],
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-braised",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-pong-moan-chien-sach-chrouk-trei-ngeat",
+   "slug": "pong-moan-chien-sach-chrouk-trei-ngeat",
+   "kind": "dish",
+   "name": {
+    "km": "ពងមាន់ចៀនសាច់ជ្រូកត្រីងៀត",
+    "en": "Pork and dried fish omelette"
+   },
+   "names": [
+    "Pork and dried fish omelette",
+    "ពងមាន់ចៀនសាច់ជ្រូកត្រីងៀត",
+    "sach chrouk trei ngeat pong moan chien"
+   ],
+   "aliases": [
+    "sach chrouk trey ngiet porng tea"
+   ],
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-egg-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-prahok",
+   "slug": "prahok",
+   "kind": "dish",
+   "name": {
+    "km": "ប្រហុក",
+    "en": "Prahok (fermented fish paste)"
+   },
+   "names": [
+    "Prahok (fermented fish paste)",
+    "ប្រហុក",
+    "Prahok",
+    "prahok"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-preserved-fermented",
+    "cat-condiments",
+    "cat-fermented-fish"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-prahok-ktis",
+   "slug": "prahok-ktis",
+   "kind": "dish",
+   "name": {
+    "km": "ប្រហុកខ្ទិះ",
+    "en": "Prahok ktis (prahok and coconut pork dip)"
+   },
+   "names": [
+    "Prahok ktis (prahok and coconut pork dip)",
+    "ប្រហុកខ្ទិះ",
+    "Prahok ktis",
+    "prahok ktis"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-dips-sauces"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-prahok-ang",
+   "slug": "prahok-ang",
+   "kind": "dish",
+   "name": {
+    "km": "ប្រហុកអាំង",
+    "en": "Prahok ang (grilled prahok in banana leaf)"
+   },
+   "names": [
+    "Prahok ang (grilled prahok in banana leaf)",
+    "ប្រហុកអាំង",
+    "Prahok ang",
+    "prahok ang"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-dips-sauces",
+    "cat-grilled"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-prahok-chien",
+   "slug": "prahok-chien",
+   "kind": "dish",
+   "name": {
+    "km": "ប្រហុកចៀន",
+    "en": "Prahok chien (fried prahok)"
+   },
+   "names": [
+    "Prahok chien (fried prahok)",
+    "ប្រហុកចៀន",
+    "Prahok chien",
+    "prahok chian"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-dips-sauces",
+    "cat-deep-fried"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-teuk-kroeung",
+   "slug": "teuk-kroeung",
+   "kind": "dish",
+   "name": {
+    "km": "ទឹកគ្រឿង",
+    "en": "Teuk kroeung (prahok and kroeung dip)"
+   },
+   "names": [
+    "Teuk kroeung (prahok and kroeung dip)",
+    "ទឹកគ្រឿង",
+    "Teuk kroeung",
+    "tuk kroeung"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-dips-sauces"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-mam",
+   "slug": "mam",
+   "kind": "dish",
+   "name": {
+    "km": "មាំ",
+    "en": "Mam (fermented fish with roasted rice)"
+   },
+   "names": [
+    "Mam (fermented fish with roasted rice)",
+    "មាំ",
+    "Mam",
+    "mam"
+   ],
+   "aliases": [
+    "ម៉ាំ"
+   ],
+   "categoryIds": [
+    "cat-preserved-fermented",
+    "cat-fermented-fish"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-kapi",
+   "slug": "kapi",
+   "kind": "dish",
+   "name": {
+    "km": "កាពិ",
+    "en": "Kapi (fermented shrimp paste)"
+   },
+   "names": [
+    "Kapi (fermented shrimp paste)",
+    "កាពិ",
+    "Kapi",
+    "kapi"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-preserved-fermented",
+    "cat-condiments",
+    "cat-fermented-fish"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-trey-ngiet",
+   "slug": "trey-ngiet",
+   "kind": "dish",
+   "name": {
+    "km": "ត្រីងៀត",
+    "en": "Trey ngiet (salted sun-dried fish)"
+   },
+   "names": [
+    "Trey ngiet (salted sun-dried fish)",
+    "ត្រីងៀត",
+    "Trey ngiet",
+    "trei ngeat"
+   ],
+   "aliases": [
+    "dried salted fish"
+   ],
+   "categoryIds": [
+    "cat-preserved-fermented",
+    "cat-dried-fish-seafood"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-trey-chha-eur",
+   "slug": "trey-chha-eur",
+   "kind": "dish",
+   "name": {
+    "km": "ត្រីឆ្អើរ",
+    "en": "Trey chha-eur (smoke-dried fish)"
+   },
+   "names": [
+    "Trey chha-eur (smoke-dried fish)",
+    "ត្រីឆ្អើរ",
+    "Trey chha-eur",
+    "trei chhaeur"
+   ],
+   "aliases": [
+    "dried smoked fish"
+   ],
+   "categoryIds": [
+    "cat-preserved-fermented",
+    "cat-dried-fish-seafood"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-sach-krok",
+   "slug": "sach-krok",
+   "kind": "dish",
+   "name": {
+    "km": "សាច់ក្រក",
+    "en": "Sach krok (Khmer pork sausage)"
+   },
+   "names": [
+    "Sach krok (Khmer pork sausage)",
+    "សាច់ក្រក",
+    "Sach krok",
+    "sach krok"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-preserved-fermented",
+    "cat-sausages-cured-meat"
+   ],
+   "provinceIds": [
+    "prov-siem-reap"
+   ],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-kwa-ko",
+   "slug": "kwa-ko",
+   "kind": "dish",
+   "name": {
+    "km": "ខ្វាគោ",
+    "en": "Kwa ko (Khmer beef sausage)"
+   },
+   "names": [
+    "Kwa ko (Khmer beef sausage)",
+    "ខ្វាគោ",
+    "Kwa ko",
+    "kwa ko"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-preserved-fermented",
+    "cat-sausages-cured-meat"
+   ],
+   "provinceIds": [
+    "prov-siem-reap"
+   ],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-tung-lamaow",
+   "slug": "tung-lamaow",
+   "kind": "dish",
+   "name": {
+    "en": "Tung lamaow (Cham beef sausage)"
+   },
+   "names": [
+    "Tung lamaow (Cham beef sausage)",
+    "Tung lamaow",
+    "tongmo"
+   ],
+   "aliases": [
+    "tongmo",
+    "tung lo mo"
+   ],
+   "categoryIds": [
+    "cat-preserved-fermented",
+    "cat-sausages-cured-meat"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-nhoam-svay",
+   "slug": "nhoam-svay",
+   "kind": "dish",
+   "name": {
+    "km": "ញាំស្វាយ",
+    "en": "Nhoam svay (green mango salad with smoked fish)"
+   },
+   "names": [
+    "Nhoam svay (green mango salad with smoked fish)",
+    "ញាំស្វាយ",
+    "Nhoam svay",
+    "nhoam svay"
+   ],
+   "aliases": [
+    "green mango salad"
+   ],
+   "categoryIds": [
+    "cat-salads"
+   ],
+   "provinceIds": [
+    "prov-siem-reap"
+   ],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-bok-lhong",
+   "slug": "bok-lhong",
+   "kind": "dish",
+   "name": {
+    "km": "បុកល្ហុង",
+    "en": "Bok lhong (pounded green papaya salad)"
+   },
+   "names": [
+    "Bok lhong (pounded green papaya salad)",
+    "បុកល្ហុង",
+    "Bok lhong",
+    "bok l’hong"
+   ],
+   "aliases": [
+    "green papaya salad"
+   ],
+   "categoryIds": [
+    "cat-salads"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-pleah-sach-ko",
+   "slug": "pleah-sach-ko",
+   "kind": "dish",
+   "name": {
+    "km": "ភ្លាសាច់គោ",
+    "en": "Pleah sach ko (lime-cured beef salad)"
+   },
+   "names": [
+    "Pleah sach ko (lime-cured beef salad)",
+    "ភ្លាសាច់គោ",
+    "Pleah sach ko",
+    "pleah sach ko"
+   ],
+   "aliases": [
+    "Cambodian beef ceviche"
+   ],
+   "categoryIds": [
+    "cat-salads",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-nhoam-kroch-thlong",
+   "slug": "nhoam-kroch-thlong",
+   "kind": "dish",
+   "name": {
+    "km": "ញាំក្រូចថ្លុង",
+    "en": "Nhoam kroch thlong (pomelo salad)"
+   },
+   "names": [
+    "Nhoam kroch thlong (pomelo salad)",
+    "ញាំក្រូចថ្លុង",
+    "Nhoam kroch thlong",
+    "nhoam kroch thlong"
+   ],
+   "aliases": [
+    "pomelo salad",
+    "ញុំាក្រូចថ្លុង"
+   ],
+   "categoryIds": [
+    "cat-salads"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-larb",
+   "slug": "larb",
+   "kind": "dish",
+   "name": {
+    "km": "ឡាប",
+    "en": "Larb (minced meat or fish salad)"
+   },
+   "names": [
+    "Larb (minced meat or fish salad)",
+    "ឡាប",
+    "Larb",
+    "larb"
+   ],
+   "aliases": [
+    "laap"
+   ],
+   "categoryIds": [
+    "cat-salads",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-aluek-trei-ngeat",
+   "slug": "aluek-trei-ngeat",
+   "kind": "dish",
+   "name": {
+    "km": "ឪឡឹកត្រីងៀត",
+    "en": "Watermelon with dried fish"
+   },
+   "names": [
+    "Watermelon with dried fish",
+    "ឪឡឹកត្រីងៀត",
+    "aluek trei ngeat"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-salads"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-mango-salad-soup-fao",
+   "slug": "mango-salad-soup-fao",
+   "kind": "dish",
+   "name": {
+    "en": "Mango salad soup with dried fish"
+   },
+   "names": [
+    "Mango salad soup with dried fish"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-soups-stews",
+    "cat-salads"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-ansom",
+   "slug": "num-ansom",
+   "kind": "dish",
+   "name": {
+    "km": "នំអន្សម",
+    "en": "Num ansom (cylindrical sticky rice cake)"
+   },
+   "names": [
+    "Num ansom (cylindrical sticky rice cake)",
+    "នំអន្សម",
+    "Num ansom",
+    "num ansom"
+   ],
+   "aliases": [
+    "ansom",
+    "num ansorm",
+    "នំអន្សមខ្មែរ"
+   ],
+   "categoryIds": [
+    "cat-desserts",
+    "cat-rice-cakes",
+    "cat-sticky-rice-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-ansom-chek",
+   "slug": "num-ansom-chek",
+   "kind": "dish",
+   "name": {
+    "km": "នំអន្សមចេក",
+    "en": "Num ansom chek (sticky rice cake with banana)"
+   },
+   "names": [
+    "Num ansom chek (sticky rice cake with banana)",
+    "នំអន្សមចេក",
+    "Num ansom chek",
+    "num ansom chek"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-desserts",
+    "cat-rice-cakes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-ansom-chrouk",
+   "slug": "num-ansom-chrouk",
+   "kind": "dish",
+   "name": {
+    "km": "នំអន្សមជ្រូក",
+    "en": "Num ansom chrouk (sticky rice cake with pork)"
+   },
+   "names": [
+    "Num ansom chrouk (sticky rice cake with pork)",
+    "នំអន្សមជ្រូក",
+    "Num ansom chrouk",
+    "num ansom chrouk"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-desserts",
+    "cat-rice-cakes",
+    "cat-sticky-rice-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-ansom-khnol",
+   "slug": "num-ansom-khnol",
+   "kind": "dish",
+   "name": {
+    "km": "នំអន្សមខ្នុរ",
+    "en": "Num ansom khnol (sticky rice cake with jackfruit)"
+   },
+   "names": [
+    "Num ansom khnol (sticky rice cake with jackfruit)",
+    "នំអន្សមខ្នុរ",
+    "Num ansom khnol",
+    "num ansom khnao"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-desserts",
+    "cat-rice-cakes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-kom",
+   "slug": "num-kom",
+   "kind": "dish",
+   "name": {
+    "km": "នំគម",
+    "en": "Num kom (pyramid sticky rice cake)"
+   },
+   "names": [
+    "Num kom (pyramid sticky rice cake)",
+    "នំគម",
+    "Num kom",
+    "num kom"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-desserts",
+    "cat-rice-cakes",
+    "cat-coconut-desserts"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-akor",
+   "slug": "num-akor",
+   "kind": "dish",
+   "name": {
+    "km": "នំអាកោរ",
+    "en": "Num akor (steamed fermented rice cakes)"
+   },
+   "names": [
+    "Num akor (steamed fermented rice cakes)",
+    "នំអាកោរ",
+    "Num akor",
+    "num ah kor"
+   ],
+   "aliases": [
+    "nom akor",
+    "num akor tnaot",
+    "នំអាកោ"
+   ],
+   "categoryIds": [
+    "cat-desserts",
+    "cat-rice-cakes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-plae-ai",
+   "slug": "num-plae-ai",
+   "kind": "dish",
+   "name": {
+    "km": "នំផ្លែអាយ",
+    "en": "Num plae ai (palm sugar rice balls)"
+   },
+   "names": [
+    "Num plae ai (palm sugar rice balls)",
+    "នំផ្លែអាយ",
+    "Num plae ai",
+    "num plae ai"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-desserts",
+    "cat-rice-cakes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-kreab",
+   "slug": "num-kreab",
+   "kind": "dish",
+   "name": {
+    "km": "នំក្រៀប",
+    "en": "Num kreab (grilled rice crackers)"
+   },
+   "names": [
+    "Num kreab (grilled rice crackers)",
+    "នំក្រៀប",
+    "Num kreab",
+    "num krieb"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-street-food-snacks",
+    "cat-rice-cakes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-krouch",
+   "slug": "num-krouch",
+   "kind": "dish",
+   "name": {
+    "km": "នំក្រូច",
+    "en": "Num krouch (sesame balls)"
+   },
+   "names": [
+    "Num krouch (sesame balls)",
+    "នំក្រូច",
+    "Num krouch",
+    "num kroch"
+   ],
+   "aliases": [
+    "jian dui",
+    "sesame balls"
+   ],
+   "categoryIds": [
+    "cat-desserts",
+    "cat-fried-sweets"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-kapong",
+   "slug": "num-kapong",
+   "kind": "dish",
+   "name": {
+    "km": "នំកំប៉ុង",
+    "en": "Num kapong (Khmer Krom fried dough)"
+   },
+   "names": [
+    "Num kapong (Khmer Krom fried dough)",
+    "នំកំប៉ុង",
+    "Num kapong",
+    "nom kapong"
+   ],
+   "aliases": [
+    "នំជើងជ្រូក"
+   ],
+   "categoryIds": [
+    "cat-street-food-snacks",
+    "cat-fried-sweets"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-barang",
+   "slug": "num-barang",
+   "kind": "dish",
+   "name": {
+    "km": "នំបារាំង",
+    "en": "Num barang (Cambodian egg cakes)"
+   },
+   "names": [
+    "Num barang (Cambodian egg cakes)",
+    "នំបារាំង",
+    "Num barang",
+    "num barang"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-desserts"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-krop-khnol",
+   "slug": "krop-khnol",
+   "kind": "dish",
+   "name": {
+    "km": "គ្រាប់ខ្នុរ",
+    "en": "Krop khnol (egg-yolk threads)"
+   },
+   "names": [
+    "Krop khnol (egg-yolk threads)",
+    "គ្រាប់ខ្នុរ",
+    "Krop khnol",
+    "krop khno"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-desserts"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-vawee",
+   "slug": "vawee",
+   "kind": "dish",
+   "name": {
+    "km": "វ៉ោយ",
+    "en": "Vawee (royal egg-thread dessert)"
+   },
+   "names": [
+    "Vawee (royal egg-thread dessert)",
+    "វ៉ោយ",
+    "Vawee",
+    "voy"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-desserts"
+   ],
+   "provinceIds": [
+    "prov-phnom-penh"
+   ],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-kralan",
+   "slug": "kralan",
+   "kind": "dish",
+   "name": {
+    "km": "ក្រឡាន",
+    "en": "Kralan (sticky rice roasted in bamboo)"
+   },
+   "names": [
+    "Kralan (sticky rice roasted in bamboo)",
+    "ក្រឡាន",
+    "Kralan",
+    "kralan"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-desserts",
+    "cat-street-food-snacks",
+    "cat-sticky-rice-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-ambok",
+   "slug": "ambok",
+   "kind": "dish",
+   "name": {
+    "km": "អំបុក",
+    "en": "Ambok (pounded flattened rice)"
+   },
+   "names": [
+    "Ambok (pounded flattened rice)",
+    "អំបុក",
+    "Ambok",
+    "ambok"
+   ],
+   "aliases": [
+    "ak ambok",
+    "ok om bok",
+    "អកអំបុក"
+   ],
+   "categoryIds": [
+    "cat-desserts",
+    "cat-street-food-snacks"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-sankya-lapov",
+   "slug": "sankya-lapov",
+   "kind": "dish",
+   "name": {
+    "km": "សង់ខ្យាល្ពៅ",
+    "en": "Sankya lapov (pumpkin coconut custard)"
+   },
+   "names": [
+    "Sankya lapov (pumpkin coconut custard)",
+    "សង់ខ្យាល្ពៅ",
+    "Sankya lapov",
+    "sangkhya lapov"
+   ],
+   "aliases": [
+    "pumpkin-coconut custard"
+   ],
+   "categoryIds": [
+    "cat-desserts",
+    "cat-custards",
+    "cat-coconut-desserts"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-chek-ktis",
+   "slug": "chek-ktis",
+   "kind": "dish",
+   "name": {
+    "km": "ចេកខ្ទិះ",
+    "en": "Chek ktis (banana in coconut milk)"
+   },
+   "names": [
+    "Chek ktis (banana in coconut milk)",
+    "ចេកខ្ទិះ",
+    "Chek ktis",
+    "chek ktis"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-desserts",
+    "cat-puddings-sweet-soups",
+    "cat-coconut-desserts"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-cha-houy-teuk",
+   "slug": "cha-houy-teuk",
+   "kind": "dish",
+   "name": {
+    "km": "ចាហួយទឹក",
+    "en": "Cha houy teuk (jelly dessert drink)"
+   },
+   "names": [
+    "Cha houy teuk (jelly dessert drink)",
+    "ចាហួយទឹក",
+    "Cha houy teuk",
+    "cha huoy teuk"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-desserts",
+    "cat-puddings-sweet-soups"
+   ],
+   "provinceIds": [
+    "prov-phnom-penh"
+   ],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-bor-bor-thnaut",
+   "slug": "bor-bor-thnaut",
+   "kind": "dish",
+   "name": {
+    "km": "បបរត្នោត",
+    "en": "Bor bor thnaut (palm seed rice pudding)"
+   },
+   "names": [
+    "Bor bor thnaut (palm seed rice pudding)",
+    "បបរត្នោត",
+    "Bor bor thnaut",
+    "babor tnaot"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-desserts",
+    "cat-puddings-sweet-soups"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-babor-skor-pot",
+   "slug": "babor-skor-pot",
+   "kind": "dish",
+   "name": {
+    "km": "បបរស្ករពោត",
+    "en": "Sweet corn pudding"
+   },
+   "names": [
+    "Sweet corn pudding",
+    "បបរស្ករពោត",
+    "babor skor pot"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-desserts",
+    "cat-puddings-sweet-soups"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-babor-sandaek-khiev",
+   "slug": "babor-sandaek-khiev",
+   "kind": "dish",
+   "name": {
+    "km": "បបរសណ្ដែកខៀវ",
+    "en": "Mung bean pudding"
+   },
+   "names": [
+    "Mung bean pudding",
+    "បបរសណ្ដែកខៀវ",
+    "babor sandaek khiev"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-desserts",
+    "cat-puddings-sweet-soups"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-bangaem-lot",
+   "slug": "bangaem-lot",
+   "kind": "dish",
+   "name": {
+    "km": "បង្អែមលត",
+    "en": "Bangaem lot (rice-flour jelly strands in coconut milk)"
+   },
+   "names": [
+    "Bangaem lot (rice-flour jelly strands in coconut milk)",
+    "បង្អែមលត",
+    "Bangaem lot",
+    "nom lot"
+   ],
+   "aliases": [
+    "cendol",
+    "num lort"
+   ],
+   "categoryIds": [
+    "cat-desserts",
+    "cat-puddings-sweet-soups"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-chek-chien",
+   "slug": "num-chek-chien",
+   "kind": "dish",
+   "name": {
+    "km": "នំចេកចៀន",
+    "en": "Banana fritters"
+   },
+   "names": [
+    "Banana fritters",
+    "នំចេកចៀន",
+    "num chek chien"
+   ],
+   "aliases": [
+    "chek chien"
+   ],
+   "categoryIds": [
+    "cat-street-food-snacks",
+    "cat-fried-sweets"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-poum",
+   "slug": "num-poum",
+   "kind": "dish",
+   "name": {
+    "km": "នំពុម្ព",
+    "en": "Num poum (Cambodian rice-flour waffles)"
+   },
+   "names": [
+    "Num poum (Cambodian rice-flour waffles)",
+    "នំពុម្ព",
+    "Num poum",
+    "num poum"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-street-food-snacks",
+    "cat-desserts"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-a-ping-bompong",
+   "slug": "a-ping-bompong",
+   "kind": "dish",
+   "name": {
+    "km": "អាពីងបំពង",
+    "en": "A-ping (fried tarantula)"
+   },
+   "names": [
+    "A-ping (fried tarantula)",
+    "អាពីងបំពង",
+    "A-ping",
+    "a-ping bompong"
+   ],
+   "aliases": [
+    "fried spider",
+    "fried tarantula",
+    "រពីងបំពង"
+   ],
+   "categoryIds": [
+    "cat-street-food-snacks",
+    "cat-insects-wild-foods",
+    "cat-deep-fried"
+   ],
+   "provinceIds": [
+    "prov-kampong-cham"
+   ],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-changret-bompong",
+   "slug": "changret-bompong",
+   "kind": "dish",
+   "name": {
+    "km": "ចង្រិតបំពង",
+    "en": "Fried crickets"
+   },
+   "names": [
+    "Fried crickets",
+    "ចង្រិតបំពង",
+    "changret bompong"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-street-food-snacks",
+    "cat-insects-wild-foods",
+    "cat-deep-fried"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-khmum-ang",
+   "slug": "khmum-ang",
+   "kind": "dish",
+   "name": {
+    "km": "ឃ្មុំអាំង",
+    "en": "Grilled honeycomb with bee larvae"
+   },
+   "names": [
+    "Grilled honeycomb with bee larvae",
+    "ឃ្មុំអាំង",
+    "khmom ang"
+   ],
+   "aliases": [
+    "kun khmom"
+   ],
+   "categoryIds": [
+    "cat-street-food-snacks",
+    "cat-insects-wild-foods",
+    "cat-grilled"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-pang-sach",
+   "slug": "num-pang-sach",
+   "kind": "dish",
+   "name": {
+    "km": "នំបុ័ងសាច់",
+    "en": "Num pang sach (Cambodian baguette sandwich)"
+   },
+   "names": [
+    "Num pang sach (Cambodian baguette sandwich)",
+    "នំបុ័ងសាច់",
+    "Num pang sach",
+    "num pang sach"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-street-food-snacks",
+    "cat-breads-sandwiches"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-pao",
+   "slug": "num-pao",
+   "kind": "dish",
+   "name": {
+    "km": "នំប៉ាវ",
+    "en": "Num pao (steamed buns)"
+   },
+   "names": [
+    "Num pao (steamed buns)",
+    "នំប៉ាវ",
+    "Num pao",
+    "num pao"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-street-food-snacks"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-cha-kway",
+   "slug": "cha-kway",
+   "kind": "dish",
+   "name": {
+    "km": "ឆាក្វៃ",
+    "en": "Cha kway (fried dough sticks)"
+   },
+   "names": [
+    "Cha kway (fried dough sticks)",
+    "ឆាក្វៃ",
+    "Cha kway",
+    "cha kway"
+   ],
+   "aliases": [
+    "youtiao"
+   ],
+   "categoryIds": [
+    "cat-street-food-snacks",
+    "cat-fried-sweets"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-pang-chen",
+   "slug": "num-pang-chen",
+   "kind": "dish",
+   "name": {
+    "km": "នំបុ័ងចិន",
+    "en": "Num pang chen (scallion flatbread)"
+   },
+   "names": [
+    "Num pang chen (scallion flatbread)",
+    "នំបុ័ងចិន",
+    "Num pang chen",
+    "num pang chen"
+   ],
+   "aliases": [
+    "cong you bing"
+   ],
+   "categoryIds": [
+    "cat-street-food-snacks",
+    "cat-breads-sandwiches"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-sra-peang",
+   "slug": "sra-peang",
+   "kind": "dish",
+   "name": {
+    "km": "ស្រាពាង",
+    "en": "Sra peang (jar rice wine)"
+   },
+   "names": [
+    "Sra peang (jar rice wine)",
+    "ស្រាពាង",
+    "Sra peang",
+    "sra peang"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-beverages",
+    "cat-alcoholic-beverages"
+   ],
+   "provinceIds": [
+    "prov-mondulkiri",
+    "prov-ratanakiri"
+   ],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-sra-sar",
+   "slug": "sra-sar",
+   "kind": "dish",
+   "name": {
+    "km": "ស្រាស",
+    "en": "Sra sar (distilled rice wine)"
+   },
+   "names": [
+    "Sra sar (distilled rice wine)",
+    "ស្រាស",
+    "Sra sar",
+    "sra sa"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-beverages",
+    "cat-alcoholic-beverages"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": true,
+   "hasRecipe": false
+  },
+  {
+   "id": "dish-tuk-tnaot-chou",
+   "slug": "tuk-tnaot-chou",
+   "kind": "dish",
+   "name": {
+    "km": "ទឹកត្នោតជូរ",
+    "en": "Palm wine"
+   },
+   "names": [
+    "Palm wine",
+    "ទឹកត្នោតជូរ",
+    "tuk tnaot chu"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-beverages",
+    "cat-alcoholic-beverages"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-tuk-ampov",
+   "slug": "tuk-ampov",
+   "kind": "dish",
+   "name": {
+    "km": "ទឹកអំពៅ",
+    "en": "Sugarcane juice"
+   },
+   "names": [
+    "Sugarcane juice",
+    "ទឹកអំពៅ",
+    "tuk ampov"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-beverages"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-tuk-sandaek",
+   "slug": "tuk-sandaek",
+   "kind": "dish",
+   "name": {
+    "km": "ទឹកសណ្ដែក",
+    "en": "Soy milk"
+   },
+   "names": [
+    "Soy milk",
+    "ទឹកសណ្ដែក",
+    "tuk sandaek"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-beverages"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-kafe-tuk-kak",
+   "slug": "kafe-tuk-kak",
+   "kind": "dish",
+   "name": {
+    "km": "កាហ្វេទឹកកក",
+    "en": "Iced coffee with condensed milk"
+   },
+   "names": [
+    "Iced coffee with condensed milk",
+    "កាហ្វេទឹកកក",
+    "kafe tuk kak"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-beverages"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-tuk-taeuy",
+   "slug": "tuk-taeuy",
+   "kind": "dish",
+   "name": {
+    "km": "ទឹកតើយ",
+    "en": "Pandan drink"
+   },
+   "names": [
+    "Pandan drink",
+    "ទឹកតើយ",
+    "tuk taeuy"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-beverages"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-trey-chien-chuon",
+   "slug": "trey-chien-chuon",
+   "kind": "dish",
+   "name": {
+    "km": "ត្រីចៀនចួន",
+    "en": "Trey chien chuon (fried fish with ginger and fermented soybean)"
+   },
+   "names": [
+    "Trey chien chuon (fried fish with ginger and fermented soybean)",
+    "ត្រីចៀនចួន",
+    "Trey chien chuon",
+    "trei chien chuon"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-deep-fried",
+    "cat-fish-seafood"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-num-neang-leut",
+   "slug": "num-neang-leut",
+   "kind": "dish",
+   "name": {
+    "km": "នំនាងឡិត",
+    "en": "Num neang leut (puffed rice cakes with palm sugar)"
+   },
+   "names": [
+    "Num neang leut (puffed rice cakes with palm sugar)",
+    "នំនាងឡិត",
+    "Num neang leut",
+    "num neang lit"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-desserts",
+    "cat-street-food-snacks",
+    "cat-rice-cakes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-chek-chhab",
+   "slug": "chek-chhab",
+   "kind": "dish",
+   "name": {
+    "km": "ចេកឆាប",
+    "en": "Chek chhab (candied fried banana)"
+   },
+   "names": [
+    "Chek chhab (candied fried banana)",
+    "ចេកឆាប",
+    "Chek chhab",
+    "chek chhab"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-desserts"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-chha-kdam-samut",
+   "slug": "chha-kdam-samut",
+   "kind": "dish",
+   "name": {
+    "km": "ឆាក្ដាមសមុទ្រ",
+    "en": "Stir-fried sea crab with tamarind"
+   },
+   "names": [
+    "Stir-fried sea crab with tamarind",
+    "ឆាក្ដាមសមុទ្រ",
+    "chha kdam samut"
+   ],
+   "aliases": [
+    "ឆារក្ដាមសមុទ្រ"
+   ],
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-stir-fried",
+    "cat-fish-seafood"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-moan-dot-cola",
+   "slug": "moan-dot-cola",
+   "kind": "dish",
+   "name": {
+    "km": "ដុតមាន់កូកាកូឡា",
+    "en": "Cola-braised chicken"
+   },
+   "names": [
+    "Cola-braised chicken",
+    "ដុតមាន់កូកាកូឡា",
+    "dot moan koka kola"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-braised",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-cheung-chrouk-chu-aem",
+   "slug": "cheung-chrouk-chu-aem",
+   "kind": "dish",
+   "name": {
+    "km": "ជើងជ្រូកជូរអែម",
+    "en": "Sweet-and-sour pork trotter with salted plum and lychee"
+   },
+   "names": [
+    "Sweet-and-sour pork trotter with salted plum and lychee",
+    "ជើងជ្រូកជូរអែម",
+    "cheung chrouk chu aem"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-braised",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-chien-trasak-nhat-sach-chrouk",
+   "slug": "chien-trasak-nhat-sach-chrouk",
+   "kind": "dish",
+   "name": {
+    "km": "ចៀនត្រសក់ញាត់សាច់ជ្រូក",
+    "en": "Fried cucumber rings stuffed with pork"
+   },
+   "names": [
+    "Fried cucumber rings stuffed with pork",
+    "ចៀនត្រសក់ញាត់សាច់ជ្រូក",
+    "chien trasak nhat sach chrouk"
+   ],
+   "aliases": [],
+   "categoryIds": [
+    "cat-main-dishes",
+    "cat-deep-fried",
+    "cat-meat-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-soda-kralok-pong-moan",
+   "slug": "soda-kralok-pong-moan",
+   "kind": "dish",
+   "name": {
+    "km": "សូដាក្រឡុកពងមាន់",
+    "en": "Egg soda (soda with egg yolk and condensed milk)"
+   },
+   "names": [
+    "Egg soda (soda with egg yolk and condensed milk)",
+    "សូដាក្រឡុកពងមាន់",
+    "Egg soda",
+    "soda kralok pong moan"
+   ],
+   "aliases": [
+    "egg soda"
+   ],
+   "categoryIds": [
+    "cat-beverages"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-tau-hu-khon",
+   "slug": "tau-hu-khon",
+   "kind": "dish",
+   "name": {
+    "km": "តៅហ៊ូខន់",
+    "en": "Tau hu khon (silken tofu in ginger syrup)"
+   },
+   "names": [
+    "Tau hu khon (silken tofu in ginger syrup)",
+    "តៅហ៊ូខន់",
+    "Tau hu khon",
+    "tau hu khon"
+   ],
+   "aliases": [
+    "tau fu fa",
+    "douhua",
+    "silken tofu dessert",
+    "កំហន់តៅហ៊ូ",
+    "សង់ខ្យាតៅហ៊ូ"
+   ],
+   "categoryIds": [
+    "cat-desserts",
+    "cat-puddings-sweet-soups",
+    "cat-tofu-dishes"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-jroak-trosak",
+   "slug": "jroak-trosak",
+   "kind": "dish",
+   "name": {
+    "km": "ត្រសក់ជ្រក់",
+    "en": "Jroak trosak (pickled cucumber)"
+   },
+   "names": [
+    "Jroak trosak (pickled cucumber)",
+    "ត្រសក់ជ្រក់",
+    "Jroak trosak",
+    "jroak trosak"
+   ],
+   "aliases": [
+    "pickled cucumber",
+    "cucumber pickle"
+   ],
+   "categoryIds": [
+    "cat-preserved-fermented",
+    "cat-pickles"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  },
+  {
+   "id": "dish-sieng",
+   "slug": "sieng",
+   "kind": "dish",
+   "name": {
+    "km": "សៀង",
+    "en": "Sieng (fermented soybean condiment)"
+   },
+   "names": [
+    "Sieng (fermented soybean condiment)",
+    "សៀង",
+    "Sieng",
+    "sieng"
+   ],
+   "aliases": [
+    "fermented soybeans",
+    "sweet sieng"
+   ],
+   "categoryIds": [
+    "cat-condiments",
+    "cat-preserved-fermented"
+   ],
+   "provinceIds": [],
+   "isCatalogOnly": false,
+   "hasRecipe": true
+  }
+ ]
+}

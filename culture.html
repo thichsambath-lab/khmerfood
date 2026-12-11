@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cambodian food culture, culinary history, etiquette, and seasonal festival dishes.">
+  <title>Culture &amp; Festivals — Taste of Khmer (រសជាតិខ្មែរ)</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <!-- Site Header & Navigation -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">រ</span>
+        <span class="brand-text">
+          <span class="brand-title" data-ui="brandTitle">Taste of Khmer</span>
+          <span class="brand-sub" data-ui="brandSub">រសជាតិខ្មែរ</span>
+        </span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="./index.html" data-ui="navHome">Home</a></li>
+          <li><a href="./explore.html" data-ui="navExplore">Explore Food</a></li>
+          <li><a href="./kitchen.html" data-ui="navKitchen">My Kitchen</a></li>
+          <li><a href="./map.html" data-ui="navMap">Regional Map</a></li>
+          <li><a href="./culture.html" aria-current="page" data-ui="navCulture">Culture</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="saved-badge-btn" id="open-saved-btn" aria-label="Saved Dishes">
+          ♥ <span id="saved-count-label">Saved (0)</span>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-set-lang="km" aria-pressed="false">ខ្មែរ</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menu-toggle-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+      <ul>
+        <li><a href="./index.html" data-ui="navHome">Home</a></li>
+        <li><a href="./explore.html" data-ui="navExplore">Explore Food</a></li>
+        <li><a href="./kitchen.html" data-ui="navKitchen">My Kitchen</a></li>
+        <li><a href="./map.html" data-ui="navMap">Regional Map</a></li>
+        <li><a href="./culture.html" aria-current="page" data-ui="navCulture">Culture</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Culture & Festivals Section -->
+  <main id="culture-main">
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow" data-page-text="eyebrow">Culinary Heritage</p>
+        <h1 class="section-title" data-page-text="title">Cambodian Food Culture &amp; Festivals</h1>
+        <p class="section-lead" data-page-text="lead">
+          Explore the history, ingredients, etiquette, and seasonal festival traditions behind Khmer cuisine.
+        </p>
+
+        <!-- Festival Foods Section -->
+        <section class="space-top culture-section-gap" aria-labelledby="festivals-heading">
+          <h2 id="festivals-heading" class="section-subtitle" data-page-text="festivalsTitle">Festival Foods</h2>
+          <div id="festivals-grid" class="culture-grid"></div>
+        </section>
+
+        <!-- Culture Articles Section -->
+        <section aria-labelledby="articles-heading">
+          <h2 id="articles-heading" class="section-subtitle" data-page-text="articlesTitle">Culture Articles</h2>
+          <div id="articles-grid" class="culture-grid"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer id="site-footer" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Taste of Khmer · រសជាតិខ្មែរ</h3>
+          <p class="footer-text" data-ui="footerAbout">An educational Cambodian culinary archive built with semantic HTML5, CSS3, and vanilla JavaScript.</p>
+        </div>
+        <div>
+          <h3 data-ui="footerNav">Explore</h3>
+          <ul>
+            <li><a href="./index.html" data-ui="navHome">Home</a></li>
+            <li><a href="./explore.html" data-ui="navExplore">Explore Food</a></li>
+            <li><a href="./kitchen.html" data-ui="navKitchen">My Kitchen</a></li>
+            <li><a href="./map.html" data-ui="navMap">Regional Map</a></li>
+            <li><a href="./culture.html" data-ui="navCulture">Culture</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 data-ui="footerDataset">Dataset</h3>
+          <p class="footer-text" data-ui="footerDatasetNote">Bundled v0.4.10 educational dataset: 107 dishes, 106 recipes, 170 ingredients, and 95 curated dish photos.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-ui="footerCopy">Taste of Khmer (រសជាតិខ្មែរ) — CADT Web Design Project</span>
+        <span>HTML5 · CSS3 · Vanilla JavaScript</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="saved-dialog" class="saved-dialog" aria-label="Saved Dishes"></dialog>
+
+  <script type="module" src="./js/culture.js"></script>
+</body>
+</html>

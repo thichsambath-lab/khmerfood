@@ -1,0 +1,460 @@
+{
+ "meta": {
+  "kind": "dataset-export",
+  "verified": false,
+  "production": true,
+  "profile": "educational",
+  "collection": "provinces",
+  "datasetVersion": "0.4.10",
+  "generated": "2026-12-11",
+  "release": {
+   "version": "0.4.10",
+   "tag": "v0.4.0",
+   "status": "approved",
+   "approvedUse": "Non-commercial educational website (CADT student project). CC BY-NC recipes are included, so the site must remain non-commercial in fact (no ads, sales, sponsorship or paid access).",
+   "scope": "publishable-records-only",
+   "licensePolicy": "fail-closed",
+   "contentVerification": "unreviewed",
+   "humanReviewedTranslations": 0,
+   "kitchenTestedRecipes": 0
+  },
+  "note": "Educational / non-commercial profile, approved for the project website. Includes CC BY-NC recipes. Publishable records only. Content is source-cited but not human-reviewed or kitchen-tested. verified=false describes CONTENT verification (no human translation review or kitchen test yet), not release approval; use release.status for the profile gate. Per-record status: record-status.json."
+ },
+ "items": [
+  {
+   "id": "prov-phnom-penh",
+   "slug": "phnom-penh",
+   "name": {
+    "km": "ភ្នំពេញ",
+    "en": "Phnom Penh"
+   },
+   "region": "unknown",
+   "description": {
+    "km": "នៅភ្នំពេញ ហាងបាយមានចំណែកជិតបួនភាគប្រាំនៃអាហារដែលបរិភោគនៅក្រៅផ្ទះ ភាគច្រើនជាហាងម្ហូបឆ្អិនស្រាប់ក្នុងឆ្នាំង។",
+    "en": "In Phnom Penh, rice stalls (haan bai) account for nearly four-fifths of meals eaten outside the home, most of them pre-cooked soup-pot venues."
+   },
+   "specialtyDishIds": [],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1",
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "prov-banteay-meanchey",
+   "slug": "banteay-meanchey",
+   "name": {
+    "km": "បន្ទាយមានជ័យ",
+    "en": "Banteay Meanchey"
+   },
+   "region": "tonle-sap",
+   "description": {
+    "km": "ម្ហូបនៅភាគខាងជើងតាមព្រំដែនថៃ ត្រូវបានពិពណ៌នាថាប្រើខ្ទិះដូង ម្ទេស និងស្ករច្រើនជាង ហើយមានសាច់សត្វព្រៃ និងទំពាំងផង។",
+    "en": "Dishes in the north along the Thai border are described as using more coconut milk, chilli and sugar, and northern cooking includes game meats and bamboo shoots."
+   },
+   "specialtyDishIds": [],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1",
+    "src-wp-tonle-sap",
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "prov-battambang",
+   "slug": "battambang",
+   "name": {
+    "km": "បាត់ដំបង",
+    "en": "Battambang"
+   },
+   "region": "tonle-sap",
+   "description": {
+    "km": "ចំការទំពាំងបាយជូរពាណិជ្ជកម្មតែមួយគត់របស់កម្ពុជា គឺចាន់ថៃជឿង ដំណើរការនៅបាត់ដំបងតាំងពីឆ្នាំ២០០៥។",
+    "en": "Cambodia’s only commercial grape winery, Chan Thai Choeung, has operated in Battambang since 2005."
+   },
+   "specialtyDishIds": [],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1",
+    "src-wp-tonle-sap",
+    "src-wp-cambodian-cuisine",
+    "src-fao-ocop-food-book-2026"
+   ]
+  },
+  {
+   "id": "prov-kampong-cham",
+   "slug": "kampong-cham",
+   "name": {
+    "km": "កំពង់ចាម",
+    "en": "Kampong Cham"
+   },
+   "region": "unknown",
+   "specialtyDishIds": [
+    "dish-a-ping-bompong"
+   ],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1"
+   ]
+  },
+  {
+   "id": "prov-kampong-chhnang",
+   "slug": "kampong-chhnang",
+   "name": {
+    "km": "កំពង់ឆ្នាំង",
+    "en": "Kampong Chhnang"
+   },
+   "region": "tonle-sap",
+   "specialtyDishIds": [],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1",
+    "src-wp-tonle-sap"
+   ]
+  },
+  {
+   "id": "prov-kampong-speu",
+   "slug": "kampong-speu",
+   "name": {
+    "km": "កំពង់ស្ពឺ",
+    "en": "Kampong Speu"
+   },
+   "region": "unknown",
+   "specialtyDishIds": [],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1",
+    "src-wp-cambodian-cuisine",
+    "src-fao-ocop-food-book-2026"
+   ]
+  },
+  {
+   "id": "prov-kampong-thom",
+   "slug": "kampong-thom",
+   "name": {
+    "km": "កំពង់ធំ",
+    "en": "Kampong Thom"
+   },
+   "region": "tonle-sap",
+   "specialtyDishIds": [],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1",
+    "src-wp-tonle-sap"
+   ]
+  },
+  {
+   "id": "prov-kampot",
+   "slug": "kampot",
+   "name": {
+    "km": "កំពត",
+    "en": "Kampot"
+   },
+   "region": "coastal",
+   "description": {
+    "km": "កំពតធ្លាប់ល្បីល្បាញដោយត្រីចាបចៀនជាមួយខ្ទឹមស ស្ករ ទឹកក្រូចឆ្មារ និងម្ទេស។",
+    "en": "Kampot was once known for deep-fried pomfret with garlic, sugar, lime juice and chillies."
+   },
+   "specialtyDishIds": [
+    "dish-num-banhchok-kampot",
+    "dish-kampot-pepper-crab"
+   ],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1",
+    "src-wp-kampot-province",
+    "src-wp-cambodian-cuisine",
+    "src-wp-kampot-pepper",
+    "src-wp-kampot-sea-salt",
+    "src-wp-kampot-fish-sauce",
+    "src-fao-ocop-food-book-2026"
+   ]
+  },
+  {
+   "id": "prov-kandal",
+   "slug": "kandal",
+   "name": {
+    "km": "កណ្ដាល",
+    "en": "Kandal"
+   },
+   "region": "unknown",
+   "specialtyDishIds": [],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1",
+    "src-fao-ocop-food-book-2026"
+   ]
+  },
+  {
+   "id": "prov-kep",
+   "slug": "kep",
+   "name": {
+    "km": "កែប",
+    "en": "Kep"
+   },
+   "region": "coastal",
+   "description": {
+    "km": "កែបធ្លាប់មានភោជនីយដ្ឋានគ្រឿងសមុទ្រជាច្រើនតាមមាត់ឆ្នេរ។ សព្វថ្ងៃអ្នកលក់ម្នាក់ៗលក់គ្រឿងសមុទ្រសាមញ្ញៗ ដូចជាក្ដាមឆាខ្ទឹមបារាំង និងម្រេច និងមឹកងៀតអាំងលើភ្លើងអុស ជាមួយល្ហុង និងត្រសក់ជ្រក់។",
+    "en": "Kep once had many seafood restaurants along its promenade; today individual vendors sell simpler seafood such as crab sautéed with onion and pepper and dried squid grilled over wood, served with pickled papaya and cucumber."
+   },
+   "specialtyDishIds": [
+    "dish-kampot-pepper-crab"
+   ],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1",
+    "src-wp-kampot-sea-salt",
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "prov-koh-kong",
+   "slug": "koh-kong",
+   "name": {
+    "km": "កោះកុង",
+    "en": "Koh Kong"
+   },
+   "region": "coastal",
+   "specialtyDishIds": [],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1",
+    "src-wp-koh-kong-province"
+   ]
+  },
+  {
+   "id": "prov-kratie",
+   "slug": "kratie",
+   "name": {
+    "km": "ក្រចេះ",
+    "en": "Kratie"
+   },
+   "region": "unknown",
+   "specialtyDishIds": [],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1",
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "prov-mondulkiri",
+   "slug": "mondulkiri",
+   "name": {
+    "km": "មណ្ឌលគិរី",
+    "en": "Mondulkiri"
+   },
+   "region": "unknown",
+   "description": {
+    "km": "ស្រាផ្លែប៉ាស្យុង (passion fruit) ពណ៌លឿង និងស្វាយ ជាភេសជ្ជៈប្រចាំតំបន់មណ្ឌលគិរី។",
+    "en": "Yellow and purple passion fruit wine is a regional beverage of Mondulkiri."
+   },
+   "specialtyDishIds": [],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1",
+    "src-wp-cambodian-cuisine",
+    "src-wp-mondulkiri-wild-honey"
+   ]
+  },
+  {
+   "id": "prov-oddar-meanchey",
+   "slug": "oddar-meanchey",
+   "name": {
+    "km": "ឧត្តរមានជ័យ",
+    "en": "Oddar Meanchey"
+   },
+   "region": "tonle-sap",
+   "description": {
+    "km": "ម្ហូបនៅភាគខាងជើងតាមព្រំដែនថៃ ត្រូវបានពិពណ៌នាថាប្រើខ្ទិះដូង ម្ទេស និងស្ករច្រើនជាង ហើយមានសាច់សត្វព្រៃ និងទំពាំងផង។",
+    "en": "Dishes in the north along the Thai border are described as using more coconut milk, chilli and sugar, and northern cooking includes game meats and bamboo shoots."
+   },
+   "specialtyDishIds": [],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1",
+    "src-wp-tonle-sap",
+    "src-wp-cambodian-cuisine",
+    "src-fao-ocop-food-book-2026"
+   ]
+  },
+  {
+   "id": "prov-pailin",
+   "slug": "pailin",
+   "name": {
+    "km": "ប៉ៃលិន",
+    "en": "Pailin"
+   },
+   "region": "tonle-sap",
+   "specialtyDishIds": [],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1",
+    "src-wp-tonle-sap"
+   ]
+  },
+  {
+   "id": "prov-preah-sihanouk",
+   "slug": "preah-sihanouk",
+   "name": {
+    "km": "ព្រះសីហនុ",
+    "en": "Preah Sihanouk"
+   },
+   "region": "coastal",
+   "specialtyDishIds": [],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1",
+    "src-wp-preah-sihanouk-province"
+   ]
+  },
+  {
+   "id": "prov-preah-vihear",
+   "slug": "preah-vihear",
+   "name": {
+    "km": "ព្រះវិហារ",
+    "en": "Preah Vihear"
+   },
+   "region": "tonle-sap",
+   "description": {
+    "km": "ម្ហូបនៅភាគខាងជើងតាមព្រំដែនថៃ ត្រូវបានពិពណ៌នាថាប្រើខ្ទិះដូង ម្ទេស និងស្ករច្រើនជាង ហើយមានសាច់សត្វព្រៃ និងទំពាំងផង។",
+    "en": "Dishes in the north along the Thai border are described as using more coconut milk, chilli and sugar, and northern cooking includes game meats and bamboo shoots."
+   },
+   "specialtyDishIds": [],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1",
+    "src-wp-tonle-sap",
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "prov-prey-veng",
+   "slug": "prey-veng",
+   "name": {
+    "km": "ព្រៃវែង",
+    "en": "Prey Veng"
+   },
+   "region": "unknown",
+   "specialtyDishIds": [],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1"
+   ]
+  },
+  {
+   "id": "prov-pursat",
+   "slug": "pursat",
+   "name": {
+    "km": "ពោធិ៍សាត់",
+    "en": "Pursat"
+   },
+   "region": "tonle-sap",
+   "specialtyDishIds": [],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1",
+    "src-wp-tonle-sap"
+   ]
+  },
+  {
+   "id": "prov-ratanakiri",
+   "slug": "ratanakiri",
+   "name": {
+    "km": "រតនគិរី",
+    "en": "Ratanakiri"
+   },
+   "region": "unknown",
+   "description": {
+    "km": "នៅតំបន់ខ្ពង់រាប បន្លែព្រៃកាន់តែខ្វះ ដោយសារព្រៃសហគមន៍ត្រូវបានហ៊ុមព័ទ្ធ ហើយគ្រួសារជនជាតិដើមភាគតិចកាន់តែទទួលយករបៀបធ្វើម្ហូបបែបខ្មែរដែលមានសាច់ច្រើន។",
+    "en": "In upland areas, wild vegetables are becoming scarcer as common forests are enclosed, and indigenous households are increasingly adopting Khmer-style, meat-heavier cooking."
+   },
+   "specialtyDishIds": [
+    "dish-chanang"
+   ],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1",
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "prov-siem-reap",
+   "slug": "siem-reap",
+   "name": {
+    "km": "សៀមរាប",
+    "en": "Siem Reap"
+   },
+   "region": "tonle-sap",
+   "specialtyDishIds": [
+    "dish-num-banhchok-siem-reap"
+   ],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1",
+    "src-wp-tonle-sap"
+   ]
+  },
+  {
+   "id": "prov-stung-treng",
+   "slug": "stung-treng",
+   "name": {
+    "km": "ស្ទឹងត្រែង",
+    "en": "Stung Treng"
+   },
+   "region": "unknown",
+   "specialtyDishIds": [],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1"
+   ]
+  },
+  {
+   "id": "prov-svay-rieng",
+   "slug": "svay-rieng",
+   "name": {
+    "km": "ស្វាយរៀង",
+    "en": "Svay Rieng"
+   },
+   "region": "unknown",
+   "specialtyDishIds": [],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1"
+   ]
+  },
+  {
+   "id": "prov-takeo",
+   "slug": "takeo",
+   "name": {
+    "km": "តាកែវ",
+    "en": "Takeo"
+   },
+   "region": "unknown",
+   "description": {
+    "km": "ក្រុមហ៊ុនមួយនៅតាកែវផលិតស្រាពីផ្លែព្រីង។",
+    "en": "A company in Takeo produces wine from jambolan fruit."
+   },
+   "specialtyDishIds": [],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1",
+    "src-wp-cambodian-cuisine"
+   ]
+  },
+  {
+   "id": "prov-tboung-khmum",
+   "slug": "tboung-khmum",
+   "name": {
+    "km": "ត្បូងឃ្មុំ",
+    "en": "Tboung Khmum"
+   },
+   "region": "unknown",
+   "specialtyDishIds": [],
+   "sourceIds": [
+    "src-wikidata",
+    "src-geoboundaries-khm-adm1"
+   ]
+  }
+ ]
+}

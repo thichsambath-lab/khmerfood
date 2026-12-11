@@ -1,0 +1,1608 @@
+{
+ "meta": {
+  "kind": "dataset-export",
+  "verified": false,
+  "production": true,
+  "profile": "educational",
+  "collection": "sources",
+  "datasetVersion": "0.4.10",
+  "generated": "2026-12-11",
+  "release": {
+   "version": "0.4.10",
+   "tag": "v0.4.0",
+   "status": "approved",
+   "approvedUse": "Non-commercial educational website (CADT student project). CC BY-NC recipes are included, so the site must remain non-commercial in fact (no ads, sales, sponsorship or paid access).",
+   "scope": "publishable-records-only",
+   "licensePolicy": "fail-closed",
+   "contentVerification": "unreviewed",
+   "humanReviewedTranslations": 0,
+   "kitchenTestedRecipes": 0
+  },
+  "note": "Educational / non-commercial profile, approved for the project website. Includes CC BY-NC recipes. Publishable records only. Content is source-cited but not human-reviewed or kitchen-tested. verified=false describes CONTENT verification (no human translation review or kitchen test yet), not release approval; use release.status for the profile gate. Per-record status: record-status.json."
+ },
+ "items": [
+  {
+   "id": "src-cadt-educational-recipes",
+   "title": "Taste of Khmer (CADT Educational Coursework Recipe Compilation)",
+   "url": "https://en.wikipedia.org/wiki/Cambodian_cuisine",
+   "publisher": "Taste of Khmer (CADT Educational Project)",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Original bilingual recipe write-ups compiled for the CADT school project so catalog dishes include practical ingredients, servings and step-by-step instructions. Marked needs_review until kitchen-tested."
+  },
+  {
+   "id": "src-cambodiancookbook-com",
+   "title": "Cambodian Cookbook – All recipes",
+   "url": "https://cambodiancookbook.com/recipes/",
+   "publisher": "cambodiancookbook.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Bilingual recipe index organised in 7 chapters, with Khmer titles and regional attributions (e.g. Siem Reap, Battambang, Mondulkiri, Kampong Cham). robots.txt blocks AI-training crawlers. Only the index page was read once; dish names used as discovery leads. Has a Khmer index at /km/recipes/."
+  },
+  {
+   "id": "src-chef-nak",
+   "title": "Chef Nak – Cambodian recipes (NHUM; SAOY; HOPE)",
+   "url": "https://www.chefnak.com/recipes/",
+   "publisher": "chefnak.com",
+   "accessedDate": "2026-11-28",
+   "license": "All rights reserved",
+   "permissions": "permission_required",
+   "notes": "Recipe index (fetched once) lists Beef Lok Lak, fish amok, Meang Nem, grilled stuffed squid with kroeung, fish salad with shredded coconut, Num E, chicken emerald soup, kroeung; videos for num banhchok with teuk prahok and Sam Os. robots.txt disallows AI crawlers, so no further automated access. Used only as a discovery lead."
+  },
+  {
+   "id": "src-fao-ocop-food-book-2026",
+   "title": "One Country One Priority Product (OCOP) Food Book – Nutritious culinary journeys through Bhutan, Cambodia, Nepal and Papua New Guinea",
+   "url": "https://openknowledge.fao.org/server/api/core/bitstreams/4e3b6b3f-9d6a-4cb2-b9fe-29c2cd6ece1a/content",
+   "publisher": "Food and Agriculture Organization of the United Nations (Bangkok)",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY 4.0",
+   "permissions": "open_license",
+   "notes": "Cambodia section contains 7 mango recipes with gram quantities, times and per-portion nutrient profiles. Three are Cambodian dishes (mango salad with dried smoked fish, caramelised fish with green mango, mango salad soup). Buns, doughnuts, daifuku and smoothie are modern product-development recipes and were rejected as Cambodian dishes. Nutrient values are published estimates; the calculation method is not stated in the section."
+  },
+  {
+   "id": "src-geoboundaries-khm-adm1",
+   "title": "geoBoundaries – Cambodia ADM1 (gbOpen, simplified)",
+   "url": "https://www.geoboundaries.org/api/current/gbOpen/KHM/ADM1/",
+   "publisher": "geoBoundaries",
+   "accessedDate": "2026-11-28",
+   "license": "ODbL 1.0",
+   "permissions": "open_license",
+   "notes": "25 ADM1 features with ISO 3166-2 codes. One shapeName is misspelled in the source (\"Bantey Meanchey\"); features are joined by ISO code, not by name. A known geoBoundaries issue (#1701) notes ADM1 (OSM) is inconsistent with ADM2/ADM3 Open Data Mekong data."
+  },
+  {
+   "id": "src-kfr-0afb115590",
+   "title": "ខ​ត្រីប៉េង​ប៉ោះ​មិន​ឲ្យ​បែក​សាច់",
+   "url": "https://khmerfoodrecipes.blogspot.com/2014/11/blog-post_60.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-0df3fe1ca8",
+   "title": "ស្ងោជ្រក់ត្រី",
+   "url": "https://khmerfoodrecipes.blogspot.com/2014/11/blog-post_61.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-2601aeafb7",
+   "title": "សម្លរម្ជូរយួន",
+   "url": "https://khmerfoodrecipes.blogspot.com/2014/11/blog-post_11.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-28759bf775",
+   "title": "វិធីធ្វើ លតឆា",
+   "url": "https://khmerfoodrecipes.blogspot.com/2014/11/blog-post_79.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-38cefd64c3",
+   "title": "ក្ដាមឆាម្រេចខ្ចី",
+   "url": "https://khmerfoodrecipes.blogspot.com/2014/11/blog-post_10.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-39309fe5a0",
+   "title": "ឡាបសាច់គោ",
+   "url": "https://khmerfoodrecipes.blogspot.com/2014/11/blog-post_88.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-46a064de8d",
+   "title": "បាយឆាកាពិ",
+   "url": "https://khmerfoodrecipes.blogspot.com/2014/11/blog-post_25.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-746429c3c6",
+   "title": "ភ្លាសាច់គោ",
+   "url": "https://khmerfoodrecipes.blogspot.com/2014/11/blog-post_80.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-79d50e86f8",
+   "title": "បុកល្ហុង",
+   "url": "https://khmerfoodrecipes.blogspot.com/2014/11/blog-post_12.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-82f926a3ca",
+   "title": "ឆាគ្រឿងសាច់គោ",
+   "url": "https://khmerfoodrecipes.blogspot.com/2014/11/blog-post_94.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-84a3c30ee3",
+   "title": "ស្ងោជ្រក់មាន់",
+   "url": "https://khmerfoodrecipes.blogspot.com/2014/11/blog-post_74.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-9a6e037437",
+   "title": "សម្លរប្រហើរនំបញ្ចុក",
+   "url": "https://khmerfoodrecipes.blogspot.com/2014/11/blog-post_45.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-9b5f1a9b0f",
+   "title": "សម្លរម្ជូរគ្រឿងសាច់គោ",
+   "url": "https://khmerfoodrecipes.blogspot.com/2014/11/blog-post_70.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-ar-mok-trey",
+   "title": "អាម៉ុកត្រី",
+   "url": "https://khmerfoodrecipes.blogspot.com/2015/04/ar-mok-trey.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-bok-svay-trey-cha-er",
+   "title": "បុកស្វាយត្រីឆ្អើរ",
+   "url": "https://khmerfoodrecipes.blogspot.com/2015/04/bok-svay-trey-cha-er.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-bor-bor-kreang-theang-trav",
+   "title": "បបរគ្រឿងធាងត្រាវ",
+   "url": "https://khmerfoodrecipes.blogspot.com/2015/04/bor-bor-kreang-theang-trav.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-cha-lok-lak",
+   "title": "ឆាឡុកឡាក់",
+   "url": "https://khmerfoodrecipes.blogspot.com/2015/04/cha-lok-lak.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-chhor-eung-chum-ny-chrouk-khchey-chha-khnhey",
+   "title": "ឆ្អឹង​ជំនីរ​ជ្រូក​ខ្ចី​ឆាខ្ញី",
+   "url": "https://khmerfoodrecipes.blogspot.com/2015/08/chhor-eung-chum-ny-chrouk-khchey-chha-khnhey.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-d0f52883bc",
+   "title": "ប្រហុកខ្ទិះ",
+   "url": "https://khmerfoodrecipes.blogspot.com/2014/11/blog-post_18.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-ka-ri-nam-ya",
+   "title": "ការីណាំយ៉ា",
+   "url": "https://khmerfoodrecipes.blogspot.com/2015/04/ka-ri-nam-ya.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-khor-cherng-chruk-pong-tea",
+   "title": "ខជើងជ្រូកពងទា",
+   "url": "https://khmerfoodrecipes.blogspot.com/2015/04/khor-cherng-chruk-pong-tea.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-khor-sach-chrouk",
+   "title": "ខសាច់ជ្រូក",
+   "url": "https://khmerfoodrecipes.blogspot.com/2015/07/khor-sach-chrouk.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-lab-trey-rors",
+   "title": "ឡាបត្រីរ៉ស់",
+   "url": "https://khmerfoodrecipes.blogspot.com/2015/04/lab-trey-rors.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-nham-svay-bong-kea-kream",
+   "title": "ញាំ​ស្វាយ​បង្គា​ក្រៀម",
+   "url": "https://khmerfoodrecipes.blogspot.com/2015/04/nham-svay-bong-kea-kream.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-num-cherng-chrouk-rir-num-kom-pung",
+   "title": "របៀបធ្វើ នំ​ជើង​ជ្រូក​ ឬ​ នំ​កំប៉ុង​",
+   "url": "https://khmerfoodrecipes.blogspot.com/2017/01/num-cherng-chrouk-rir-num-kom-pung.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-sam-lor-kor-ko-trey",
+   "title": "សម្លរកកូរត្រី",
+   "url": "https://khmerfoodrecipes.blogspot.com/2014/11/sam-lor-kor-ko-trey.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-sam-lor-ma-chou-trey-cha-er",
+   "title": "សម្លរ ម្ជរត្រីឆ្អើរ",
+   "url": "https://khmerfoodrecipes.blogspot.com/2015/04/sam-lor-ma-chou-trey-cha-er.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-samlor-kary-phlov-kou",
+   "title": "សម្ល​ការី​ភ្លៅ​គោ ឆ្ងាញ់ៗ",
+   "url": "https://khmerfoodrecipes.blogspot.com/2018/04/samlor-kary-phlov-kou.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-samlor-samlork-banle-krob-muk",
+   "title": "សម្លសម្លក់(សម្លប្រហើរ)បន្លែគ្រប់មុខ",
+   "url": "https://khmerfoodrecipes.blogspot.com/2015/04/samlor-samlork-banle-krob-muk.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-sang-kha-ya-la-pov",
+   "title": "វិធីធ្វើបង្អែម សង់ខ្យាល្ពៅ ងាយៗ",
+   "url": "https://khmerfoodrecipes.blogspot.com/2018/03/sang-kha-ya-la-pov.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-toek-kreang",
+   "title": "ទឹកគ្រឿង",
+   "url": "https://khmerfoodrecipes.blogspot.com/2015/04/toek-kreang.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-vity-tver-teuk-sandek-seang",
+   "title": "តោះរៀនធ្វើទឹកសណ្តែក មានរសជាតិ ឈ្ងុយឆ្ងាញ់ដោយខ្លួនឯង ម្តងមើល៍!",
+   "url": "https://khmerfoodrecipes.blogspot.com/2016/06/vity-tver-teuk-sandek-seang.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-vity-tver-trey-ngeat-chha-anh",
+   "title": "ផ្ញើជូនមិត្តប្អូនបងទាំងអស់ពី វិធីធ្វើត្រីងៀតឲ្យមានរសជាតិឆ្ងាញ់ ជួយស៊ែរចែកគ្នារៀនធ្វើផងណា! (មានវីដេអូ)",
+   "url": "https://khmerfoodrecipes.blogspot.com/2018/01/vity-tver-trey-ngeat-chha-anh.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-kfr-ya-horn",
+   "title": "យ៉ាហន",
+   "url": "https://khmerfoodrecipes.blogspot.com/2015/04/ya-horn.html",
+   "publisher": "khmerfoodrecipes.blogspot.com",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Title only used, as evidence that the Khmer dish name is in everyday use. Post body not read or copied."
+  },
+  {
+   "id": "src-khmerfoodrecipes-blogspot",
+   "title": "វិធីធ្វើម្ហូបខ្មែរ (khmerfoodrecipes.blogspot.com)",
+   "url": "https://khmerfoodrecipes.blogspot.com/",
+   "publisher": "Blogger",
+   "accessedDate": "2026-11-28",
+   "permissions": "permission_required",
+   "notes": "Khmer-language blog with 223 posts (feed API). Some posts are explicitly Thai or Chinese style (e.g. \"តាមបែបថៃ\", \"បែបចិន\") and were filtered. Only titles/labels indexed; used to confirm Khmer dish names in everyday use. Original authorship of posts not verified (may be re-posted content)."
+  },
+  {
+   "id": "src-khmerkromrecipes-archive",
+   "title": "Khmer Krom Recipes (khmerkromrecipes.com, archived)",
+   "url": "https://web.archive.org/web/2008/http://www.khmerkromrecipes.com/",
+   "publisher": "khmerkromrecipes.com via Internet Archive Wayback Machine",
+   "accessedDate": "2026-11-28",
+   "license": "All rights reserved",
+   "permissions": "permission_required",
+   "notes": "CDX index: 2,115 captured URLs, 1,108 HTML pages, including 560 numbered recipe pages (/recipes/recipe1–561) and 195 photo pages. Captures 2002-06-28 to 2025-03-27; the domain now hosts unrelated Vietnamese gambling content. Includes international recipes (e.g. \"internationalrecipes\", mango salsa, Mexican salad) that must be filtered. Archive content was sampled once to confirm format; nothing copied."
+  },
+  {
+   "id": "src-khmertimes-taste-of-angkor-2022",
+   "title": "Angkor Kitchen to promote authentic Khmer dishes, desserts to foreigners",
+   "url": "https://www.khmertimeskh.com/501068592/angkor-kitchen-to-promote-authentic-khmer-dishes-desserts-to-foreigners/",
+   "publisher": "Khmer Times",
+   "accessedDate": "2026-11-28",
+   "permissions": "facts_only",
+   "notes": "States The Taste of Angkor contains 38 recipes."
+  },
+  {
+   "id": "src-kmwp-11917",
+   "title": "របៀបធ្វើទឹកត្នោត (Khmer Wikipedia, revision 64854)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=64854",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created ? by ?; ? revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-11924",
+   "title": "ចេកឆាប (Khmer Wikipedia, revision 340177)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=340177",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created 2011-01-10 by Sauttangly; 7 revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-21111",
+   "title": "វិធីធ្វើម្ហូប (Khmer Wikipedia, revision 123442)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=123442",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created 2012-12-03 by Thonn Samphors; 1 revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-21113",
+   "title": "វិធីធើ្វម្ហូប (Khmer Wikipedia, revision 123444)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=123444",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created 2012-12-03 by Chorn chantra; 1 revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-26056",
+   "title": "នំអន្សមខ្មែរ (Khmer Wikipedia, revision 333290)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=333290",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created ? by ?; ? revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-26211",
+   "title": "នំបញ្ចុក (Khmer Wikipedia, revision 298805)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=298805",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created ? by ?; ? revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-27328",
+   "title": "នំអន្សម (Khmer Wikipedia, revision 284011)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=284011",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created ? by ?; ? revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-28971",
+   "title": "តៅហ៊ូខន់ (Khmer Wikipedia, revision 335478)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=335478",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created 2016-04-05 by Nisetpdajsankha; 3 revisions; cites no sources (links: http://www.chanbokeo.com/index.php?gcm=1411&grid=142616&gtop=5257, https://web.archive.org/web/20160407192348/http://chanbokeo.com/index.php?gcm=1411&grid=142616&gtop=5257). Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-47664",
+   "title": "ការកែច្នៃសៀងផ្អែម (Khmer Wikipedia, revision 283337)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=283337",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created 2022-09-09 by ARIKOWIN; 2 revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-47687",
+   "title": "ការកែច្នៃត្រសក់ចាវ (Khmer Wikipedia, revision 283491)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=283491",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created 2022-09-12 by ARIKOWIN; 2 revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-47958",
+   "title": "សម្លកកូរ (Khmer Wikipedia, revision 316033)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=316033",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created ? by ?; ? revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-47962",
+   "title": "សម្លម្ជូរ (Khmer Wikipedia, revision 287479)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=287479",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created ? by ?; ? revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-48691",
+   "title": "ការកែច្នៃទឹកសណ្តែកស (Khmer Wikipedia, revision 293752)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=293752",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created 2023-03-19 by ARIKOWIN; 1 revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-49757",
+   "title": "បុកល្ហុង (Khmer Wikipedia, revision 340738)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=340738",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created ? by ?; ? revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-50616",
+   "title": "នំក្រូច (Khmer Wikipedia, revision 338327)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=338327",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created ? by ?; ? revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-50617",
+   "title": "នំក្រៀប (Khmer Wikipedia, revision 309321)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=309321",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created ? by ?; ? revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-9380",
+   "title": "នំនាងឡិត (Khmer Wikipedia, revision 36860)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=36860",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created 2008-11-18 by ពិសិដ្ឋ; 1 revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-9381",
+   "title": "នំអន្សមជ្រូក (Khmer Wikipedia, revision 36861)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=36861",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created 2008-11-18 by ពិសិដ្ឋ; 1 revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-9383",
+   "title": "ស្ងោរជ្រក់សាច់មាន់ (Khmer Wikipedia, revision 130058)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=130058",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created 2008-11-18 by ពិសិដ្ឋ; 8 revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-9564",
+   "title": "អាម៉ុកត្រី (Khmer Wikipedia, revision 331433)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=331433",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created 2008-11-23 by ពិសិដ្ឋ; 17 revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-9567",
+   "title": "សម្លម្ជូរគ្រឿងត្រីសណ្ដាយ (Khmer Wikipedia, revision 252068)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=252068",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created 2008-11-23 by ពិសិដ្ឋ; 2 revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-kmwp-9569",
+   "title": "ត្រីចៀនចួន (Khmer Wikipedia, revision 37374)",
+   "url": "https://km.wikipedia.org/w/index.php?oldid=37374",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Page created 2008-11-23 by ពិសិដ្ឋ; 3 revisions; cites no sources. Provenance of the recipe text is not verified: it may have been transcribed from an earlier print source. No online copy was found by search on 2026-11-28."
+  },
+  {
+   "id": "src-phn-amok",
+   "title": "Fish Amok (Amok Trei) (Phnomenon)",
+   "url": "https://www.phnomenon.com/index.php/cambodian-food/recipes/fish-amok-amok-trei/",
+   "publisher": "phnomenon.com",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-NC 2.5",
+   "permissions": "open_license_noncommercial",
+   "notes": "Recipe adapted (rewritten) under CC BY-NC 2.5. Non-commercial use only."
+  },
+  {
+   "id": "src-phn-korko",
+   "title": "Instant karko's gonna get you (Phnomenon)",
+   "url": "https://www.phnomenon.com/index.php/cambodian-food/recipes/instant-karkos-gonna-get-you/",
+   "publisher": "phnomenon.com",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-NC 2.5",
+   "permissions": "open_license_noncommercial",
+   "notes": "Recipe adapted (rewritten) under CC BY-NC 2.5. Non-commercial use only."
+  },
+  {
+   "id": "src-phn-loclac",
+   "title": "Loc Lac (Phnomenon)",
+   "url": "https://www.phnomenon.com/index.php/cambodian-food/recipes/loc-lac-recipe/",
+   "publisher": "phnomenon.com",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-NC 2.5",
+   "permissions": "open_license_noncommercial",
+   "notes": "Recipe adapted (rewritten) under CC BY-NC 2.5. Non-commercial use only."
+  },
+  {
+   "id": "src-phn-machu",
+   "title": "Samla Machou Yuon: The Y-word (Phnomenon)",
+   "url": "https://www.phnomenon.com/index.php/cambodian-food/recipes/samla-machou-yuon-the-y-word/",
+   "publisher": "phnomenon.com",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-NC 2.5",
+   "permissions": "open_license_noncommercial",
+   "notes": "Recipe adapted (rewritten) under CC BY-NC 2.5. Non-commercial use only."
+  },
+  {
+   "id": "src-phn-numpoum",
+   "title": "Cambodian Waffles (Num Poum) (Phnomenon)",
+   "url": "https://www.phnomenon.com/index.php/cambodian-food/recipes/cambodian-waffles-num-poum/",
+   "publisher": "phnomenon.com",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-NC 2.5",
+   "permissions": "open_license_noncommercial",
+   "notes": "Recipe adapted (rewritten) under CC BY-NC 2.5. Non-commercial use only."
+  },
+  {
+   "id": "src-phn-omelette",
+   "title": "Sach Chrouk Trey Ngiet Porng Tea (Pork and dried fish omelette) (Phnomenon)",
+   "url": "https://www.phnomenon.com/index.php/cambodian-food/recipes/sach-chrouk-trey-ngiet-porng-tea-pork-and-dried-fish-omelette/",
+   "publisher": "phnomenon.com",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-NC 2.5",
+   "permissions": "open_license_noncommercial",
+   "notes": "Recipe adapted (rewritten) under CC BY-NC 2.5. Non-commercial use only."
+  },
+  {
+   "id": "src-phn-peppercrab",
+   "title": "The plan: picking a perfect plate of pepper crab (Phnomenon)",
+   "url": "https://www.phnomenon.com/index.php/cambodian-food/recipes/the-plan-picking-a-perfect-plate-of-pepper-crab/",
+   "publisher": "phnomenon.com",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-NC 2.5",
+   "permissions": "open_license_noncommercial",
+   "notes": "Recipe adapted (rewritten) under CC BY-NC 2.5. Non-commercial use only."
+  },
+  {
+   "id": "src-phnomenon",
+   "title": "Phnomenon: food in Cambodia",
+   "url": "https://www.phnomenon.com/",
+   "publisher": "phnomenon.com (blog)",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-NC 2.5",
+   "permissions": "open_license_noncommercial",
+   "notes": "Phnom Penh-based food blog. 221 posts in sitemap, 14 in the Recipes category. The author is transparent about simplifications. Recipes quoted from NYT or from Khmer Krom Recipes are third-party copyright and were not used. Non-commercial licence: records derived from it carry commercialUseAllowed=false."
+  },
+  {
+   "id": "src-wikibooks-cookbook",
+   "title": "Wikibooks Cookbook: Cuisine of Cambodia",
+   "url": "https://en.wikibooks.org/wiki/Cookbook:Cuisine_of_Cambodia",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Stub page; no complete Cambodian recipes found (search returned only a Vietnamese soup, egg soda and jackfruit)."
+  },
+  {
+   "id": "src-wikibooks-egg-soda",
+   "title": "Cookbook:Egg Soda (Wikibooks, revision 4516705)",
+   "url": "https://en.wikibooks.org/w/index.php?oldid=4516705",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 4516705 of 2025-06-20. Uncited wiki recipe; states the drink is popular in Vietnam and Cambodia and gives the Khmer name. Categorised under Vietnamese and Cambodian recipes."
+  },
+  {
+   "id": "src-wikidata",
+   "title": "Wikidata",
+   "url": "https://www.wikidata.org/",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC0 1.0",
+   "permissions": "open_license",
+   "notes": "Used for province labels (Khmer/English), coordinates, ISO 3166-2 codes and taxon-name checks for ingredients. SPARQL queries are stored in scripts/research/."
+  },
+  {
+   "id": "src-wikipedia-en",
+   "title": "English Wikipedia",
+   "url": "https://en.wikipedia.org/",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Tertiary source. Used to confirm dish names (Khmer spelling given in articles), basic composition and widely documented cultural facts. Per-article sources with revision IDs are generated automatically (src-wp-*). Not treated as independent from sources it cites."
+  },
+  {
+   "id": "src-wikipedia-km",
+   "title": "Khmer Wikipedia (វិគីភីឌាភាសាខ្មែរ)",
+   "url": "https://km.wikipedia.org/",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Searched with insource: queries for Khmer measure words; 60 candidate pages, ~14 with recipe structure. Recipes with stated quantities are adapted; pages without quantities are used for facts only. Several 2008 pages were created in one session by one editor without citations, so provenance is flagged for review. Per-page sources (src-kmwp-*) carry revision IDs and history."
+  },
+  {
+   "id": "src-wp-aluek-trei-ngeat",
+   "title": "Aluek trei ngeat (Wikipedia, revision 1279542611)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1279542611",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1279542611 of 2025-03-09T04:17:09Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-bai-pong-moan",
+   "title": "Bai pong moan (Wikipedia, revision 1270024042)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1270024042",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1270024042 of 2025-01-17T15:14:00Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-banana-fritter",
+   "title": "Banana fritter (Wikipedia, revision 1387667758)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387667758",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1387667758 of 2026-11-25T01:28:40Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-baozi",
+   "title": "Baozi (Wikipedia, revision 1387504313)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387504313",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1387504313 of 2026-11-24T06:57:56Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-bay-sach-chruk",
+   "title": "Bay sach chruk (Wikipedia, revision 1382898228)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382898228",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1382898228 of 2026-10-30T22:13:05Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-boesenbergia-rotunda",
+   "title": "Boesenbergia rotunda (Wikipedia, revision 1376753917)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376753917",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1376753917 of 2026-09-26T01:47:58Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-bon-om-touk",
+   "title": "Bon Om Touk (Wikipedia, revision 1388427510)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388427510",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1388427510 of 2026-11-28T04:22:24Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-bor-bor-thnaut",
+   "title": "Bor bor thnaut (Wikipedia, revision 1279519386)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1279519386",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1279519386 of 2025-03-09T01:27:25Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-cambodian-chinese-cuisine",
+   "title": "Cambodian Chinese cuisine (Wikipedia, revision 1335457338)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1335457338",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1335457338 of 2026-01-29T09:02:22Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-cambodian-cuisine",
+   "title": "Cambodian cuisine (Wikipedia, revision 1385396646)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385396646",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1385396646 of 2026-11-13T03:12:21Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-cambodian-new-year",
+   "title": "Cambodian New Year (Wikipedia, revision 1388038852)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388038852",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1388038852 of 2026-11-26T11:28:51Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-cendol",
+   "title": "Cendol (Wikipedia, revision 1383836823)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383836823",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1383836823 of 2026-11-05T02:37:26Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-cha-huoy-teuk",
+   "title": "Cha huoy teuk (Wikipedia, revision 1371560774)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1371560774",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1371560774 of 2026-08-27T03:32:35Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-cha-kroeung",
+   "title": "Cha kroeung (Wikipedia, revision 1302359208)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1302359208",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1302359208 of 2025-07-24T23:04:05Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-chanang",
+   "title": "Chanang (Wikipedia, revision 1256460861)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1256460861",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1256460861 of 2024-11-10T01:15:33Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-chek-ktis",
+   "title": "Chek ktis (Wikipedia, revision 1355806881)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1355806881",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1355806881 of 2026-05-24T01:12:51Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-chha-kh-nhei",
+   "title": "Chha kh'nhei (Wikipedia, revision 1256314343)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1256314343",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1256314343 of 2024-11-09T09:01:02Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-chha-trob",
+   "title": "Chha trob (Wikipedia, revision 1329134573)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1329134573",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1329134573 of 2025-12-23T23:37:06Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-coconut-milk",
+   "title": "Coconut milk (Wikipedia, revision 1384521472)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384521472",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1384521472 of 2026-11-08T17:29:52Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-cong-you-bing",
+   "title": "Cong you bing (Wikipedia, revision 1366867983)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1366867983",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1366867983 of 2026-07-30T17:47:52Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-congee",
+   "title": "Congee (Wikipedia, revision 1385667412)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385667412",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1385667412 of 2026-11-14T16:21:09Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-cymbopogon",
+   "title": "Cymbopogon (Wikipedia, revision 1374628561)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1374628561",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1374628561 of 2026-09-13T05:08:37Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-eryngium-foetidum",
+   "title": "Eryngium foetidum (Wikipedia, revision 1386379301)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386379301",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1386379301 of 2026-11-18T05:38:21Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-fish-amok",
+   "title": "Fish amok (Wikipedia, revision 1377459087)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377459087",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1377459087 of 2026-09-29T14:04:24Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-fish-sauce",
+   "title": "Fish sauce (Wikipedia, revision 1386942554)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386942554",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1386942554 of 2026-11-21T16:37:51Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-fried-rice",
+   "title": "Fried rice (Wikipedia, revision 1387479367)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387479367",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1387479367 of 2026-11-24T03:17:54Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-fried-spider",
+   "title": "Fried spider (Wikipedia, revision 1388407588)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388407588",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1388407588 of 2026-11-28T02:04:01Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-galangal",
+   "title": "Galangal (Wikipedia, revision 1384257796)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384257796",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1384257796 of 2026-11-07T10:31:26Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-garlic",
+   "title": "Garlic (Wikipedia, revision 1389227231)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389227231",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1389227231 of 2026-12-02T13:48:42Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-ginger",
+   "title": "Ginger (Wikipedia, revision 1375500055)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375500055",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1375500055 of 2026-09-18T04:07:19Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-glutinous-rice",
+   "title": "Glutinous rice (Wikipedia, revision 1382151037)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382151037",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1382151037 of 2026-10-26T22:55:10Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-green-papaya-salad",
+   "title": "Green papaya salad (Wikipedia, revision 1387573676)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387573676",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1387573676 of 2026-11-24T16:34:55Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-grilled-honeycomb",
+   "title": "Grilled honeycomb (Wikipedia, revision 1356928462)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1356928462",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1356928462 of 2026-05-30T18:26:53Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-hot-pot",
+   "title": "Hot pot (Wikipedia, revision 1387744168)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387744168",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1387744168 of 2026-11-25T07:40:05Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-ipomoea-aquatica",
+   "title": "Ipomoea aquatica (Wikipedia, revision 1385583641)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385583641",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1385583641 of 2026-11-14T01:43:54Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-jian-dui",
+   "title": "Jian dui (Wikipedia, revision 1371145297)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1371145297",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1371145297 of 2026-08-24T21:27:58Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-kaffir-lime",
+   "title": "Kaffir lime (Wikipedia, revision 1381417220)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381417220",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1381417220 of 2026-10-22T09:27:51Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-kampot-fish-sauce",
+   "title": "Kampot fish sauce (Wikipedia, revision 1256373790)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1256373790",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1256373790 of 2024-11-09T16:59:32Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-kampot-pepper",
+   "title": "Kampot pepper (Wikipedia, revision 1333036752)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1333036752",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1333036752 of 2026-01-15T08:49:38Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-kampot-pepper-crab",
+   "title": "Kampot pepper crab (Wikipedia, revision 1329917376)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1329917376",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1329917376 of 2025-12-28T16:22:59Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-kampot-province",
+   "title": "Kampot province (Wikipedia, revision 1387867581)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387867581",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1387867581 of 2026-11-25T20:27:34Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-kampot-sea-salt",
+   "title": "Kampot sea salt (Wikipedia, revision 1273204021)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1273204021",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1273204021 of 2025-02-01T07:37:40Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-khmer-royal-cuisine",
+   "title": "Khmer royal cuisine (Wikipedia, revision 1360117363)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1360117363",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1360117363 of 2026-06-19T10:09:42Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-koh-kong-province",
+   "title": "Koh Kong province (Wikipedia, revision 1387867845)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387867845",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1387867845 of 2026-11-25T20:28:34Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-kroeung",
+   "title": "Kroeung (Wikipedia, revision 1360997585)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1360997585",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1360997585 of 2026-06-25T00:13:16Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-kuyteav",
+   "title": "Kuyteav (Wikipedia, revision 1386015317)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386015317",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1386015317 of 2026-11-16T11:29:51Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-limnophila-aromatica",
+   "title": "Limnophila aromatica (Wikipedia, revision 1378707922)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378707922",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1378707922 of 2026-10-05T20:11:57Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-lort-cha",
+   "title": "Lort cha (Wikipedia, revision 1280491258)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1280491258",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1280491258 of 2025-03-14T22:14:01Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-mondulkiri-wild-honey",
+   "title": "Mondulkiri wild honey (Wikipedia, revision 1256194884)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1256194884",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1256194884 of 2024-11-08T18:38:37Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-nataing",
+   "title": "Nataing (Wikipedia, revision 1335340825)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1335340825",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1335340825 of 2026-01-28T18:29:14Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-nhoam-svay",
+   "title": "Nhoam svay (Wikipedia, revision 1343650079)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1343650079",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1343650079 of 2026-03-15T16:26:34Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-num-akor",
+   "title": "Num akor (Wikipedia, revision 1360238903)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1360238903",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1360238903 of 2026-06-20T03:32:25Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-num-ansom",
+   "title": "Num ansom (Wikipedia, revision 1380454432)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380454432",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1380454432 of 2026-10-15T20:15:21Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-num-banhchok",
+   "title": "Num banhchok (Wikipedia, revision 1384630778)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384630778",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1384630778 of 2026-11-09T06:22:53Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-num-kom",
+   "title": "Num kom (Wikipedia, revision 1372501336)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1372501336",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1372501336 of 2026-09-01T01:11:57Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-num-kreab",
+   "title": "Num kreab (Wikipedia, revision 1256533034)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1256533034",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1256533034 of 2024-11-10T10:50:55Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-num-pang",
+   "title": "Num pang (Wikipedia, revision 1302362307)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1302362307",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1302362307 of 2025-07-24T23:28:56Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-num-plae-ai",
+   "title": "Num plae ai (Wikipedia, revision 1309728565)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1309728565",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1309728565 of 2025-09-05T18:10:03Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-palm-sugar",
+   "title": "Palm sugar (Wikipedia, revision 1377858031)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377858031",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1377858031 of 2026-10-01T15:28:28Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-pandanus-amaryllifolius",
+   "title": "Pandanus amaryllifolius (Wikipedia, revision 1388872835)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388872835",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1388872835 of 2026-11-30T16:50:46Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-papaya",
+   "title": "Papaya (Wikipedia, revision 1383654418)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383654418",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1383654418 of 2026-11-03T23:58:28Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-pchum-ben",
+   "title": "Pchum Ben (Wikipedia, revision 1380049464)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380049464",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1380049464 of 2026-10-13T13:34:37Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-persicaria-odorata",
+   "title": "Persicaria odorata (Wikipedia, revision 1382535808)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382535808",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1382535808 of 2026-10-29T03:56:47Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-pleah-sach-ko",
+   "title": "Pleah sach ko (Wikipedia, revision 1309736752)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1309736752",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1309736752 of 2025-09-05T19:15:20Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-prahok",
+   "title": "Prahok (Wikipedia, revision 1358490081)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1358490081",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1358490081 of 2026-06-09T01:10:46Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-prahok-ktis",
+   "title": "Prahok ktis (Wikipedia, revision 1275829433)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1275829433",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1275829433 of 2025-02-15T08:43:10Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-preah-sihanouk-province",
+   "title": "Preah Sihanouk province (Wikipedia, revision 1387868382)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387868382",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1387868382 of 2026-11-25T20:30:53Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-pumpkin-coconut-custard",
+   "title": "Pumpkin-coconut custard (Wikipedia, revision 1383471049)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383471049",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1383471049 of 2026-11-02T21:34:48Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-samlar-kako",
+   "title": "Samlar kako (Wikipedia, revision 1330210250)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1330210250",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1330210250 of 2025-12-30T02:21:14Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-samlor-machu",
+   "title": "Samlor machu (Wikipedia, revision 1383713482)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383713482",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1383713482 of 2026-11-04T09:29:20Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-samlor-machu-ktis",
+   "title": "Samlor machu ktis (Wikipedia, revision 1356462432)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1356462432",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1356462432 of 2026-05-27T22:32:51Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-samlor-prahal",
+   "title": "Samlor prahal (Wikipedia, revision 1366160938)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1366160938",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1366160938 of 2026-07-26T17:14:39Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-saraman-curry",
+   "title": "Saraman curry (Wikipedia, revision 1296847402)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1296847402",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1296847402 of 2025-06-22T17:33:46Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-shaking-beef",
+   "title": "Shaking beef (Wikipedia, revision 1382077252)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382077252",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1382077252 of 2026-10-26T13:13:04Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-shallot",
+   "title": "Shallot (Wikipedia, revision 1386202819)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386202819",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1386202819 of 2026-11-17T06:40:09Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-shrimp-paste",
+   "title": "Shrimp paste (Wikipedia, revision 1388661483)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388661483",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1388661483 of 2026-11-29T07:49:09Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-sra-peang",
+   "title": "Sra peang (Wikipedia, revision 1382041048)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382041048",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1382041048 of 2026-10-26T05:27:53Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-sticky-rice-in-bamboo",
+   "title": "Sticky rice in bamboo (Wikipedia, revision 1358530981)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1358530981",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1358530981 of 2026-06-09T07:56:58Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-tamarind",
+   "title": "Tamarind (Wikipedia, revision 1388162439)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388162439",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1388162439 of 2026-11-26T21:31:35Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-thai-basil",
+   "title": "Thai basil (Wikipedia, revision 1383579644)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383579644",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1383579644 of 2026-11-03T13:30:43Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-tongmo",
+   "title": "Tongmo (Wikipedia, revision 1367260129)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1367260129",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1367260129 of 2026-08-02T01:02:28Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-tonle-sap",
+   "title": "Tonle Sap (Wikipedia, revision 1388269009)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388269009",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1388269009 of 2026-11-27T10:15:34Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-turmeric",
+   "title": "Turmeric (Wikipedia, revision 1383649109)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383649109",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1383649109 of 2026-11-03T23:09:23Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-wonton-noodles",
+   "title": "Wonton noodles (Wikipedia, revision 1385843204)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385843204",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1385843204 of 2026-11-15T14:18:40Z. Tertiary source."
+  },
+  {
+   "id": "src-wp-youtiao",
+   "title": "Youtiao (Wikipedia, revision 1379974172)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379974172",
+   "publisher": "Wikimedia Foundation",
+   "accessedDate": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "permissions": "open_license",
+   "notes": "Revision 1379974172 of 2026-10-13T01:04:37Z. Tertiary source."
+  }
+ ]
+}
