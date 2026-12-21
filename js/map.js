@@ -3,9 +3,8 @@
  * Hydrates #cambodia-map-wrap, #province-chip-list, and #province-detail in map.html.
  */
 
-import { loadDataset, localize } from './data.js';
-import { initChrome, applyTranslations, renderDishCardHtml, bindSaveButtons, getLang, escapeHtml, UI_TEXT } from './common.js';
-import { PROVINCE_MAP_VIEWBOX, PROVINCE_PATHS } from './province-paths.js';
+(function () {
+const { loadDataset, localize, initChrome, applyTranslations, renderDishCardHtml, bindSaveButtons, getLang, escapeHtml, UI_TEXT, PROVINCE_MAP_VIEWBOX, PROVINCE_PATHS } = window.TOK;
 
 const COPY = {
   en: {
@@ -146,4 +145,5 @@ function renderMapPage(dataset) {
   initChrome(dataset, COPY);
   renderMapPage(dataset);
   window.addEventListener('tok:lang-change', () => renderMapPage(dataset));
+})();
 })();

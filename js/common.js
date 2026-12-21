@@ -3,12 +3,13 @@
  * Hydrates the semantic HTML header/footer written in each page.
  */
 
-import { getDishPhoto, localize, secondaryName, cleanCategoryLabel } from './data.js';
+(function () {
+const { getDishPhoto, localize, secondaryName, cleanCategoryLabel } = window.TOK;
 
 const LANG_KEY = 'tok_html_lang';
 const SAVED_KEY = 'tok_html_saved';
 
-export const UI_TEXT = {
+const UI_TEXT = {
   en: {
     brandTitle: 'Taste of Khmer',
     brandSub: 'រសជាតិខ្មែរ',
@@ -33,7 +34,7 @@ export const UI_TEXT = {
     footerAbout: 'An educational Cambodian culinary archive built with semantic HTML5, CSS3, and vanilla JavaScript.',
     footerNav: 'Explore',
     footerDataset: 'Dataset',
-    footerDatasetNote: 'Bundled v0.4.10 educational dataset: 107 dishes, 106 recipes, 170 ingredients, and 95 curated dish photos.',
+    footerDatasetNote: 'Bundled v0.4.10 educational dataset: 95 dishes, 94 recipes, 170 ingredients, and 95 curated dish photos.',
     footerCopy: 'Taste of Khmer (រសជាតិខ្មែរ) — CADT Web Design Project',
   },
   km: {
@@ -60,22 +61,22 @@ export const UI_TEXT = {
     footerAbout: 'បណ្ណាល័យម្ហូបខ្មែរអប់រំ បង្កើតដោយប្រើ HTML5, CSS3 និង JavaScript សុទ្ធ។',
     footerNav: 'រុករក',
     footerDataset: 'ទិន្នន័យ',
-    footerDatasetNote: 'ទិន្នន័យ v0.4.10: ម្ហូប ១០៧ មុខ, រូបមន្ត ១០៦, គ្រឿងផ្សំ ១៧០ និងរូបភាពម្ហូប ៩៥។',
+    footerDatasetNote: 'ទិន្នន័យ v0.4.10: ម្ហូប ៩៥ មុខ, រូបមន្ត ៩៤, គ្រឿងផ្សំ ១៧០ និងរូបភាពម្ហូប ៩៥។',
     footerCopy: 'រសជាតិខ្មែរ (Taste of Khmer) — គម្រោងរចនាគេហទំព័រ CADT',
   },
 };
 
-export function getLang() {
+function getLang() {
   return localStorage.getItem(LANG_KEY) === 'km' ? 'km' : 'en';
 }
 
-export function setLang(lang) {
+function setLang(lang) {
   localStorage.setItem(LANG_KEY, lang);
   document.documentElement.lang = lang;
   window.dispatchEvent(new CustomEvent('tok:lang-change', { detail: { lang } }));
 }
 
-export function getSavedIds() {
+function getSavedIds() {
   try {
     const raw = JSON.parse(localStorage.getItem(SAVED_KEY) || '[]');
     return Array.isArray(raw) ? raw : [];
@@ -84,7 +85,7 @@ export function getSavedIds() {
   }
 }
 
-export function toggleSavedId(dishId) {
+function toggleSavedId(dishId) {
   const current = new Set(getSavedIds());
   if (current.has(dishId)) current.delete(dishId);
   else current.add(dishId);
@@ -95,7 +96,7 @@ export function toggleSavedId(dishId) {
 }
 
 /** Escape user/data strings before injecting into HTML templates. */
-export function escapeHtml(str) {
+function escapeHtml(str) {
   return String(str ?? '')
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
@@ -105,7 +106,7 @@ export function escapeHtml(str) {
 }
 
 /** Translate every [data-ui] and [data-page-text] element in the current page. */
-export function applyTranslations(pageCopy = null) {
+function applyTranslations(pageCopy = null) {
   const lang = getLang();
   const ui = UI_TEXT[lang];
   document.documentElement.lang = lang;
@@ -134,7 +135,7 @@ export function applyTranslations(pageCopy = null) {
 let chromeBound = false;
 
 /** Bind header buttons (language toggle, mobile menu, saved dialog) once per page load. */
-export function initChrome(dataset, pageCopy = null) {
+function initChrome(dataset, pageCopy = null) {
   applyTranslations(pageCopy);
   if (chromeBound) return;
   chromeBound = true;
@@ -156,7 +157,7 @@ export function initChrome(dataset, pageCopy = null) {
 }
 
 /** Render and open the native <dialog> showing bookmarked dishes. */
-export function openSavedDialog(dataset) {
+function openSavedDialog(dataset) {
   const dlg = document.getElementById('saved-dialog');
   if (!dlg) return;
   const lang = getLang();
@@ -193,7 +194,7 @@ export function openSavedDialog(dataset) {
 }
 
 /** Build a reusable dish card <li> HTML string. */
-export function renderDishCardHtml(dataset, dish, lang) {
+function renderDishCardHtml(dataset, dish, lang) {
   const t = UI_TEXT[lang];
   const photo = getDishPhoto(dataset, dish);
   const primary = localize(dish.name, lang);
@@ -236,7 +237,7 @@ export function renderDishCardHtml(dataset, dish, lang) {
 }
 
 /** Attach click handlers to all heart/save buttons within a container. */
-export function bindSaveButtons(root = document) {
+function bindSaveButtons(root = document) {
   root.querySelectorAll('[data-save-dish]').forEach((btn) => {
     if (btn.dataset.bound === '1') return;
     btn.dataset.bound = '1';
@@ -257,3 +258,18 @@ window.addEventListener('tok:saved-change', () => {
   const label = document.getElementById('saved-count-label');
   if (label) label.textContent = `${UI_TEXT[lang].saved} (${getSavedIds().length})`;
 });
+
+window.TOK = Object.assign(window.TOK || {}, {
+  UI_TEXT,
+  getLang,
+  setLang,
+  getSavedIds,
+  toggleSavedId,
+  escapeHtml,
+  applyTranslations,
+  initChrome,
+  openSavedDialog,
+  renderDishCardHtml,
+  bindSaveButtons,
+});
+})();

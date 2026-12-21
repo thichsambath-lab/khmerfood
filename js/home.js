@@ -4,9 +4,8 @@
  * interactive Cambodia SVG map preview, and culture cards into index.html.
  */
 
-import { loadDataset, getDishPhoto, localize, cleanCategoryLabel } from './data.js';
-import { initChrome, applyTranslations, renderDishCardHtml, bindSaveButtons, getLang, escapeHtml, UI_TEXT } from './common.js';
-import { PROVINCE_MAP_VIEWBOX, PROVINCE_PATHS } from './province-paths.js';
+(function () {
+const { loadDataset, getDishPhoto, localize, cleanCategoryLabel, initChrome, applyTranslations, renderDishCardHtml, bindSaveButtons, getLang, escapeHtml, UI_TEXT, PROVINCE_MAP_VIEWBOX, PROVINCE_PATHS } = window.TOK;
 
 const HOME_COPY = {
   en: {
@@ -28,7 +27,7 @@ const HOME_COPY = {
     featEyebrow: 'Featured dishes',
     featTitle: 'Popular Khmer Classics',
     featLead: 'Twelve documented Cambodian dishes with curated photography and bilingual recipes.',
-    featAll: 'Explore all 107 dishes →',
+    featAll: 'Explore all 95 dishes →',
     mapEyebrow: 'Regional cuisine',
     mapTitle: 'Food Across Cambodia’s 25 Provinces',
     mapLead: 'From Kampot pepper crab on the coast to Battambang dishes and Siem Reap noodles — click any province on our interactive map to discover local specialties.',
@@ -57,7 +56,7 @@ const HOME_COPY = {
     featEyebrow: 'ម្ហូបពេញនិយម',
     featTitle: 'ម្ហូបខ្មែរដ៏ល្បីល្បាញ',
     featLead: 'ម្ហូបខ្មែរ ១២ មុខដែលមានរូបភាព និងរូបមន្តពីរភាសា។',
-    featAll: 'ស្វែងរកម្ហូបទាំង ១០៧ មុខ →',
+    featAll: 'ស្វែងរកម្ហូបទាំង ៩៥ មុខ →',
     mapEyebrow: 'ម្ហូបប្រចាំតំបន់',
     mapTitle: 'ម្ហូបតាមខេត្តទាំង ២៥ នៃកម្ពុជា',
     mapLead: 'ពីក្ដាមម្រេចកំពតនៅតំបន់ឆ្នេរ រហូតដល់ម្ហូបបាត់ដំបង និងនំបញ្ចុកសៀមរាប — ចុចលើខេត្តណាមួយលើផែនទីដើម្បីមើលម្ហូបប្រចាំតំបន់។',
@@ -202,4 +201,5 @@ function bindSearch(dataset) {
   bindSearch(dataset);
   renderHome(dataset);
   window.addEventListener('tok:lang-change', () => renderHome(dataset));
+})();
 })();

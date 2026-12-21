@@ -4,8 +4,8 @@
  * with a serving-size scaler, interactive ingredient checklist, clickable steps, and print support.
  */
 
-import { loadDataset, getDishPhoto, localize } from './data.js';
-import { initChrome, applyTranslations, getLang, escapeHtml, UI_TEXT } from './common.js';
+(function () {
+const { loadDataset, getDishPhoto, localize, initChrome, applyTranslations, getLang, escapeHtml, UI_TEXT } = window.TOK;
 
 const COPY = {
   en: {
@@ -260,4 +260,5 @@ function renderRecipe(dataset) {
   initChrome(dataset, COPY);
   renderRecipe(dataset);
   window.addEventListener('tok:lang-change', () => renderRecipe(dataset));
+})();
 })();

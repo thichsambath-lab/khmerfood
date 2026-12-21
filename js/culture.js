@@ -4,8 +4,8 @@
  * festival notes, expandable <details> articles, and linked dish pills.
  */
 
-import { loadDataset, localize } from './data.js';
-import { initChrome, applyTranslations, getLang, escapeHtml } from './common.js';
+(function () {
+const { loadDataset, localize, initChrome, applyTranslations, getLang, escapeHtml } = window.TOK;
 
 const COPY = {
   en: {
@@ -93,4 +93,5 @@ function renderCulture(dataset) {
   initChrome(dataset, COPY);
   renderCulture(dataset);
   window.addEventListener('tok:lang-change', () => renderCulture(dataset));
+})();
 })();

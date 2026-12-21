@@ -1,0 +1,19 @@
+# Risk register
+
+| ID | Severity | Risk | Evidence | Mitigation (proposal) |
+|---|---|---|---|---|
+| R-1 | High (was Critical) | D04/D05 is duplicated and now **committed on both branches**. Effort is wasted if A is kept, and A duplicates D03 components. | A `9e0a7e4` + B `a19d41f`, both clean; B scores 46/48 vs A 15/48 | Owner authorises B and retires A (DEC-1) |
+| R-2 | Low (downgraded) | Uncommitted-work loss — **largely resolved at audit 002**: all tracked worktrees are clean and I02 and B are committed. Residual risk is untracked-only files. | `git status` on baseline/I01, A, B, I02 all clean | Keep commits prompt; never reset a worktree without checking untracked files |
+| R-3 | Medium (downgraded) | Divergence persists: D01 final + D03 live only on the baseline; B is 10 commits behind D03; A lacks D03; I02 descends from A. But a single baseline (`0efff93`) now exists. | ancestry checks in BRANCH_REGISTER | Branch all new work from `0efff93` until v2 |
+| R-4 | High | I02 builds the adapter on dataset v0.2.0 (95 dishes / 8 recipes) while the dataset head is `82bf2f1` (135 dishes / 23 recipes) using `exports/contract/`. | `data/dataset-v0.2.0/IMPORT.json` = `686f084` | Repin to a tagged `82bf2f1` release via `exports/contract/` (DEC-7) |
+| R-5 | Medium | Duplicate components / two styling methods; ADR-23 is Agreed at integration level but the styling method is still unapproved. | DESIGN_REVIEW DR-1..3 | Owner approves styling method (DEC-5) |
+| R-6 | Medium | Status documents disagree; A's `PROGRESS.md` still has committed conflict markers (`:46,53,55`); `main` still says every task is Not started. | `git grep` on A; PROGRESS.md across branches | Retire A; reconcile PROGRESS.md once on v2 |
+| R-7 | Medium | 17 of 23 recipes have no source serving size; scaling must be disabled for them. If D06/I03 assume servings, the UI breaks the "unknown stays unknown" rule. | `servings == null` count at `82bf2f1` | Make "serving size not specified" a first-class D06 state |
+| R-8 | Medium | CC BY-SA (13 recipes + 28 media) and CC BY-NC (7 recipes) obligations may conflict with AI adaptations and a commercial profile; 73 sources have `license:null`; 12 culture records have no licence field. | dataset licence profile at `82bf2f1` | Licence policy before publishing (DEC-8) |
+| R-9 | Medium | 1127 Khmer strings are AI drafts and 0 are human-reviewed (1785 bilingual objects: 1127 `ai_draft` / 281 `source_attested` / 377 `missing`). Khmer launch quality depends on review. | Khmer status walk at `82bf2f1` | Plan a Khmer review task |
+| R-10 | Medium | Dataset version label reused and 0 Git tags; reproducibility of imports depends on commit hashes only. | `git log`, `package.json` 0.3.0, CHANGELOG 0.2.0 | Tag `82bf2f1`; fix README/CHANGELOG (DEC-7) |
+| R-11 | Low | E2E evidence is local only (no remote/CI); parallel worktree runs can reuse the wrong server. Audit 002 ran the baseline E2E 75/0/0 locally. | `playwright.config.ts` PORT=3200 | Per-worktree ports or `reuseExistingServer:false` |
+| R-12 | Medium | Per-dish N+1 recipe loading in A's Explore (and the D03 home kitchen preview) will not scale past ~100 records; B uses `getDiscoveryContext`. | code | Retire A; keep I02 ingredient index |
+| R-13 | Low | Untracked `web/` and `.rayu/` in the `main` worktree could be committed by accident. | `git status` on main | Leave untracked; ignore-list only by approved change |
+| R-14 | Low | Single Git author for all agents makes attribution impossible from history. | `git log --format=%an` | Record agent ID in commit trailers |
+| R-15 | High (new) | A wholesale I02 merge would drag A's retired D04/D05 UI into the baseline (I02 descends from A `9e0a7e4`), duplicating Explore a third time after B. | I02 branch ancestry; conflicts vs `0efff93` | Selective transfer of adapter files only (report K step 5), never a whole-branch merge |

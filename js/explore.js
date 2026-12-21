@@ -3,8 +3,8 @@
  * Handles live search, category/province/recipe filters, sorting, and automatic infinite scroll.
  */
 
-import { loadDataset, localize, cleanCategoryLabel } from './data.js';
-import { initChrome, applyTranslations, renderDishCardHtml, bindSaveButtons, getLang, escapeHtml, UI_TEXT } from './common.js';
+(function () {
+const { loadDataset, localize, cleanCategoryLabel, initChrome, applyTranslations, renderDishCardHtml, bindSaveButtons, getLang, escapeHtml, UI_TEXT } = window.TOK;
 
 const PAGE_SIZE = 24;
 
@@ -12,7 +12,7 @@ const COPY = {
   en: {
     eyebrow: 'Food Directory',
     title: 'Explore Cambodian Food',
-    lead: 'Browse all 107 documented Khmer dishes. Filter by category, province, or recipe availability — scroll down to load more automatically.',
+    lead: 'Browse all 95 documented Khmer dishes. Filter by category, province, or recipe availability — scroll down to load more automatically.',
     allCategories: 'All Categories',
     filtersTitle: 'Filters',
     provinceLabel: 'Province',
@@ -29,7 +29,7 @@ const COPY = {
   km: {
     eyebrow: 'បញ្ជីម្ហូប',
     title: 'ស្វែងរកម្ហូបខ្មែរ',
-    lead: 'រុករកម្ហូបខ្មែរទាំង ១០៧ មុខ។ ត្រងតាមប្រភេទ ខេត្ត ឬម្ហូបដែលមានរូបមន្ត — អូសចុះក្រោមដើម្បីបង្ហាញបន្ថែមដោយស្វ័យប្រវត្តិ។',
+    lead: 'រុករកម្ហូបខ្មែរទាំង ៩៥ មុខ។ ត្រងតាមប្រភេទ ខេត្ត ឬម្ហូបដែលមានរូបមន្ត — អូសចុះក្រោមដើម្បីបង្ហាញបន្ថែមដោយស្វ័យប្រវត្តិ។',
     allCategories: 'គ្រប់ប្រភេទ',
     filtersTitle: 'តម្រង',
     provinceLabel: 'រាជធានី-ខេត្ត',
@@ -284,4 +284,5 @@ function bindEvents(dataset) {
   bindEvents(dataset);
   renderFilterControls(dataset);
   window.addEventListener('tok:lang-change', () => renderFilterControls(dataset));
+})();
 })();

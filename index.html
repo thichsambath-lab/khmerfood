@@ -74,8 +74,8 @@
           </div>
           <!-- Dataset Summary Counters (populated by js/home.js) -->
           <div class="hero-stats" id="hero-stats">
-            <div><span class="stat-value" id="stat-dishes">107</span><span class="stat-label" data-page-text="statDishes">Traditional Dishes</span></div>
-            <div><span class="stat-value" id="stat-recipes">106</span><span class="stat-label" data-page-text="statRecipes">Step-by-Step Recipes</span></div>
+            <div><span class="stat-value" id="stat-dishes">95</span><span class="stat-label" data-page-text="statDishes">Traditional Dishes</span></div>
+            <div><span class="stat-value" id="stat-recipes">94</span><span class="stat-label" data-page-text="statRecipes">Step-by-Step Recipes</span></div>
             <div><span class="stat-value" id="stat-photos">95</span><span class="stat-label" data-page-text="statPhotos">Curated Food Photos</span></div>
             <div><span class="stat-value" id="stat-provinces">25</span><span class="stat-label" data-page-text="statProvinces">Provinces Mapped</span></div>
           </div>
@@ -131,7 +131,7 @@
             <h2 id="featured-title" class="section-title" data-page-text="featTitle">Popular Khmer Classics</h2>
             <p class="section-lead" data-page-text="featLead">Twelve documented Cambodian dishes with curated photography and bilingual recipes.</p>
           </div>
-          <a href="./explore.html" class="link-arrow" data-page-text="featAll">Explore all 107 dishes →</a>
+          <a href="./explore.html" class="link-arrow" data-page-text="featAll">Explore all 95 dishes →</a>
         </div>
         <ul id="home-featured" class="dish-grid"></ul>
       </div>
@@ -192,7 +192,7 @@
         </div>
         <div>
           <h3 data-ui="footerDataset">Dataset</h3>
-          <p class="footer-text" data-ui="footerDatasetNote">Bundled v0.4.10 educational dataset: 107 dishes, 106 recipes, 170 ingredients, and 95 curated dish photos.</p>
+          <p class="footer-text" data-ui="footerDatasetNote">Bundled v0.4.10 educational dataset: 95 dishes, 94 recipes, 170 ingredients, and 95 curated dish photos.</p>
         </div>
       </div>
       <div class="footer-bottom">
@@ -205,6 +205,10 @@
   <!-- Saved Dishes Modal Dialog -->
   <dialog id="saved-dialog" class="saved-dialog" aria-label="Saved Dishes"></dialog>
 
-  <script type="module" src="./js/home.js"></script>
+  <script src="./data/dataset-bundle.js"></script>
+  <script src="./js/data.js"></script>
+  <script src="./js/common.js"></script>
+  <script src="./js/province-paths.js"></script>
+  <script src="./js/home.js"></script>
 </body>
 </html>

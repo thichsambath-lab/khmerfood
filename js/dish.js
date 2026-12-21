@@ -4,8 +4,8 @@
  * linked recipes, history, regional provinces, and related dishes.
  */
 
-import { loadDataset, getDishPhoto, localize, secondaryName, cleanCategoryLabel } from './data.js';
-import { initChrome, applyTranslations, renderDishCardHtml, bindSaveButtons, getLang, getSavedIds, escapeHtml, UI_TEXT } from './common.js';
+(function () {
+const { loadDataset, getDishPhoto, localize, secondaryName, cleanCategoryLabel, initChrome, applyTranslations, renderDishCardHtml, bindSaveButtons, getLang, getSavedIds, escapeHtml, UI_TEXT } = window.TOK;
 
 const COPY = {
   en: {
@@ -195,4 +195,5 @@ function renderDish(dataset) {
   initChrome(dataset);
   renderDish(dataset);
   window.addEventListener('tok:lang-change', () => renderDish(dataset));
+})();
 })();

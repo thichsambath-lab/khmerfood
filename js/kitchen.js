@@ -4,8 +4,8 @@
  * and see Cambodian recipes ranked by ingredient match percentage.
  */
 
-import { loadDataset, getDishPhoto, localize } from './data.js';
-import { initChrome, applyTranslations, getLang, escapeHtml } from './common.js';
+(function () {
+const { loadDataset, getDishPhoto, localize, initChrome, applyTranslations, getLang, escapeHtml } = window.TOK;
 
 const KITCHEN_KEY = 'tok_html_kitchen_ings';
 
@@ -231,4 +231,5 @@ function renderKitchen(dataset, selected) {
   });
 
   window.addEventListener('tok:lang-change', () => renderKitchen(dataset, selected));
+})();
 })();

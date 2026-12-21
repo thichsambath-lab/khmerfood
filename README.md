@@ -28,8 +28,13 @@ taste-of-khmer-web/
 │   ├── map.js          # Interactive 25-province SVG map
 │   ├── culture.js      # Culture & festivals renderer
 │   └── province-paths.js # Cambodia ADM1 SVG outline paths
-├── data/               # Bundled v0.4.10 dataset (107 dishes, 106 recipes, 170 ingredients, 25 provinces)
-├── assets/             # 95 curated WebP dish photos + 4 ingredient photos (190 WebP files)
+├── data/               # Bundled v0.4.10 dataset (95 dishes with photos, 94 recipes, 170 ingredients, 25 provinces) + dataset-bundle.js
+├── assets/
+│   ├── dishes/         # 95 curated WebP dish photos (190 WebP files)
+│   ├── ingredients/    # 4 WebP ingredient photos
+│   └── source-photos/  # 95 original JPG source photos
+├── docs/
+│   └── project-audit/  # Project status, audit reports, and design notes
 └── fonts/              # Self-hosted WOFF2 Khmer & English fonts
 ```
 
